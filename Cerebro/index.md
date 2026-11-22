@@ -4,7 +4,7 @@
 > Formato: `[[página]]: resumen de una línea · *estado* · número de fuentes`.
 > Las plantillas están en `wiki/_plantillas/` y no se indexan.
 
-**Páginas:** 115 · **Fuentes ingeridas:** 7 · **Última actualización:** 2026-11-12 · **Fase vigente:** 1 · Aprender (9 nov–15 dic)
+**Páginas:** 115 · **Fuentes ingeridas:** 7 · **Última actualización:** 2026-11-22 · **Fase vigente:** 1 · Aprender (23 nov–15 ene)
 
 **Manual para humanos:** `manual/manual-cerebro-arvyon.html` (v2.2)
 
@@ -101,8 +101,8 @@
 
 ## 11 · Conocimiento de IA (currículo)
 
-- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 bloques por niveles, plan de la Fase 1 (9 nov–15 dic) y avance. · *borrador* · fuentes: 4
-- [[guia-etapa-1]]: Guía detallada de la Etapa 1: calendario de 2 semanas, cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 3
+- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 bloques por niveles, plan de la Fase 1 (23 nov–15 ene) y avance. · *borrador* · fuentes: 4
+- [[guia-etapa-1]]: Guía detallada de la Etapa 1: calendario de 3 semanas (23 nov–13 dic), cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 3
 - [[alfabetizacion-tecnica]]: Bloque complementario de la Etapa 2: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar. · *semilla* · fuentes: 0
 - [[automatizacion-de-procesos]]: Bloque 4: automatizar cotizaciones, facturas, correos y reportes con Make, n8n o Zapier y con IA en medio del flujo. · *semilla* · fuentes: 2
 - [[contenido-y-marca-personal]]: Bloque 12: guion, ganchos, SEO de YouTube, miniaturas, retención y un sistema de contenido sostenible para dos socios. · *borrador* · fuentes: 2
@@ -158,7 +158,7 @@
 ## 15 · Análisis archivados
 
 - [[evaluacion-video-software-factory]]: Evaluación del video de Eric Risco sobre fábricas de software: buen mapa con relato optimista; aciertos, exageraciones, cinco incoherencias, doce piezas que faltan y ocho temas nuevos para el estudio. · *borrador* · fuentes: 2
-- [[programacion-y-bases-de-datos]]: Respuesta del consultor: no en la Fase 1; sí alfabetización técnica (API, JSON, webhooks, datos en tablas) y, después del 15 de diciembre, Python básico y SQL básico. · *borrador* · fuentes: 1
+- [[programacion-y-bases-de-datos]]: Respuesta del consultor: no en la Fase 1; sí alfabetización técnica (API, JSON, webhooks, datos en tablas) y, después del 15 de enero de 2027, Python básico y SQL básico. · *borrador* · fuentes: 1
 
 ## 16 · Decisiones
 

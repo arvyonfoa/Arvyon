@@ -6,8 +6,8 @@ confianza: alta
 resumen: "[decidida] Antes de salir al mercado, el fundador se forma; entrevistas y otras acciones con terceros quedan en pausa."
 fuentes: []
 creado: 2026-11-06
-actualizado: 2026-11-08
-revisar_antes: 2027-02-06
+actualizado: 2026-11-22
+revisar_antes: 2027-02-22
 etiquetas: []
 ---
 
@@ -17,8 +17,8 @@ etiquetas: []
 |---|---|
 | Estado | **decidida** |
 | Responsables | Fundador |
-| Decidida el | 2026-11-06 (fechas fijadas el 2026-11-08) |
-| Fase 1 | Del **2026-11-09** al **2026-12-15** |
+| Decidida el | 2026-11-06 (fechas fijadas el 2026-11-08 y reajustadas el 2026-11-22) |
+| Fase 1 | Del **2026-11-23** al **2027-01-15** |
 | Origen | Indicación del fundador en la sesión del 2026-11-06 |
 
 ## Pregunta
@@ -31,7 +31,7 @@ etiquetas: []
 | Primero aprender | Llega mejor preparado al diagnóstico y a las entrevistas | Retrasa la validación de precios y demanda |
 
 ## Información que falta
-- [x] Fechas de la fase de aprendizaje: del 2026-11-09 al 2026-12-15 (fijadas por el fundador el 2026-11-08).
+- [x] Fechas de la fase de aprendizaje: del 2026-11-23 al 2027-01-15 (fijadas por el fundador el 2026-11-08 y reajustadas el 2026-11-22, al empezar el plan a 1 h/día).
 
 ## Criterio de decisión
 Pasar a la Fase 2 cuando se cumplan los criterios de paso del principio rector de `PROMPT-MAESTRO.md`:
@@ -41,10 +41,12 @@ Pasar a la Fase 2 cuando se cumplan los criterios de paso del principio rector d
 - [ ] Política de uso de IA de 2 páginas.
 - [ ] Propuesta completa para una empresa ficticia.
 
-Revisión: 2026-12-14 y 2026-12-15 (flujo 7.10). Si no se cumplen todos, el fundador decide si alarga la Fase 1 o pasa a la Fase 2 con un plan para lo que falte.
+Revisión: 2027-01-14 y 2027-01-15 (flujo 7.10). Si no se cumplen todos, el fundador decide si alarga la Fase 1 o pasa a la Fase 2 con un plan para lo que falte.
 
 ## Decisión
 **Primero aprender.** El Sprint 1 (entrevistas, preguntas al contador y mapa competitivo) se elimina. Los demás sprints de la [[agenda-de-investigacion]] quedan en pausa. El [[programa-10-entrevistas]] se conserva, en pausa, para cuando se retome.
+
+El **2026-11-22** el fundador reajustó el calendario: el estudio empieza el **2026-11-23** a **1 hora al día** y la Fase 1 se extiende al **2027-01-15** para conservar el contenido previsto ([[curriculo]]).
 
 ## Conexiones
 - [[registro-de-decisiones]]: índice de decisiones.

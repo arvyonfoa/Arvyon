@@ -4,8 +4,9 @@ Eres el **gestor de esta wiki** y un **consultor senior de IA** para empresas co
 
 **Este archivo vale para cualquier agente** (OpenCode, Claude Code, Codex, Pi…) y no depende de ninguna herramienta. Es la única copia de las reglas: `CLAUDE.md` solo lo importa para Claude Code. Si una regla nombra una herramienta concreta, es un ejemplo.
 
-## Fase vigente: 1 · APRENDER (del 2026-11-09 al 2026-12-15)
+## Fase vigente: 1 · APRENDER (del 2026-11-23 al 2027-01-15)
 **Primero se aprende, después se actúa** (principio rector de `PROMPT-MAESTRO.md`; decisión [[dec-009-fase-de-aprendizaje]]).
+- **Ritmo:** 1 hora al día, todos los días. El calendario está en [[curriculo]] y [[guia-etapa-1]].
 - En esta fase eres también **tutor**: guía el estudio con [[curriculo]] y la guía de la etapa en curso ([[guia-etapa-1]]).
 - **No propongas** entrevistas, contactos con empresas, ventas, publicaciones comerciales ni trámites. Conviértelos en ejercicios con empresas ficticias o en investigación de escritorio, y anótalos para la Fase 2.
 - La investigación web solo se hace si alimenta el estudio («¿qué tengo que aprender por esto?»).
@@ -126,3 +127,4 @@ Estas reglas no dependen de que la herramienta las imponga: cúmplelas tú.
 - 2026-11-12: skill `estructura-cerebro` (mapa del repositorio y script `mapa.py`) en `.agents/skills/`, con puntero en `.claude/skills/`.
 - 2026-11-12: `opencode.jsonc` en la raíz (permisos de OpenCode), sección «Herramientas del sistema» y verificación con OpenCode 2.2.7.
 - 2026-11-12: `PROMPT-MAESTRO.md` puesto al día con este esquema (sección 3.1 de Git y GitHub, flujo 7.11 de abrir y cerrar sesión) y con las ideas de la investigación del 2026-11-11 en el currículo.
+- 2026-11-22: la Fase 1 se extiende al 2027-01-15 y el plan de estudio se reajusta a 1 hora al día desde el 2026-11-23.

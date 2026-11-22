@@ -176,3 +176,12 @@
 - Sin comprobar: una conversación real con un modelo, la aplicación de escritorio y el sistema operativo del fundador.
 - `revisar_wiki.py`: 115 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
 - Siguiente: unir el pull request, seguir la «Lista para migrar» del capítulo 7 y retomar el plan de estudio (semana 1, «IA Para Todos»).
+
+## [2026-11-22] decision | Fase 1 extendida al 2027-01-15 y calendario de estudio a 1 h/día
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], [[dec-009-fase-de-aprendizaje]], [[tesis-arvyon]], [[programacion-y-bases-de-datos]], [[pi-coding-agent]], [[evaluacion-video-software-factory]]
+- El fundador empieza el plan el 2026-11-23 (venía atrasado) a 1 hora al día. Con 23 horas hasta el 15 de diciembre no cabía el plan original de unas 50 horas; se extiende la Fase 1 al 2027-01-15 y se reparte el mismo contenido en 8 semanas: Etapa 1 del 23 nov al 13 dic, Etapa 2 del 14 dic al 3 ene y Etapa 3 más cierre del 4 al 15 ene.
+- `curriculo.md`: nueva tabla del plan, avance intacto y referencias de la investigación reajustadas a las semanas nuevas. `guia-etapa-1.md`: calendario de 3 semanas con una hora diaria, supuesto de dedicación, preguntas de comprobación y lectura de fondo hasta el 2027-01-15.
+- `dec-009`: fechas, revisión y nota del reajuste. `AGENTS.md` y `PROMPT-MAESTRO.md` §9.3: fase y calendario nuevos. `index.md`, [[tesis-arvyon]], [[programacion-y-bases-de-datos]], [[pi-coding-agent]] y [[evaluacion-video-software-factory]]: las referencias al 15 de diciembre pasan al 15 de enero de 2027.
+- Manual: no se tocó (solo se actualiza cuando el fundador lo pide). Queda desactualizado en las fechas de la Fase 1 y en la tabla del plan; avisado el fundador.
+- `revisar_wiki.py`: 115 páginas, 0 errores, 0 avisos. `mapa.py`: sin cambios de estructura.
+- Siguiente: empezar el 2026-11-23 con «IA Para Todos», módulo 1, y guardar el apunte en `raw/cursos/`.

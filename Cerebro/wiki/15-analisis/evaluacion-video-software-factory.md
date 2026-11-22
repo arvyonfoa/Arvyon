@@ -6,8 +6,8 @@ confianza: media
 resumen: "Evaluación del video de Eric Risco sobre fábricas de software: buen mapa con relato optimista; aciertos, exageraciones, cinco incoherencias, doce piezas que faltan y ocho temas nuevos para el estudio."
 fuentes: ["[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]"]
 creado: 2026-11-11
-actualizado: 2026-11-11
-revisar_antes: 2027-02-11
+actualizado: 2026-11-22
+revisar_antes: 2027-02-22
 etiquetas: [fase-1, agentes]
 ---
 
@@ -17,7 +17,7 @@ etiquetas: [fase-1, agentes]
 El fundador vio el video «Programar con agentes ya no basta: monta tu Software Factory» y preguntó: ¿aportan a mi aprendizaje la fábrica de software, la fábrica de contenido, el *harness engineering* basado en Pi y la disciplina que elige modelo y razonamiento para ahorrar? ¿Qué plantea el video, qué tiene mal y qué le faltó? ¿Qué más debería saber?
 
 ## Respuesta corta
-Los cuatro temas valen la pena como **conceptos** y son en el fondo el mismo: cómo organizar el trabajo de una IA para que sea repetible, comprobable y barato. Ninguno pide construir nada ni programar antes del 15 de diciembre.
+Los cuatro temas valen la pena como **conceptos** y son en el fondo el mismo: cómo organizar el trabajo de una IA para que sea repetible, comprobable y barato. Ninguno pide construir nada ni programar antes del 15 de enero de 2027.
 
 | Tema | ¿Aporta? | ¿Cuándo? |
 |---|---|---|

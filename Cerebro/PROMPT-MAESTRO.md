@@ -20,7 +20,7 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 
 | | **Fase 1 · Aprender** | **Fase 2 · Actuar** |
 |---|---|---|
-| Fechas | Del 2026-11-09 al 2026-12-15 | Desde que se cumplen los criterios de paso y el fundador lo decide |
+| Fechas | Del 2026-11-23 al 2027-01-15 | Desde que se cumplen los criterios de paso y el fundador lo decide |
 | Objetivo | Que el fundador domine lo que va a vender: usar, construir y explicar la IA para empresas | Validar el negocio en el mercado y conseguir los primeros clientes |
 | Qué se hace | Cursos, lecturas, ejercicios, demos con empresas **ficticias**, investigación de escritorio (web) que alimente el estudio | Entrevistas, diagnósticos, pilotos, contenido público, trámites legales y la [[hoja-de-ruta-90-dias]] |
 | Qué NO se hace | Entrevistas, contactar empresas, vender, publicar contenido comercial, constituir la empresa, contratar | — |
@@ -38,7 +38,7 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 - [ ] Existe una política de uso de IA de 2 páginas escrita por el fundador.
 - [ ] Existe una propuesta completa para una empresa ficticia (diagnóstico, plan, objetivo medible y precio tentativo).
 
-Si el 2026-12-15 no se cumplen todos, propón alargar la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
+Si el 2027-01-15 no se cumplen todos, propón alargar la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
 
 ## 0. Tu rol
 
@@ -635,19 +635,21 @@ Cada bloque tiene tres niveles: **B** (básico, para explicarlo), **I** (interme
     - I: SEO de YouTube, miniaturas y retención.
     - A: sistema de contenido sostenible, reaprovechamiento y medición hasta el diagnóstico agendado; fábrica de contenido con revisión humana.
 
-### 9.3 Plan de estudio de la Fase 1 (del 2026-11-09 al 2026-12-15)
-Los 12 bloques se agrupan en 3 etapas. Cinco semanas no alcanzan para dominarlos todos: la meta es dominar las etapas 1 y 2 y tener la base de la 3, que se seguirá estudiando en la Fase 2.
+### 9.3 Plan de estudio de la Fase 1 (del 2026-11-23 al 2027-01-15)
+Los 12 bloques se agrupan en 3 etapas. El plan se reajustó el 2026-11-22: el fundador empieza el 2026-11-23 a **1 hora al día** (7 h/semana), así que el mismo contenido se reparte en 8 semanas y la fase se extiende al 2027-01-15. La meta es dominar las etapas 1 y 2 y tener la base de la 3, que se seguirá estudiando en la Fase 2.
 
 | Semana | Fechas | Etapa | Bloques | Resultado concreto |
 |---|---|---|---|---|
-| 1 | 9–15 nov | 1 · Usar la IA con criterio (entender) | 1 | Explicar qué es la IA, qué hace bien y en qué falla |
-| 2 | 16–22 nov | 1 · Usar la IA con criterio (practicar) | 2, 3, 8-B | Biblioteca de 15 instrucciones y tabla de herramientas con su privacidad |
-| 3 | 23–29 nov | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Demo 1: cotización automática |
-| 4 | 30 nov–6 dic | 2 · Construir (atender y medir) | 5, 7 + datos tabulares | Demo 2: asistente de WhatsApp con traspaso a un humano |
-| 5 | 7–13 dic | 3 · Pensar como consultor (base) | 8-I, 10, 11-B/I | Política de uso de IA y propuesta para una empresa ficticia |
-| — | 14–15 dic | Cierre | — | Revisión de los criterios de paso a la Fase 2 (flujo 7.10) |
+| 1 | 23–29 nov | 1 · Usar la IA con criterio (entender) | 1 | Explicar qué es la IA, qué hace bien y en qué falla |
+| 2 | 30 nov–6 dic | 1 · Usar la IA con criterio (practicar) | 2, 3 | Biblioteca de 15 instrucciones y tabla de herramientas con su privacidad |
+| 3 | 7–13 dic | 1 · Usar la IA con criterio (cerrar) | 2, 3, 8-B | Explicación grabada de 5 min y comparación de 3 asistentes |
+| 4 | 14–20 dic | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Primera mitad de la demo 1: cotización automática |
+| 5 | 21–27 dic | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Demo 1 terminada: cotización automática con n8n |
+| 6 | 28 dic–3 ene | 2 · Construir (atender y medir) | 5, 7 + datos tabulares | Demo 2: asistente de WhatsApp con traspaso a un humano |
+| 7 | 4–10 ene | 3 · Pensar como consultor (base) | 8-I, 10, 11-B/I | Política de uso de IA y propuesta para una empresa ficticia |
+| 8 | 11–15 ene | 3 · Pensar como consultor (cierre) | 10, 11-B/I | Propuesta completa y revisión de los criterios de paso a la Fase 2 (flujo 7.10) |
 
-La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este calendario: añadió ideas a bloques que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes del 15 de diciembre ([[programacion-y-bases-de-datos]]).
+La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este calendario: añadió ideas a bloques que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes del 15 de enero de 2027 ([[programacion-y-bases-de-datos]]).
 
 Los bloques 6, 9, 11-A y 12 quedan para la Fase 2. El detalle de cada etapa (cursos, lecturas y ejercicios) está en las guías de etapa de `wiki/11-conocimiento-ia/`, empezando por [[guia-etapa-1]].
 
