@@ -200,3 +200,21 @@
 - Manual v2.3: píldora y portada al 30 de noviembre, tabla de estado, historial de versiones, tarjeta de la Fase 1, ejemplo de commit, respuesta de arranque, línea de tiempo, historial del proyecto, sección y tabla de la Fase 1 por tramos, fila de `dec-009`, glosario y pie.
 - `index.md` cita la versión nueva del manual.
 - `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+
+## [2026-11-30] study | Sesión 1: «IA Para Todos», módulo 1 (apunte y verificación)
+- Páginas tocadas: [[fundamentos-llm]], [[curriculo]], [[guia-etapa-1]], [[2026-11-ia-para-todos-modulo-1]], [[glosario]], [[lagunas]]
+- Apunte: `raw/cursos/2026-11-30-ia-para-todos-modulo-1.md`; transcripción completa en `raw/transcripciones/2026-11-30-ia-para-todos-modulo-1-transcripcion.md`. `index.md`: nueva fuente y contadores (116 páginas, 8 fuentes).
+- Ideas: IA estrecha vs. IAG; aprendizaje supervisado A→B; datos (etiquetado manual, observación, descarga, socios); datos estructurados y no estructurados; por qué despegó el aprendizaje profundo (datos + redes + GPU).
+- Verificación: la cifra de McKinsey es ~13 billones USD **acumulados hasta 2030** (≈1,2 % de PIB adicional al año), no 13 billones **por año** como dice el curso; el informe es de 2018 y es una simulación. La fecha de la IAG es una opinión de Ng, no un consenso. La publicidad en línea como aplicación más lucrativa queda por verificar.
+- La sesión **no se marca todavía**: faltan el ejercicio de la ferretería y las preguntas de comprobación. El contador sigue en 0/54.
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- Siguiente: responder las 3 preguntas o hacer el ejercicio; después se marca 1/54 y se pasa al módulo 2.
+
+## [2026-11-30] query | Verificación de las preguntas abiertas de la sesión 1
+- Páginas tocadas: [[2026-11-ia-para-todos-modulo-1]], [[fundamentos-llm]], [[lagunas]]
+- Publicidad en línea: no se encontró un estudio que compare la rentabilidad de todas las aplicaciones del aprendizaje supervisado. La publicidad digital mueve ~0,57–0,81 billones USD en 2025 (según la definición) y la predicción de clics es central (Facebook, 2014), pero «la más lucrativa» queda como **teoría no comprobada**.
+- Plazo de la IAG: encuestas de AI Impacts con mediana de 2047 (2023, 2.778 investigadores) y 2042 (2024, 1.580), y 2116/2098 para automatizar todas las ocupaciones; Metaculus ronda 2030. La afirmación de Ng es una **opinión / teoría no comprobada**, no un consenso.
+- Fecha del curso: **verificada** el 2019-02-28 (original en inglés; anunciado el 2018-11-14). La versión en español ya existía a finales de 2019, pero no se encontró su fecha exacta.
+- Adenda con fuentes: `raw/cursos/2026-11-30-ia-para-todos-modulo-1-verificacion.md`.
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos.
+- La sesión sigue en 0/54: faltan el ejercicio de la ferretería y las preguntas de comprobación.

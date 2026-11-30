@@ -131,6 +131,8 @@ Según [[capacidades-de-la-competencia]], la capacitación que ya se vende en Co
 ## Cómo registrar el avance
 Al terminar cada curso o capítulo, guarda tus apuntes en `raw/cursos/AAAA-MM-DD-curso-tema.md` y pídeme «Ingiere». Yo actualizo esta guía, el bloque correspondiente y el avance en [[curriculo]].
 
+- **Sesión 1 (2026-11-30):** apunte del módulo 1 en [[2026-11-30-ia-para-todos-modulo-1]]; ficha en [[2026-11-ia-para-todos-modulo-1]]. Pendiente el ejercicio y las preguntas para marcar 1/54.
+
 ## Conexiones
 - [[curriculo]]: la Etapa 1 dentro del plan de la Fase 1.
 - [[dec-009-fase-de-aprendizaje]]: por qué ahora se aprende antes de actuar.

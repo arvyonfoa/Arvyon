@@ -47,6 +47,23 @@ etiquetas: []
 | TAM / SAM / SOM | Mercado total, alcanzable y que podemos conseguir | [[tamano-de-mercado]] |
 | Token | Unidad en que los modelos miden y cobran el texto; aproximadamente, un trozo de palabra | [[fundamentos-llm]] |
 
+## Términos de la sesión 1 (módulo 1 de «IA Para Todos»)
+
+| Término | Significado simple | Página |
+|---|---|---|
+| Aprendizaje automático (machine learning) | Herramienta de IA que aprende patrones de datos en vez de recibir reglas programadas | [[fundamentos-llm]] |
+| Aprendizaje profundo (deep learning) | Redes neuronales grandes; impulsó el auge reciente de la IA | [[fundamentos-llm]] |
+| Aprendizaje supervisado | Aprender de ejemplos de entrada A y salida B | [[fundamentos-llm]] |
+| Big data (macrodatos) | Muchos datos; ayudan al rendimiento si son de calidad | [[fundamentos-llm]] |
+| Conjunto de datos (dataset) | Tabla o colección de ejemplos con sus variables | [[fundamentos-llm]] |
+| Datos estructurados | Datos en tablas, como una hoja de cálculo | [[fundamentos-llm]] |
+| Datos no estructurados | Imágenes, audio y texto; no vienen en una tabla | [[fundamentos-llm]] |
+| Etiquetado manual | Una persona asigna la salida B a cada ejemplo | [[fundamentos-llm]] |
+| GPU (unidad de procesamiento gráfico) | Procesador especializado para entrenar redes grandes más rápido | [[fundamentos-llm]] |
+| IA estrecha (IAE) | IA que hace una tarea concreta; es casi todo el progreso actual | [[fundamentos-llm]] |
+| IAG (inteligencia artificial general) | IA hipotética capaz de hacer todo lo que un humano, o más | [[fundamentos-llm]] |
+| Red neuronal | Modelo de IA con capas; con muchas capas es aprendizaje profundo | [[fundamentos-llm]] |
+
 ## Conexiones
 - [[curriculo]]: donde se estudian estos términos.
 - [[tesis-arvyon]]: el uso de los términos en la síntesis.

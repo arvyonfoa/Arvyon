@@ -89,6 +89,14 @@ Cada sesión de 1 hora completada se marca aquí y se descuenta. No hay fechas n
 
 **Hechas: 0 / 54 · Faltan: 54 h.**
 
+### Bitácora de sesiones
+
+| Sesión | Fecha | Tema | Fuente | Estado |
+|---|---|---|---|---|
+| 1 | 2026-11-30 | IA Para Todos · módulo 1 | [[2026-11-ia-para-todos-modulo-1]] | Apunte y fuente listos; pendiente ejercicio y preguntas |
+
+La sesión se marca en el contador solo cuando el ejercicio y las preguntas estén hechos.
+
 **Para la Fase 2:** bloques 6 ([[rag-y-agentes]]), 9 ([[gestion-del-cambio]]), 11-A, 12 ([[contenido-y-marca-personal]]), y Python y SQL básicos ([[programacion-y-bases-de-datos]]).
 
 ## Lo que la competencia cambia en el plan
