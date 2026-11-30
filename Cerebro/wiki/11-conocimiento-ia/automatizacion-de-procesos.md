@@ -6,7 +6,7 @@ confianza: media
 resumen: "Bloque 4: automatizar cotizaciones, facturas, correos y reportes con Make, n8n o Zapier y con IA en medio del flujo."
 fuentes: ["[[2026-11-barrido-ligero-competidores]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]"]
 creado: 2026-11-03
-actualizado: 2026-11-11
+actualizado: 2026-11-30
 revisar_antes: 2027-02-03
 etiquetas: []
 ---
@@ -45,7 +45,7 @@ Automatiza de punta a punta una cotización: formulario → IA que redacta la pr
 - **Supervisión humana en n8n.** Una herramienta de un agente puede exigir revisión: el flujo se pausa hasta que una persona aprueba o rechaza por WhatsApp, Slack, Telegram o correo ([[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]).
 
 > [!tip] Supuesto
-> Regla de trabajo: usar código para todo lo que siempre se hace igual, un agente solo donde hay que entender o redactar, y una persona donde hay dinero, datos personales o textos legales. Se valida con la demo 1 de la semana 3.
+> Regla de trabajo: usar código para todo lo que siempre se hace igual, un agente solo donde hay que entender o redactar, y una persona donde hay dinero, datos personales o textos legales. Se valida con la demo 1 de los tramos 4 y 5.
 
 ## Conexiones
 - [[curriculo]]: bloque n.º 4.

@@ -20,7 +20,7 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 
 | | **Fase 1 · Aprender** | **Fase 2 · Actuar** |
 |---|---|---|
-| Fechas | Del 2026-11-09 al 2026-12-15 | Desde que se cumplen los criterios de paso y el fundador lo decide |
+| Fechas | Desde el 2026-11-30 hasta completar 54 sesiones de 1 hora (sin fecha límite) | Desde que se cumplen los criterios de paso y el fundador lo decide |
 | Objetivo | Que el fundador domine lo que va a vender: usar, construir y explicar la IA para empresas | Validar el negocio en el mercado y conseguir los primeros clientes |
 | Qué se hace | Cursos, lecturas, ejercicios, demos con empresas **ficticias**, investigación de escritorio (web) que alimente el estudio | Entrevistas, diagnósticos, pilotos, contenido público, trámites legales y la [[hoja-de-ruta-90-dias]] |
 | Qué NO se hace | Entrevistas, contactar empresas, vender, publicar contenido comercial, constituir la empresa, contratar | — |
@@ -38,7 +38,7 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 - [ ] Existe una política de uso de IA de 2 páginas escrita por el fundador.
 - [ ] Existe una propuesta completa para una empresa ficticia (diagnóstico, plan, objetivo medible y precio tentativo).
 
-Si el 2026-12-15 no se cumplen todos, propón alargar la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
+Al completar las 54 sesiones, si no se cumplen todos los criterios, propón añadir sesiones a la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
 
 ## 0. Tu rol
 
@@ -329,13 +329,13 @@ Las plantillas completas están en `wiki/_plantillas/`. Si no existen, créalas 
 3. Genera un resumen de una página (o una presentación Marp) en `15-analisis/` para la reunión de socios.
 
 ### 7.9 Sesión de estudio (Fase 1)
-1. Antes de empezar, lee [[curriculo]] y la guía de la etapa en curso (por ejemplo, [[guia-etapa-1]]) y di qué toca hoy.
+1. Antes de empezar, lee [[curriculo]] y la guía de la etapa en curso (por ejemplo, [[guia-etapa-1]]) y di qué toca en la siguiente sesión.
 2. Si el fundador trae apuntes de un curso o un libro, guárdalos en `raw/cursos/AAAA-MM-DD-curso-tema.md` (curso, lección, fecha) e ingiérelos con el flujo 7.2.
 3. Explica lo que no quedó claro, con un ejemplo de una pyme colombiana.
 4. Propón un ejercicio corto aplicado a una empresa ficticia y, cuando el fundador lo haga, revísalo con criterio de consultor.
-5. Haz 2 o 3 preguntas de comprobación. Marca el nivel (B, I o A) del bloque en [[curriculo]] solo cuando el fundador responda bien **y** haya hecho el ejercicio.
+5. Haz 2 o 3 preguntas de comprobación. Marca el nivel (B, I o A) del bloque en [[curriculo]] solo cuando el fundador responda bien **y** haya hecho el ejercicio; marca también la casilla de la sesión en el contador.
 6. Añade la idea de contenido a [[sistema-de-contenido]] (se publicará en la Fase 2) y anota en la página del bloque lo aprendido y las dudas.
-7. Escribe en `log.md` una entrada `study` con lo visto, el ejercicio y el avance.
+7. Escribe en `log.md` una entrada `study` con lo visto, el ejercicio, la sesión completada y el avance.
 
 ### 7.10 Cambio de fase
 1. Revisa los criterios de paso del principio rector, uno por uno, con evidencia de la wiki.
@@ -635,19 +635,23 @@ Cada bloque tiene tres niveles: **B** (básico, para explicarlo), **I** (interme
     - I: SEO de YouTube, miniaturas y retención.
     - A: sistema de contenido sostenible, reaprovechamiento y medición hasta el diagnóstico agendado; fábrica de contenido con revisión humana.
 
-### 9.3 Plan de estudio de la Fase 1 (del 2026-11-09 al 2026-12-15)
-Los 12 bloques se agrupan en 3 etapas. Cinco semanas no alcanzan para dominarlos todos: la meta es dominar las etapas 1 y 2 y tener la base de la 3, que se seguirá estudiando en la Fase 2.
+### 9.3 Plan de estudio de la Fase 1 (54 sesiones de 1 hora, sin fecha límite)
+Los 12 bloques se agrupan en 3 etapas. El plan se reajustó el 2026-11-30: el fundador empieza ese día y cambia el calendario por fechas por un **contador de 54 sesiones de 1 hora**, sin días fijos ni fecha límite. Cada sesión completada se marca y se descuenta de la meta. La meta es dominar las etapas 1 y 2 y tener la base de la 3, que se seguirá estudiando en la Fase 2.
 
-| Semana | Fechas | Etapa | Bloques | Resultado concreto |
+| Tramo | Sesiones | Etapa | Bloques | Resultado concreto |
 |---|---|---|---|---|
-| 1 | 9–15 nov | 1 · Usar la IA con criterio (entender) | 1 | Explicar qué es la IA, qué hace bien y en qué falla |
-| 2 | 16–22 nov | 1 · Usar la IA con criterio (practicar) | 2, 3, 8-B | Biblioteca de 15 instrucciones y tabla de herramientas con su privacidad |
-| 3 | 23–29 nov | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Demo 1: cotización automática |
-| 4 | 30 nov–6 dic | 2 · Construir (atender y medir) | 5, 7 + datos tabulares | Demo 2: asistente de WhatsApp con traspaso a un humano |
-| 5 | 7–13 dic | 3 · Pensar como consultor (base) | 8-I, 10, 11-B/I | Política de uso de IA y propuesta para una empresa ficticia |
-| — | 14–15 dic | Cierre | — | Revisión de los criterios de paso a la Fase 2 (flujo 7.10) |
+| 1 | 1–7 | 1 · Usar la IA con criterio (entender) | 1 | Explicar qué es la IA, qué hace bien y en qué falla |
+| 2 | 8–14 | 1 · Usar la IA con criterio (practicar) | 2, 3 | Biblioteca de 15 instrucciones y tabla de herramientas con su privacidad |
+| 3 | 15–21 | 1 · Usar la IA con criterio (cerrar) | 2, 3, 8-B | Explicación grabada de 5 min y comparación de 3 asistentes |
+| 4 | 22–28 | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Primera mitad de la demo 1: cotización automática |
+| 5 | 29–35 | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Demo 1 terminada: cotización automática con n8n |
+| 6 | 36–42 | 2 · Construir (atender y medir) | 5, 7 + datos tabulares | Demo 2: asistente de WhatsApp con traspaso a un humano |
+| 7 | 43–49 | 3 · Pensar como consultor (base) | 8-I, 10, 11-B/I | Política de uso de IA y propuesta para una empresa ficticia |
+| 8 | 50–54 | 3 · Pensar como consultor (cierre) | 10, 11-B/I | Propuesta completa y revisión de los criterios de paso a la Fase 2 (flujo 7.10) |
 
-La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este calendario: añadió ideas a bloques que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes del 15 de diciembre ([[programacion-y-bases-de-datos]]).
+El contador de casillas y el avance están en [[curriculo]]: **Hechas: N / 54 · Faltan: N h.**
+
+La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este plan: añadió ideas a bloques que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes de completar las 54 sesiones ([[programacion-y-bases-de-datos]]).
 
 Los bloques 6, 9, 11-A y 12 quedan para la Fase 2. El detalle de cada etapa (cursos, lecturas y ejercicios) está en las guías de etapa de `wiki/11-conocimiento-ia/`, empezando por [[guia-etapa-1]].
 
@@ -693,7 +697,7 @@ Los bloques 6, 9, 11-A y 12 quedan para la Fase 2. El detalle de cada etapa (cur
 
 1. Ejecuta el flujo de **Arranque (7.1)**.
 2. Si la estructura ya existe, abre la sesión con el flujo 7.11 (en una copia local, sincroniza primero con `git pull`), ejecuta `python3 herramientas/revisar_wiki.py`, lee `index.md`, `00-panorama/tesis-arvyon.md` y [[curriculo]], y dime en 10 líneas cómo está el segundo cerebro y **en qué fase está Arvyon**.
-3. **Fase 1 (aprender):** mira el avance marcado en [[curriculo]] y la guía de la etapa en curso, y propón **la sesión de estudio de hoy**: qué curso o lectura toca, qué ejercicio hacer y qué preguntas de comprobación harás al final.
+3. **Fase 1 (aprender):** mira el avance marcado en [[curriculo]] y la guía de la etapa en curso, y propón **la siguiente sesión de estudio**: qué curso o lectura toca, qué ejercicio hacer y qué preguntas de comprobación harás al final.
 4. **Fase 2 (actuar):** propón el sprint en curso de la sección 10.
 
 ## ===== FIN DEL PROMPT =====

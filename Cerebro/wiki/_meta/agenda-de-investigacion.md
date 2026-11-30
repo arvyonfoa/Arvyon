@@ -6,7 +6,7 @@ confianza: media
 resumen: "Sprints de investigación de 2 semanas, en pausa durante la fase de aprendizaje; con tareas, entregables y criterio de terminado."
 fuentes: []
 creado: 2026-11-03
-actualizado: 2026-11-03
+actualizado: 2026-11-30
 revisar_antes: 2027-02-03
 etiquetas: []
 ---
@@ -52,7 +52,7 @@ Es el plan de trabajo del segundo cerebro. Las preguntas detalladas viven en cad
 - **Terminado cuando:** los socios aprueban el plan del trimestre 2.
 
 ## Antes de los sprints: estudio
-El plan de 12 semanas de [[curriculo]] va primero.
+El plan de 54 sesiones de [[curriculo]] va primero.
 
 ## Conexiones
 - [[preguntas-abiertas]]: la versión corta.

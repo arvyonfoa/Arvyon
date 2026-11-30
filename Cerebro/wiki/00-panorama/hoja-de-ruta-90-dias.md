@@ -6,7 +6,7 @@ confianza: media
 resumen: "Plan Fundar–Validar–Vender de los primeros 3 meses con sus metas, en forma de casillas."
 fuentes: ["[[presentacion-socios-2026-10]]"]
 creado: 2026-11-03
-actualizado: 2026-11-03
+actualizado: 2026-11-30
 revisar_antes: 2027-02-03
 etiquetas: []
 ---
@@ -42,6 +42,6 @@ Son tres meses para pasar de la idea a los primeros 3 clientes que pagan, con un
 
 ## Conexiones
 - [[agenda-de-investigacion]]: los sprints de investigación van en paralelo a estos meses.
-- [[curriculo]]: el plan de estudio de 12 semanas sigue este calendario.
+- [[curriculo]]: el plan de estudio de 54 sesiones va antes de estos meses.
 - [[embudo]]: las metas del mes 2 y 3 son métricas del embudo.
 - [[registro-de-riesgos]]: lo que puede retrasar el plan.

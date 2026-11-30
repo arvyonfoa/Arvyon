@@ -6,7 +6,7 @@ confianza: media
 resumen: "El arnés es todo lo que rodea al modelo en un agente (instrucciones, memoria, herramientas, permisos y comprobaciones); diseñarlo bien es el harness engineering."
 fuentes: ["[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]", "[[2026-10-youtube-eric-risco-software-factory]]"]
 creado: 2026-11-11
-actualizado: 2026-11-12
+actualizado: 2026-11-30
 revisar_antes: 2027-11-11
 etiquetas: [fase-1, agentes]
 ---
@@ -56,7 +56,7 @@ Cuando un error se repite, la persona mejora una guía o añade un sensor. El ob
 | El flujo de ingesta en 12 pasos | Línea de una [[fabrica-de-ia]] |
 
 - **Con clientes (Fase 2):** todo asistente o automatización se entrega con sus guías (instrucciones, base de conocimiento) y sus sensores (comprobaciones, registro, traspaso a un humano) ([[proceso-de-entrega]]).
-- **En el estudio:** el concepto entra en la semana 2, junto a [[prompting-para-empresas]]: escribir buenas instrucciones es construir guías.
+- **En el estudio:** el concepto entra en el tramo 2, junto a [[prompting-para-empresas]]: escribir buenas instrucciones es construir guías.
 - **Lo que no hacemos por ahora:** construir arneses para agentes de programación. Es trabajo de programadores ([[pi-coding-agent]]).
 
 ## Ejemplos

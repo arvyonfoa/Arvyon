@@ -3,18 +3,18 @@ tipo: estudio
 area: conocimiento
 estado: borrador
 confianza: media
-resumen: "Guía detallada de la Etapa 1: calendario de 2 semanas, cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
+resumen: "Guía detallada de la Etapa 1: calendario de 21 sesiones (sin fechas), cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
 fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-barrido-ligero-competidores]]", "[[2026-11-comision-europea-faq-alfabetizacion-ia]]"]
 creado: 2026-11-08
-actualizado: 2026-11-08
-revisar_antes: 2027-02-08
+actualizado: 2026-11-30
+revisar_antes: 2027-02-28
 etiquetas: [fase-1, etapa-1]
 ---
 
-# Guía de la Etapa 1 · Usar la IA con criterio (9–22 de noviembre)
+# Guía de la Etapa 1 · Usar la IA con criterio (21 sesiones)
 
 ## En una frase
-En dos semanas pasas de «uso ChatGPT de vez en cuando» a **entender, usar y explicar la IA con criterio**, que es exactamente lo que vas a enseñar en el paquete [[paquetes-estandar|Inicia]].
+En 21 sesiones de una hora pasas de «uso ChatGPT de vez en cuando» a **entender, usar y explicar la IA con criterio**, que es exactamente lo que vas a enseñar en el paquete [[paquetes-estandar|Inicia]].
 
 ## Qué vas a poder hacer al terminar (objetivos)
 1. Explicar en 5 minutos, sin tecnicismos, qué es la IA generativa, qué hace bien, en qué falla y por qué.
@@ -26,20 +26,23 @@ En dos semanas pasas de «uso ChatGPT de vez en cuando» a **entender, usar y ex
 Corresponde a los bloques [[fundamentos-llm]] (1), [[prompting-para-empresas]] (2), [[herramientas-para-pymes]] (3) y el nivel básico de [[gobernanza-y-regulacion]] (8) del [[curriculo]].
 
 > [!tip] Supuesto de dedicación
-> El plan supone unas **10 horas por semana** (unas 2 horas al día, 5 días). Si tienes menos, recorta los recursos marcados como complementarios, nunca los ejercicios.
+> El plan supone **1 hora por sesión**, sin días fijos, hasta completar 21 sesiones en la Etapa 1. Si un día no puedes estudiar, no pasa nada: la siguiente sesión continúa donde quedaste. Nunca recortes los ejercicios.
 
-## Calendario
-| Día | Semana 1 · Entender (9–15 nov) | Semana 2 · Practicar (16–22 nov) |
-|---|---|---|
-| Lunes | IA Para Todos: módulo 1 | AI Fluency: lecciones 1–4 (Delegación) |
-| Martes | IA Para Todos: módulo 2 | AI Fluency: lecciones 5–8 (Descripción) + ejercicio de la biblioteca de instrucciones |
-| Miércoles | IA Para Todos: módulos 3 y 4 | AI Fluency: lecciones 9–12 (Discernimiento y Diligencia) |
-| Jueves | Elements of AI: módulo 1 (¿Qué es la IA?) | Práctica: tabla de herramientas y privacidad |
-| Viernes | Elements of AI: módulo 3 (Aplicaciones reales) | Práctica: comparar 3 asistentes en una tarea real |
-| Fin de semana | Elements of AI: módulo 6 (Implicaciones) + «Cointeligencia» capítulos 1–3 | «Cointeligencia» capítulos 4 en adelante + lectura oficial de la UE (30 min) + explicación grabada de 5 min |
-| Todos los días | Bitácora de 10 minutos: para qué usaste la IA hoy, qué funcionó y qué falló | Igual |
+## Calendario (21 sesiones)
+No hay días fijos: avanza una sesión cada vez que tengas una hora. Si un día no puedes, retomas en la siguiente sesión.
 
-Los módulos 2, 4 y 5 de Elements of AI (resolución de problemas, aprendizaje automático y redes neuronales) se pueden completar en segundo plano hasta el 15 de diciembre.
+| Sesión | Tramo 1 · Entender (1–7) | Tramo 2 · Practicar (8–14) | Tramo 3 · Cerrar (15–21) |
+|---|---|---|---|
+| 1 | IA Para Todos: módulo 1 | AI Fluency: lecciones 1–4 (Delegación) | Elements of AI: módulo 6 (Implicaciones) |
+| 2 | IA Para Todos: módulo 2 | AI Fluency: lecciones 5–8 (Descripción) | Lectura oficial de la UE (30 min) + apuntes |
+| 3 | IA Para Todos: módulo 3 | AI Fluency: lecciones 9–12 (Discernimiento y Diligencia) | Ejercicio 5: comparar 3 asistentes en una tarea real |
+| 4 | IA Para Todos: módulo 4 | Ejercicio 4: biblioteca de 15 instrucciones (ventas y atención) | Ejercicio 1: guion de la explicación de 5 min |
+| 5 | Elements of AI: módulo 1 (¿Qué es la IA?) | Ejercicio 4: biblioteca de 15 instrucciones (administración y prueba) | Grabar y transcribir la explicación de 5 min |
+| 6 | Elements of AI: módulo 3 (Aplicaciones reales) | Ejercicio 3: tabla de herramientas y privacidad | Repaso de las preguntas de comprobación y corrección de lagunas |
+| 7 | Repaso + bitácora + preguntas del tramo 1 | Repaso + bitácora + preguntas del tramo 2 | Cierre de la Etapa 1: entregables, bitácora y avance |
+| Cada sesión | Bitácora de 10 minutos: para qué usaste la IA, qué funcionó y qué falló | Igual | Igual |
+
+«Cointeligencia» (capítulos 1–3 en el tramo 1 y 4 en adelante en el tramo 3) y los módulos 2, 4 y 5 de Elements of AI son lectura de fondo: no ocupan la hora de la sesión y se pueden completar hasta terminar la Fase 1.
 
 ## Recursos núcleo
 
@@ -107,15 +110,20 @@ La investigación muestra cinco huecos entre lo que enseñan los cursos y lo que
 5. **Comparación de 3 asistentes** en una tarea real (por ejemplo, responder 20 preguntas frecuentes de una clínica): calidad, errores, tiempo y costo ([[fundamentos-llm]]).
 
 ## Preguntas de comprobación
-**Fin de la semana 1**
+**Fin del tramo 1**
 - ¿Por qué una IA generativa puede inventar un dato con total seguridad?
 - ¿Qué dos preguntas te haces para saber si un proyecto de IA vale la pena en una empresa?
 - Da 3 ejemplos de tareas de una pyme colombiana donde la IA ayuda y 2 donde no conviene usarla.
 
-**Fin de la semana 2**
+**Fin del tramo 2**
 - Explica las 4D de la fluidez en IA con un ejemplo de atención al cliente.
 - ¿Qué diferencia hay, en cuanto a datos, entre usar un asistente gratuito y uno con plan de empresa?
+- ¿Cómo verificas una respuesta de la IA antes de usarla con un cliente?
+
+**Fin del tramo 3**
 - ¿Qué exige hoy el artículo 4 del Reglamento Europeo de IA y qué cambió en 2026?
+- Haz la explicación de 5 minutos sin leer y sin tecnicismos. ¿Qué parte te trabó?
+- ¿Qué herramienta elegirías para una pyme que ya paga Microsoft 365 y por qué?
 
 ## Lo que la competencia te dice sobre esta etapa
 Según [[capacidades-de-la-competencia]], la capacitación que ya se vende en Colombia cubre: fundamentos, productividad y documentación, ventas y servicio al cliente, análisis de datos sin código, seguridad y política interna, y automatización. **La Etapa 1 cubre los tres primeros y la base de seguridad**; el resto llega en las etapas 2 y 3. Para diferenciarte, tu taller debe incluir lo que ellos no destacan: el estándar europeo (alfabetización según el Reglamento de IA) y la medición del antes y el después.

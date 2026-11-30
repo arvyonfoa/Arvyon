@@ -6,7 +6,7 @@ confianza: media
 resumen: "Proceso repetible y auditable con IA dentro, hecho de pasos de código, pasos de agente y aprobación humana; sirve como criterio de diagnóstico para cualquier proceso de una empresa."
 fuentes: ["[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]"]
 creado: 2026-11-11
-actualizado: 2026-11-11
+actualizado: 2026-11-30
 revisar_antes: 2027-11-11
 etiquetas: [fase-1, agentes]
 ---
@@ -51,7 +51,7 @@ El video enseña la línea de montaje. Esto es lo que le falta, según las empre
 12. Saber cuándo no montar una fábrica.
 
 > [!tip] Supuesto
-> El tamaño de un cambio no es su riesgo: un texto legal es pequeño y puede tener consecuencias grandes. La puerta humana debe decidirse por lo que está en juego (dinero, datos personales, textos legales) y no por el tamaño. Se valida al diseñar la demo de la semana 4 ([[ia-en-whatsapp-y-atencion]]).
+> El tamaño de un cambio no es su riesgo: un texto legal es pequeño y puede tener consecuencias grandes. La puerta humana debe decidirse por lo que está en juego (dinero, datos personales, textos legales) y no por el tamaño. Se valida al diseñar la demo del tramo 6 ([[ia-en-whatsapp-y-atencion]]).
 
 ## Cómo lo aplicamos en Arvyon
 - **En el diagnóstico:** las doce piezas son la lista de preguntas que separa una propuesta seria de una demostración: ¿cómo sabemos que lo hizo bien?, ¿cuánto cuesta cada caso?, ¿quién aprueba qué?, ¿qué pasa si se equivoca?, ¿cómo lo deshacemos? ([[diagnostico-expres]], para la Fase 2).
@@ -60,7 +60,7 @@ El video enseña la línea de montaje. Esto es lo que le falta, según las empre
 - **Lo que no hacemos:** montar una fábrica de código. Exige programar y no es lo que compra una pyme ([[programacion-y-bases-de-datos]]).
 
 ## Ejemplos
-**Ferretería ficticia: cotizaciones por WhatsApp** (ejemplo inventado para estudiar; coincide con la demo 1 de la semana 3 del [[curriculo]]):
+**Ferretería ficticia: cotizaciones por WhatsApp** (ejemplo inventado para estudiar; coincide con la demo 1 de los tramos 4 y 5 del [[curriculo]]):
 
 | # | Paso | Tipo | Cómo se revisa |
 |---|---|---|---|
