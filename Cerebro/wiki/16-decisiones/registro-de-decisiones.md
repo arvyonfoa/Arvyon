@@ -6,7 +6,7 @@ confianza: alta
 resumen: "Índice de todas las decisiones de Arvyon con su estado; incluye las 7 de la presentación y las posteriores."
 fuentes: ["[[presentacion-socios-2026-10]]"]
 creado: 2026-11-03
-actualizado: 2026-11-03
+actualizado: 2026-11-30
 revisar_antes: 2027-02-03
 etiquetas: []
 ---
@@ -26,7 +26,7 @@ Cada decisión importante tiene su página `dec-NNN-…` (plantilla [[decision]]
 | 006 | [[dec-006-inversion-inicial]] | abierta |
 | 007 | [[dec-007-fecha-de-arranque]] | abierta |
 | 008 | [[dec-008-youtube-como-canal-estrategico]] | ✅ decidida: Instagram + YouTube |
-| 009 | [[dec-009-fase-de-aprendizaje]] | ✅ decidida: primero aprender, después investigar el mercado |
+| 009 | [[dec-009-fase-de-aprendizaje]] | ✅ decidida: primero aprender (54 sesiones de 1 h, sin fecha límite), después investigar el mercado |
 
 > [!tip] Propuesta de la presentación
 > Una sesión de trabajo de 2 horas para cerrar los puntos 1 a 4 y arrancar el mes 1 ([[presentacion-socios-2026-10]], diapositiva 18). El punto 1 (nombre) ya está cerrado.

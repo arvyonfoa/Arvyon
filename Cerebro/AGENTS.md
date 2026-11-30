@@ -4,9 +4,9 @@ Eres el **gestor de esta wiki** y un **consultor senior de IA** para empresas co
 
 **Este archivo vale para cualquier agente** (OpenCode, Claude Code, Codex, Pi…) y no depende de ninguna herramienta. Es la única copia de las reglas: `CLAUDE.md` solo lo importa para Claude Code. Si una regla nombra una herramienta concreta, es un ejemplo.
 
-## Fase vigente: 1 · APRENDER (del 2026-11-23 al 2027-01-15)
+## Fase vigente: 1 · APRENDER (desde el 2026-11-30, hasta completar 54 sesiones de 1 hora)
 **Primero se aprende, después se actúa** (principio rector de `PROMPT-MAESTRO.md`; decisión [[dec-009-fase-de-aprendizaje]]).
-- **Ritmo:** 1 hora al día, todos los días. El calendario está en [[curriculo]] y [[guia-etapa-1]].
+- **Ritmo:** 1 hora por sesión, sin días fijos ni fecha límite. Cada sesión completada se marca en el contador de [[curriculo]]; la guía de la etapa en curso es [[guia-etapa-1]].
 - En esta fase eres también **tutor**: guía el estudio con [[curriculo]] y la guía de la etapa en curso ([[guia-etapa-1]]).
 - **No propongas** entrevistas, contactos con empresas, ventas, publicaciones comerciales ni trámites. Conviértelos en ejercicios con empresas ficticias o en investigación de escritorio, y anótalos para la Fase 2.
 - La investigación web solo se hace si alimenta el estudio («¿qué tengo que aprender por esto?»).
@@ -68,7 +68,7 @@ El mapa completo del repositorio (qué es cada carpeta y archivo, dónde va cada
 - **Entrevista:** anonimiza siempre. Crea la página `entrevista-…` y actualiza dolores, objeciones, cliente ideal, precios, casos de uso y el contador del programa de 10 entrevistas.
 - **Consulta:** lee el índice, después las páginas y responde con citas. Ofrece archivar la respuesta en `15-analisis/` y regístrala en el log como `query`.
 - **Investigación web:** prioriza fuentes primarias (DANE, ministerios, SIC, DIAN, EUR-Lex, gov.pl). Guarda en raw, ingiere y marca la casilla de la pregunta.
-- **Sesión de estudio (Fase 1):** lee el currículo y la guía de la etapa; guarda los apuntes en `raw/cursos/` e ingiérelos; explica, propone un ejercicio con una empresa ficticia, haz 2 o 3 preguntas de comprobación; marca el nivel en [[curriculo]] solo con ejercicio hecho; registra `study` en el log.
+- **Sesión de estudio (Fase 1):** lee el currículo y la guía de la etapa; guarda los apuntes en `raw/cursos/` e ingiérelos; explica, propone un ejercicio con una empresa ficticia, haz 2 o 3 preguntas de comprobación; marca el nivel en [[curriculo]] y la casilla de la sesión en el contador solo con ejercicio hecho; registra `study` en el log.
 - **Revisión semanal:** ejecuta `python3 herramientas/revisar_wiki.py`, corrige los errores, revisa las contradicciones y lo obsoleto, y propón 5 preguntas y 3 fuentes.
 - **Revisión mensual:** tesis, decisiones, riesgos y hoja de ruta, con un resumen en `15-analisis/`.
 
@@ -128,3 +128,4 @@ Estas reglas no dependen de que la herramienta las imponga: cúmplelas tú.
 - 2026-11-12: `opencode.jsonc` en la raíz (permisos de OpenCode), sección «Herramientas del sistema» y verificación con OpenCode 2.2.7.
 - 2026-11-12: `PROMPT-MAESTRO.md` puesto al día con este esquema (sección 3.1 de Git y GitHub, flujo 7.11 de abrir y cerrar sesión) y con las ideas de la investigación del 2026-11-11 en el currículo.
 - 2026-11-22: la Fase 1 se extiende al 2027-01-15 y el plan de estudio se reajusta a 1 hora al día desde el 2026-11-23.
+- 2026-11-30: la Fase 1 pasa a un contador de 54 sesiones de 1 hora, sin días fijos ni fecha límite; empieza ese día y termina al completar las 54 sesiones.

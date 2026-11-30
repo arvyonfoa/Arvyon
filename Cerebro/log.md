@@ -185,3 +185,18 @@
 - Manual: no se tocó (solo se actualiza cuando el fundador lo pide). Queda desactualizado en las fechas de la Fase 1 y en la tabla del plan; avisado el fundador.
 - `revisar_wiki.py`: 115 páginas, 0 errores, 0 avisos. `mapa.py`: sin cambios de estructura.
 - Siguiente: empezar el 2026-11-23 con «IA Para Todos», módulo 1, y guardar el apunte en `raw/cursos/`.
+
+## [2026-11-30] decision | Fase 1 por 54 sesiones de 1 hora, sin fecha límite
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], [[dec-009-fase-de-aprendizaje]], [[registro-de-decisiones]], [[tesis-arvyon]], [[programacion-y-bases-de-datos]], [[pi-coding-agent]], [[evaluacion-video-software-factory]], [[fabrica-de-ia]], [[arnes-de-agentes]], [[enrutamiento-de-modelos]], [[automatizacion-de-procesos]], [[agenda-de-investigacion]], [[hoja-de-ruta-90-dias]]
+- El fundador empieza a estudiar el 2026-11-30 y sustituye el calendario con fechas por un contador de **54 sesiones de 1 hora**, sin días fijos ni fecha límite. Cada sesión o apunte completado se descuenta de la meta; la Fase 1 termina al completar las 54 sesiones.
+- `curriculo.md`: plan por 8 tramos (7 sesiones cada uno; el último, 5), contador visual de 54 casillas y flujo de registro por sesión. `guia-etapa-1.md`: 21 sesiones en 3 tramos, sin fechas.
+- `dec-009`: fase desde el 2026-11-30, revisión al completar las 54 sesiones y nota del cambio. `AGENTS.md`, `PROMPT-MAESTRO.md` (tabla de fases y §9.3), `index.md` y [[tesis-arvyon]]: fase, plan y fechas nuevos. Las referencias al 15 de enero de 2027 pasan a «al completar las 54 sesiones»; las semanas del plan pasan a tramos en [[programacion-y-bases-de-datos]], [[pi-coding-agent]], [[evaluacion-video-software-factory]], [[fabrica-de-ia]], [[arnes-de-agentes]], [[enrutamiento-de-modelos]], [[automatizacion-de-procesos]], [[agenda-de-investigacion]] y [[hoja-de-ruta-90-dias]].
+- Manual: actualizado a v2.3 (ver la entrada siguiente).
+- `revisar_wiki.py`: 115 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- Siguiente: hacer la sesión 1 con «IA Para Todos», módulo 1, guardar el apunte en `raw/cursos/` y marcar la casilla 1 del contador.
+
+## [2026-11-30] schema | Manual Cerebro Arvyon v2.3: la Fase 1 por sesiones
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], [[dec-009-fase-de-aprendizaje]]
+- Manual v2.3: píldora y portada al 30 de noviembre, tabla de estado, historial de versiones, tarjeta de la Fase 1, ejemplo de commit, respuesta de arranque, línea de tiempo, historial del proyecto, sección y tabla de la Fase 1 por tramos, fila de `dec-009`, glosario y pie.
+- `index.md` cita la versión nueva del manual.
+- `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
