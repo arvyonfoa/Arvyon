@@ -226,3 +226,12 @@
 - Verificación: la definición de Samuel es una **atribución dudosa** (no aparece literalmente en su artículo de 1959) y el programa jugaba mejor que Samuel, no que «el inventor del juego»; los cinco pasos del *AI Transformation Playbook* (2018) quedan confirmados y el video solo resume tres; «la IA es la nueva electricidad» es de Ng (Stanford, 2017); los límites de 2019 sobre informes de 50 páginas y respuestas empáticas están **superados en parte** por los agentes de investigación y los LLM de 2026, aunque siguen exigiendo verificación; el 15 % de prima por renovación es una ilustración, no un dato.
 - `revisar_wiki.py` y `mapa.py`: ver el cierre de la sesión.
 - La sesión sigue en **0/54**: faltan el ejercicio de la ferretería y las preguntas de comprobación.
+
+## [2026-12-01] schema | Skill `pdf-moderno` y PDF del plan de estudio completo
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]]
+- Skill nueva en `.agents/skills/pdf-moderno/`: `SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py`, con puntero en `.claude/skills/pdf-moderno/`. Renderiza HTML y CSS a PDF con Edge o Chrome en modo headless y revisa el resultado página por página con PyMuPDF.
+- Carpeta nueva `Cerebro/salidas/` para entregables (el `.html` fuente y el `.pdf`); `_vista/` queda ignorada en `.gitignore`. Se actualizan la skill `estructura-cerebro`, su `mapa.py` y `PROMPT-MAESTRO.md` §4.
+- Entregable: `Cerebro/salidas/2026-12-01-plan-de-estudio.pdf` (12 páginas, A4). Cubre el principio rector, las tres etapas, los 12 bloques con el porqué de cada uno, los 8 tramos de la Fase 1, los cursos de la Etapa 1, las Etapas 2 y 3, la Fase 2 (criterios, 90 días y sprints) y el ritual de cada sesión.
+- Verificado contra [[curriculo]] y [[guia-etapa-1]]: tramos, sesiones, cursos y contador 0/54 coinciden. `revisar_pdf.py`: 12 páginas, sin páginas vacías.
+- Siguiente: el fundador revisa el PDF; la sesión 1 sigue abierta hasta hacer el ejercicio o las preguntas.
+

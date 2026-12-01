@@ -32,7 +32,9 @@ El script imprime el árbol real con el número de archivos de cada carpeta y av
 | `README.md` | Presentación del repositorio para humanos |
 | `opencode.jsonc` | Permisos de OpenCode: pregunta antes de `git push` y deniega subir a `main`, el *force push* y unir *pull requests* |
 | `.agents/skills/estructura-cerebro/` | Esta skill: `SKILL.md` y `mapa.py` |
+| `.agents/skills/pdf-moderno/` | Skill para generar PDF: `SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py` |
 | `.claude/skills/estructura-cerebro/` | Puntero a esta skill, para Claude Code. Sin contenido propio |
+| `.claude/skills/pdf-moderno/` | Puntero a la skill de PDF, para Claude Code. Sin contenido propio |
 | `Cerebro/` | El segundo cerebro. **Todo el trabajo ocurre aquí** |
 
 ### `Cerebro/` (también es la bóveda de Obsidian)
@@ -47,6 +49,7 @@ El script imprime el árbol real con el número de archivos de cada carpeta y av
 | `log.md` | Registro cronológico. Solo se añaden entradas al final | Agente, en cada sesión |
 | `herramientas/revisar_wiki.py` | Revisión de salud: debe dar 0 errores | Agente |
 | `manual/manual-cerebro-arvyon.html` | Manual para humanos, en un solo archivo | Agente, **solo si el fundador lo pide** |
+| `salidas/` | Entregables generados: PDF, presentaciones y su HTML fuente | Agente |
 | `raw/` | Capa 1: fuentes originales. **Inmutable** | Solo se añaden archivos nuevos |
 | `wiki/` | Capa 2: lo que escribe el agente | Agente |
 | `.obsidian/` | Configuración compartida de Obsidian | No se toca sin pedirlo |
@@ -110,6 +113,7 @@ El script imprime el árbol real con el número de archivos de cada carpeta y av
 | Dato que falta o afirmación sin confirmar | — | `_meta/lagunas.md` y un recuadro «Por verificar» |
 | Término nuevo | — | `_meta/glosario.md` |
 | Idea de contenido | — | `07-marketing-canales/sistema-de-contenido.md` |
+| Entregable para el fundador (PDF, presentación) | — | `salidas/` (el `.html` fuente y el `.pdf`); se registra en `log.md` |
 
 ## 4. Qué se actualiza junto
 

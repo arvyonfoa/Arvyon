@@ -23,7 +23,9 @@ RAIZ = {
     "README.md": "presentación del repositorio",
     "opencode.jsonc": "permisos de OpenCode",
     ".agents/skills/estructura-cerebro/SKILL.md": "esta skill",
+    ".agents/skills/pdf-moderno/SKILL.md": "skill para generar PDF",
     ".claude/skills/estructura-cerebro/SKILL.md": "puntero a la skill, para Claude Code",
+    ".claude/skills/pdf-moderno/SKILL.md": "puntero a la skill de PDF, para Claude Code",
     "Cerebro": "el segundo cerebro",
 }
 EN_CEREBRO = {
@@ -35,6 +37,7 @@ EN_CEREBRO = {
     "log.md": "registro; solo se añade",
     "herramientas/revisar_wiki.py": "revisión de salud",
     "manual/manual-cerebro-arvyon.html": "manual para humanos (un solo archivo)",
+    "salidas": "entregables generados (PDF, presentaciones)",
 }
 RAW = {
     "00-internos": "presentaciones, actas y notas propias",

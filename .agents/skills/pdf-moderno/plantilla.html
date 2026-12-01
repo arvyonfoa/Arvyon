@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Plantilla · PDF moderno</title>
+<style>
+  /* ====== AJUSTES DE PÁGINA ====== */
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #1d2a25;
+    background: #e9e4d8;
+    font-size: 10pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ====== PÁGINA ====== */
+  .page {
+    width: 210mm; height: 297mm;
+    padding: 16mm 17mm 14mm;
+    background: #fbf8f1;
+    position: relative;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .page-head {
+    display: flex; justify-content: space-between;
+    font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase;
+    color: #7d8b82; border-bottom: 1px solid #d8d0bf;
+    padding-bottom: 3mm; margin-bottom: 8mm;
+  }
+  .page-foot {
+    position: absolute; left: 17mm; right: 17mm; bottom: 9mm;
+    display: flex; justify-content: space-between;
+    font-size: 7.5pt; color: #8a958d;
+    border-top: 1px solid #ded7c8; padding-top: 3mm;
+  }
+
+  /* ====== TIPOGRAFÍA ====== */
+  .eyebrow {
+    font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase;
+    color: #b06f1f; font-weight: 600; margin-bottom: 2mm;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30pt; line-height: 1.05; font-weight: 400;
+    letter-spacing: -.01em; margin: 0 0 4mm; color: #16352b;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15pt; font-weight: 400; margin: 0 0 2.5mm; color: #16352b;
+  }
+  h3 { font-size: 9pt; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 1.5mm; color: #6d7b72; }
+  p { margin: 0 0 3mm; }
+  .lead { font-size: 11pt; color: #44534c; line-height: 1.5; margin-bottom: 6mm; }
+  .small { font-size: 8.5pt; color: #5f6d65; }
+  .muted { color: #7d8b82; }
+  .accent { color: #b06f1f; }
+  strong { font-weight: 600; color: #16352b; }
+
+  /* ====== PORTADA ====== */
+  .cover {
+    background: #16352b; color: #f6f1e7;
+    padding: 24mm 22mm 18mm;
+  }
+  .cover .brand {
+    font-size: 8pt; letter-spacing: .28em; text-transform: uppercase;
+    color: #c9b98f; margin-bottom: 40mm;
+  }
+  .cover .eyebrow { color: #d9a45a; }
+  .cover h1 { color: #f6f1e7; font-size: 52pt; line-height: .98; margin-bottom: 8mm; }
+  .cover .sub { font-size: 14pt; line-height: 1.45; color: #d8d2c1; max-width: 150mm; }
+  .cover .rule { width: 30mm; height: 2px; background: #d9a45a; margin: 12mm 0; }
+  .cover .meta { font-size: 9pt; color: #b9c3b6; letter-spacing: .04em; }
+  .cover .foot {
+    position: absolute; left: 22mm; right: 22mm; bottom: 16mm;
+    display: flex; justify-content: space-between;
+    font-size: 8pt; color: #9fb0a3; border-top: 1px solid #35584a; padding-top: 4mm;
+  }
+
+  /* ====== COMPONENTES ====== */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .card {
+    background: #fffdf8; border: 1px solid #ddd5c4; border-radius: 4px;
+    padding: 5mm; break-inside: avoid;
+  }
+  .card .num {
+    font-family: Georgia, serif; font-size: 20pt; line-height: 1;
+    color: #b06f1f; margin-bottom: 2mm;
+  }
+  .card h2 { font-size: 13pt; margin-bottom: 2mm; }
+  .card p { font-size: 9pt; margin-bottom: 2mm; }
+  .card .tag { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .08em; color: #7d8b82; }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 6mm 0; }
+  .stat { border-top: 2px solid #16352b; padding-top: 3mm; }
+  .stat .n { font-family: Georgia, serif; font-size: 34pt; line-height: 1; color: #16352b; }
+  .stat .l { font-size: 8pt; text-transform: uppercase; letter-spacing: .1em; color: #6d7b72; margin-top: 1mm; }
+
+  .callout {
+    background: #f4ecdc; border-left: 3px solid #b06f1f;
+    padding: 4mm 5mm; margin: 5mm 0; break-inside: avoid;
+  }
+  .callout p { margin: 0; font-size: 9.5pt; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 8.5pt; margin: 3mm 0; }
+  th {
+    text-align: left; font-size: 7pt; text-transform: uppercase; letter-spacing: .09em;
+    color: #6d7b72; border-bottom: 1.5px solid #16352b; padding: 2mm;
+  }
+  td { border-bottom: 1px solid #e3dccd; padding: 2.2mm 2mm; vertical-align: top; }
+  tr:nth-child(even) td { background: #f7f2e7; }
+  td.r, th.r { text-align: right; }
+
+  .bar { height: 2mm; background: #e2dbcb; border-radius: 1mm; overflow: hidden; margin: 2mm 0 1mm; }
+  .bar span { display: block; height: 100%; background: #b06f1f; }
+
+  .timeline { border-left: 2px solid #16352b; padding-left: 6mm; margin-left: 2mm; }
+  .tl-item { position: relative; margin-bottom: 5mm; break-inside: avoid; }
+  .tl-item::before {
+    content: ""; position: absolute; left: -7.4mm; top: 1.4mm;
+    width: 2.6mm; height: 2.6mm; border-radius: 50%; background: #b06f1f;
+  }
+
+  .checklist { list-style: none; padding: 0; margin: 3mm 0; }
+  .checklist li { padding-left: 7mm; position: relative; margin-bottom: 2.5mm; font-size: 9.5pt; }
+  .checklist li::before {
+    content: ""; position: absolute; left: 0; top: 1.2mm;
+    width: 3.2mm; height: 3.2mm; border: 1.5px solid #b06f1f; border-radius: 1px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PORTADA ============ -->
+<section class="page cover">
+  <div class="brand">ARVYON · SEGUNDO CEREBRO</div>
+  <div class="eyebrow">Documento de ejemplo</div>
+  <h1>Título<br>del documento</h1>
+  <div class="rule"></div>
+  <div class="sub">Una frase que explique qué contiene este PDF y para quién está escrito.</div>
+  <div class="foot">
+    <span>Arvyon · 2026</span>
+    <span>01 / 02</span>
+  </div>
+</section>
+
+<!-- ============ PÁGINA DE CONTENIDO ============ -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · DOCUMENTO</span><span>SECCIÓN 01</span></div>
+
+  <div class="eyebrow">La idea</div>
+  <h1>Un título que se entienda sin leer el resto.</h1>
+  <p class="lead">Una entradilla de dos o tres líneas que resuma el argumento de la página. Después, el detalle en párrafos cortos.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="num">01</div>
+      <h2>Primer bloque</h2>
+      <p>Explicación breve. Una idea por tarjeta.</p>
+      <div class="tag">Etiqueta</div>
+    </div>
+    <div class="card">
+      <div class="num">02</div>
+      <h2>Segundo bloque</h2>
+      <p>Explicación breve. Una idea por tarjeta.</p>
+      <div class="tag">Etiqueta</div>
+    </div>
+  </div>
+
+  <div class="callout"><p><strong>Idea clave:</strong> el dato o la regla que el lector debe recordar si solo lee una línea.</p></div>
+
+  <table>
+    <thead><tr><th>Columna</th><th>Qué muestra</th><th class="r">Cifra</th></tr></thead>
+    <tbody>
+      <tr><td>Fila uno</td><td>Descripción breve</td><td class="r">54</td></tr>
+      <tr><td>Fila dos</td><td>Descripción breve</td><td class="r">12</td></tr>
+      <tr><td>Fila tres</td><td>Descripción breve</td><td class="r">3</td></tr>
+    </tbody>
+  </table>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>02 / 02</span></div>
+</section>
+
+</body>
+</html>

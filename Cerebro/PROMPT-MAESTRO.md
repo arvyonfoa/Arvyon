@@ -127,6 +127,7 @@ Cerebro/
 ├── log.md              ← "## [AAAA-MM-DD] tipo | título" (tipos: setup, ingest, query, research, study, lint, decision, schema)
 ├── herramientas/revisar_wiki.py   ← revisión automática de salud de la wiki
 ├── manual/manual-cerebro-arvyon.html   ← manual para humanos (un solo archivo; solo cambia si el fundador lo pide)
+├── salidas/            ← entregables generados: PDF, presentaciones y su HTML fuente
 ├── raw/                ← INMUTABLE
 │   ├── 00-internos/       presentaciones, actas de socios, notas propias
 │   ├── articulos/         artículos web (Obsidian Web Clipper)
@@ -163,6 +164,7 @@ Cerebro/
 `Cerebro/` vive dentro del repositorio `arvyonfoa/Arvyon`. En la raíz del repositorio hay, además:
 - otro `AGENTS.md` corto (con su `CLAUDE.md`) que remite a `Cerebro/AGENTS.md`, para que el agente encuentre las reglas aunque se abra en la raíz;
 - la skill **`estructura-cerebro`**, en `.agents/skills/estructura-cerebro/` (`SKILL.md` y `mapa.py`), con un puntero en `.claude/skills/estructura-cerebro/` para Claude Code;
+- la skill **`pdf-moderno`**, en `.agents/skills/pdf-moderno/` (`SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py`), con un puntero en `.claude/skills/pdf-moderno/`, para generar los PDF de `salidas/`;
 - `opencode.jsonc`, con los permisos de OpenCode para este repositorio.
 
 **La skill es el mapa; este prompt y `AGENTS.md` son las reglas.** La skill dice qué es cada carpeta y cada archivo, dónde se guarda cada cosa y qué archivos se actualizan juntos. Su script `mapa.py` imprime la estructura real y avisa si no coincide con el mapa. Cárgala al empezar la sesión y antes de crear, mover o renombrar un archivo; si tu herramienta no carga skills, lee el archivo directamente. Si cambias la estructura, actualiza en el mismo commit esta sección y la skill.
