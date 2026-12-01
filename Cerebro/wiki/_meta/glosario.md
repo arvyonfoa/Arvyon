@@ -6,7 +6,7 @@ confianza: media
 resumen: "Términos de IA, consultoría, finanzas y legal usados en la wiki, en lenguaje simple."
 fuentes: []
 creado: 2026-11-03
-actualizado: 2026-11-12
+actualizado: 2026-12-01
 revisar_antes: 2027-11-03
 etiquetas: []
 ---
@@ -51,18 +51,29 @@ etiquetas: []
 
 | Término | Significado simple | Página |
 |---|---|---|
+| Almacén de datos (data warehouse) | Depósito único donde se reúnen los datos de la empresa | [[fundamentos-llm]] |
 | Aprendizaje automático (machine learning) | Herramienta de IA que aprende patrones de datos en vez de recibir reglas programadas | [[fundamentos-llm]] |
+| Aprendizaje no supervisado | Buscar patrones en datos sin salida B definida; el curso solo lo menciona | [[fundamentos-llm]] |
+| Aprendizaje por refuerzo | Aprender por prueba y error con recompensas; el curso solo lo menciona | [[fundamentos-llm]] |
 | Aprendizaje profundo (deep learning) | Redes neuronales grandes; impulsó el auge reciente de la IA | [[fundamentos-llm]] |
 | Aprendizaje supervisado | Aprender de ejemplos de entrada A y salida B | [[fundamentos-llm]] |
 | Big data (macrodatos) | Muchos datos; ayudan al rendimiento si son de calidad | [[fundamentos-llm]] |
+| Ciencia de datos (data science) | Extraer ideas de los datos para decidir; el entregable es un informe, no software | [[fundamentos-llm]] |
 | Conjunto de datos (dataset) | Tabla o colección de ejemplos con sus variables | [[fundamentos-llm]] |
 | Datos estructurados | Datos en tablas, como una hoja de cálculo | [[fundamentos-llm]] |
 | Datos no estructurados | Imágenes, audio y texto; no vienen en una tabla | [[fundamentos-llm]] |
 | Etiquetado manual | Una persona asigna la salida B a cada ejemplo | [[fundamentos-llm]] |
 | GPU (unidad de procesamiento gráfico) | Procesador especializado para entrenar redes grandes más rápido | [[fundamentos-llm]] |
+| Guía de transformación en IA (playbook) | Proceso de cinco pasos para que una empresa sea buena en IA | [[fundamentos-llm]] |
 | IA estrecha (IAE) | IA que hace una tarea concreta; es casi todo el progreso actual | [[fundamentos-llm]] |
 | IAG (inteligencia artificial general) | IA hipotética capaz de hacer todo lo que un humano, o más | [[fundamentos-llm]] |
+| Ingeniero de aprendizaje automático | Perfil que construye y mantiene sistemas de IA en la empresa | [[fundamentos-llm]] |
+| Neurona artificial | Cada unidad de una red neuronal; el parecido con el cerebro es solo de origen | [[fundamentos-llm]] |
+| Prueba A/B | Comparar dos versiones de una página o producto para ver cuál funciona mejor | [[fundamentos-llm]] |
 | Red neuronal | Modelo de IA con capas; con muchas capas es aprendizaje profundo | [[fundamentos-llm]] |
+| Regla del segundo | Si una persona resuelve la tarea en ~1 segundo, es probable que se pueda automatizar | [[fundamentos-llm]] |
+| Silo de datos | Datos encerrados en áreas o sistemas que no se comunican | [[fundamentos-llm]] |
+| Viabilidad técnica | Comprobar si hay datos y si la tarea es del tipo que la IA puede aprender | [[fundamentos-llm]] |
 
 ## Conexiones
 - [[curriculo]]: donde se estudian estos términos.

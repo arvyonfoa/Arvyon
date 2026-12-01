@@ -6,7 +6,7 @@ confianza: media
 resumen: "Guía detallada de la Etapa 1: calendario de 21 sesiones (sin fechas), cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
 fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-barrido-ligero-competidores]]", "[[2026-11-comision-europea-faq-alfabetizacion-ia]]"]
 creado: 2026-11-08
-actualizado: 2026-11-30
+actualizado: 2026-12-01
 revisar_antes: 2027-02-28
 etiquetas: [fase-1, etapa-1]
 ---
@@ -131,7 +131,7 @@ Según [[capacidades-de-la-competencia]], la capacitación que ya se vende en Co
 ## Cómo registrar el avance
 Al terminar cada curso o capítulo, guarda tus apuntes en `raw/cursos/AAAA-MM-DD-curso-tema.md` y pídeme «Ingiere». Yo actualizo esta guía, el bloque correspondiente y el avance en [[curriculo]].
 
-- **Sesión 1 (2026-11-30):** apunte del módulo 1 en [[2026-11-30-ia-para-todos-modulo-1]]; ficha en [[2026-11-ia-para-todos-modulo-1]]. Pendiente el ejercicio y las preguntas para marcar 1/54.
+- **Sesión 1 (2026-11-30, continúa el 2026-12-01):** apuntes del módulo 1 en [[2026-11-30-ia-para-todos-modulo-1]] (videos 1–3) y [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]] (videos 4–6); ficha y verificaciones en [[2026-11-ia-para-todos-modulo-1]]. Pendiente el ejercicio y las preguntas para marcar 1/54.
 
 ## Conexiones
 - [[curriculo]]: la Etapa 1 dentro del plan de la Fase 1.

@@ -3,10 +3,10 @@ tipo: estudio
 area: conocimiento
 estado: borrador
 confianza: media
-resumen: "Bloque 1: qué es un modelo de lenguaje, qué puede y qué no puede hacer, cuánto cuesta y qué pasa con los datos; incluye los conceptos del módulo 1 de «IA Para Todos» y la verificación de sus preguntas abiertas."
+resumen: "Bloque 1: qué es un modelo de lenguaje, qué puede y qué no puede hacer, cuánto cuesta y qué pasa con los datos; incluye los conceptos del módulo 1 de «IA Para Todos» (aprendizaje automático frente a ciencia de datos, empresas de IA y viabilidad técnica) y la verificación de sus preguntas abiertas."
 fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-ia-para-todos-modulo-1]]"]
 creado: 2026-11-03
-actualizado: 2026-11-30
+actualizado: 2026-12-01
 revisar_antes: 2027-11-30
 etiquetas: []
 ---
@@ -31,6 +31,41 @@ Los modelos de lenguaje (LLM) predicen texto a partir de patrones aprendidos. So
 
 **Qué puede y qué no puede hacer.** Puede resolver muy bien una tarea acotada si tiene ejemplos y datos de calidad. No es una inteligencia general, no «entiende» como una persona y puede aprender errores si los datos son malos. El curso insiste en ver también los fracasos, no solo los casos de éxito.
 
+### Aprendizaje automático frente a ciencia de datos
+
+- **Aprendizaje automático:** produce **software** que, dada una entrada A, devuelve una salida B y funciona solo (por ejemplo, tasar una vivienda o decidir si un anuncio recibe clic). Es lo que hay detrás de un sistema de IA que atiende a muchos usuarios.
+- **Ciencia de datos:** produce **ideas y conclusiones** a partir de los datos. El entregable típico es una presentación para que alguien decida: qué construir, a qué sector vender, si conviene renovar.
+- Los límites son borrosos y no hay un uso universal de los términos. Un mismo equipo puede hacer las dos cosas.
+
+> [!note] Hecho: los dos proyectos del mismo dato
+> En publicidad en línea, predecir clics es aprendizaje automático; concluir que conviene vender más al sector de viajes es ciencia de datos. ([[2026-12-01-ia-para-todos-modulo-1-videos-4-6]], video 4)
+
+### Redes neuronales y aprendizaje profundo
+
+Una **red neuronal artificial** toma la entrada A y calcula la salida B; en la práctica es «una gran ecuación matemática». Los círculos se llaman neuronas artificiales, pero la inspiración en el cerebro es solo de origen: su funcionamiento no se parece al cerebro biológico. **«Red neuronal» y «aprendizaje profundo»** se usan casi como sinónimos.
+
+En el diagrama de Venn del curso: la IA contiene el aprendizaje automático, que contiene el aprendizaje profundo; la ciencia de datos es transversal y usa herramientas de ambos.
+
+### Qué hace buena a una empresa en IA
+
+No basta con usar unas redes neuronales. Una empresa líder en IA hace lo que la IA permite hacer bien:
+
+- **Adquisición estratégica de datos:** productos gratuitos que no se monetizan y sirven para recoger datos.
+- **Almacén de datos unificado:** evitar 50 silos bajo 50 responsables; invertir antes de necesitarlo, con privacidad y RGPD.
+- **Detección de automatizaciones:** convertir tareas repetitivas en asignaciones A→B.
+- **Cargos nuevos:** por ejemplo, ingeniero de aprendizaje automático.
+
+Y sigue un proceso de cinco pasos ([[guia-etapa-1]] lo usará en la Etapa 2): 1) pilotos, 2) equipo interno, 3) formación amplia, 4) estrategia de IA y 5) comunicación interna y externa. ([[2026-12-01-ia-para-todos-modulo-1-videos-4-6]], video 5)
+
+### Viabilidad técnica: qué pedir antes de prometer
+
+Antes de comprometerse, el instructor estudia los datos, la entrada A y la salida B. Dos reglas generales:
+
+1. **Concepto simple:** si una persona resuelve la tarea en ~1 segundo, es más probable que se pueda automatizar.
+2. **Muchos datos:** hacen falta ejemplos de A **y** de B; miles de correos etiquetados hacen viable un clasificador.
+
+Caso del curso: **clasificar** un correo en reembolso, envío u otra solicitud es viable; **redactar** una respuesta empática de dos o tres párrafos no lo era en 2019 con 1.000 ejemplos. En 2026 un LLM sí puede redactarla, pero hay que verificar lo que dice: el criterio de viabilidad cambió, no desapareció. ([[2026-12-01-ia-para-todos-modulo-1-videos-4-6]], video 6)
+
 ### Explicación de 5 minutos para un gerente
 
 1. La IA que existe hoy es **estrecha**: hace una tarea concreta, no piensa como una persona.
@@ -46,6 +81,9 @@ Los modelos de lenguaje (LLM) predicen texto a partir de patrones aprendidos. So
 - Esperar años a tener «datos perfectos» antes de empezar un proyecto.
 - Creer que la IA «entiende» el negocio como una persona.
 - Repetir que la publicidad en línea es «la aplicación más lucrativa» del aprendizaje supervisado: no hay un estudio que lo demuestre; es una **teoría no comprobada**.
+- Creer que usar una red neuronal convierte a la empresa en «empresa de IA».
+- Prometer un proyecto sin mirar los datos ni comprobar la viabilidad técnica.
+- Repetir los límites de 2019 (informes de 50 páginas, respuestas empáticas) como si la IA siguiera igual.
 
 ## Por qué lo demanda el cliente
 El empresario tiene miedo a equivocarse o a exponer sus datos ([[dolores-y-necesidades]]). Necesita a alguien que le explique, sin tecnicismos, qué puede esperar y qué no.
@@ -59,7 +97,7 @@ El empresario tiene miedo a equivocarse o a exponer sus datos ([[dolores-y-neces
 Toma una tarea real de una pyme colombiana (por ejemplo, responder 20 preguntas frecuentes de una clínica). Pruébala en 3 asistentes y documenta calidad, errores, tiempo y costo en una tabla en `wiki/15-analisis/`.
 
 ## Recursos (por verificar)
-- Apunte de la sesión 1: [[2026-11-30-ia-para-todos-modulo-1]]; ficha y verificación: [[2026-11-ia-para-todos-modulo-1]].
+- Apuntes de la sesión 1: [[2026-11-30-ia-para-todos-modulo-1]] (videos 1–3) y [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]] (videos 4–6); ficha y verificaciones en [[2026-11-ia-para-todos-modulo-1]].
 - Detalle verificado el 2026-11-08 en [[guia-etapa-1]]: «IA Para Todos (Español)», Elements of AI y «Cointeligencia».
 - Documentación oficial de cada proveedor (políticas de datos de los planes empresariales).
 - Cursos introductorios de IA generativa de universidades o de los propios proveedores.

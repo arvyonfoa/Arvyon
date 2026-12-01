@@ -6,7 +6,7 @@ confianza: media
 resumen: "Página central del estudio: mapa de lo que piden las empresas, 12 bloques por niveles, plan de la Fase 1 por sesiones (54 h, sin fecha límite) y avance."
 fuentes: ["[[2026-11-barrido-ligero-competidores]]", "[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]"]
 creado: 2026-11-03
-actualizado: 2026-11-30
+actualizado: 2026-12-01
 revisar_antes: 2027-02-28
 etiquetas: [curriculo]
 ---
@@ -93,7 +93,7 @@ Cada sesión de 1 hora completada se marca aquí y se descuenta. No hay fechas n
 
 | Sesión | Fecha | Tema | Fuente | Estado |
 |---|---|---|---|---|
-| 1 | 2026-11-30 | IA Para Todos · módulo 1 | [[2026-11-ia-para-todos-modulo-1]] | Apunte y fuente listos; pendiente ejercicio y preguntas |
+| 1 | 2026-11-30 | IA Para Todos · módulo 1 (videos 1–6) | [[2026-11-ia-para-todos-modulo-1]] | Apunte y fuente listos; pendiente ejercicio y preguntas |
 
 La sesión se marca en el contador solo cuando el ejercicio y las preguntas estén hechos.
 

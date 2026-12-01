@@ -4,7 +4,7 @@
 > Formato: `[[página]]: resumen de una línea · *estado* · número de fuentes`.
 > Las plantillas están en `wiki/_plantillas/` y no se indexan.
 
-**Páginas:** 116 · **Fuentes ingeridas:** 8 · **Última actualización:** 2026-11-30 · **Fase vigente:** 1 · Aprender (54 sesiones de 1 h, sin fecha límite)
+**Páginas:** 116 · **Fuentes ingeridas:** 8 · **Última actualización:** 2026-12-01 · **Fase vigente:** 1 · Aprender (54 sesiones de 1 h, sin fecha límite)
 
 **Manual para humanos:** `manual/manual-cerebro-arvyon.html` (v2.3)
 
@@ -150,7 +150,7 @@
 - [[2026-10-youtube-eric-risco-software-factory]]: Video de Eric Risco (17 min): qué es una fábrica de IA, cómo monta la suya con especificación, constructor, cuatro revisores, aprobador y puerta humana, y su fábrica de contenido. · *borrador* · fuentes: 0
 - [[2026-11-barrido-ligero-competidores]]: Barrido web de unas 15 consultoras y agencias de IA que atienden empresas colombianas: qué saben, qué herramientas usan, qué entregan y algunos precios publicados. · *borrador* · fuentes: 0
 - [[2026-11-comision-europea-faq-alfabetizacion-ia]]: Página oficial de la Comisión sobre el artículo 4 del Reglamento de IA: modificado por el Ómnibus Digital (Reglamento (UE) 2026/1744); ya no se exige un nivel 'suficiente'. · *borrador* · fuentes: 0
-- [[2026-11-ia-para-todos-modulo-1]]: Módulo 1 de «IA Para Todos» (Andrew Ng): IA estrecha vs. IAG, aprendizaje supervisado A→B, datos y por qué despegó el aprendizaje profundo; corrige la cifra de McKinsey y verifica las preguntas abiertas (publicidad en línea y plazo de la IAG). · *borrador* · fuentes: 0
+- [[2026-11-ia-para-todos-modulo-1]]: Módulo 1 de «IA Para Todos» (Andrew Ng): IA estrecha vs. IAG, aprendizaje supervisado A→B, datos, aprendizaje automático frente a ciencia de datos, qué hace buena a una empresa en IA y viabilidad técnica; corrige la cifra de McKinsey y verifica las preguntas abiertas (publicidad en línea, plazo de la IAG y límites de 2019). · *borrador* · fuentes: 0
 - [[2026-11-investigacion-web-cursos-etapa-1]]: Catálogo verificado en la web (2026-11-08) de cursos y lecturas de alfabetización en IA: Elements of AI, IA Para Todos, AI Fluency, Google AI Essentials, OpenAI Academy, Cointeligencia y Platzi. · *borrador* · fuentes: 0
 - [[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]: Investigación web (2026-11-11) sobre fábricas de software con agentes (Stripe, StrongDM, OpenAI), harness engineering (Thoughtworks), Pi, enrutamiento de modelos (FinOps Foundation, Anthropic) y seguridad de agentes. · *borrador* · fuentes: 0
 - [[2026-11-investigacion-web-opencode]]: Documentación oficial de OpenCode versión 2 (2026-11-12): solo lee AGENTS.md, permite casi todo por defecto, se conecta a modelos con /connect y su integración con GitHub está documentada para la versión 1. · *borrador* · fuentes: 0

@@ -218,3 +218,11 @@
 - Adenda con fuentes: `raw/cursos/2026-11-30-ia-para-todos-modulo-1-verificacion.md`.
 - `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos.
 - La sesión sigue en 0/54: faltan el ejercicio de la ferretería y las preguntas de comprobación.
+
+## [2026-12-01] study | Sesión 1 (cont.): «IA Para Todos», módulo 1, videos 4–6
+- Páginas tocadas: [[2026-11-ia-para-todos-modulo-1]], [[fundamentos-llm]], [[glosario]], [[curriculo]], [[guia-etapa-1]], [[lagunas]]
+- Apunte nuevo: `raw/cursos/2026-12-01-ia-para-todos-modulo-1-videos-4-6.md`; transcripción nueva en `raw/transcripciones/2026-12-01-ia-para-todos-modulo-1-videos-4-6-transcripcion.md`; verificación en `raw/cursos/2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion.md`. Se añaden archivos nuevos para no tocar los de los videos 1–3.
+- Ideas: aprendizaje automático (software A→B) frente a ciencia de datos (conclusiones para decidir); red neuronal = aprendizaje profundo, inspirada en el cerebro solo de origen; qué hace buena a una empresa en IA (datos, almacén unificado, automatización, cargos) y los cinco pasos de la guía de transformación; viabilidad técnica con la regla del segundo y la necesidad de muchos ejemplos A y B.
+- Verificación: la definición de Samuel es una **atribución dudosa** (no aparece literalmente en su artículo de 1959) y el programa jugaba mejor que Samuel, no que «el inventor del juego»; los cinco pasos del *AI Transformation Playbook* (2018) quedan confirmados y el video solo resume tres; «la IA es la nueva electricidad» es de Ng (Stanford, 2017); los límites de 2019 sobre informes de 50 páginas y respuestas empáticas están **superados en parte** por los agentes de investigación y los LLM de 2026, aunque siguen exigiendo verificación; el 15 % de prima por renovación es una ilustración, no un dato.
+- `revisar_wiki.py` y `mapa.py`: ver el cierre de la sesión.
+- La sesión sigue en **0/54**: faltan el ejercicio de la ferretería y las preguntas de comprobación.
