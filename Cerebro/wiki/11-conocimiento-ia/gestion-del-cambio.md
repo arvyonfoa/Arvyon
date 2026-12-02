@@ -36,7 +36,7 @@ Diseña un programa de formación por roles de 4 semanas para una mediana empres
 - Video de YouTube: «Por qué tu equipo no usa la IA (y cómo cambiarlo)».
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 9.
+- [[curriculo]]: asignatura n.º 8.
 - [[alfabetizacion-en-ia]]: el primer paso del cambio.
 - [[medicion-de-roi]]: medir la adopción.
 - [[prompting-para-empresas]]: el contenido de la formación.

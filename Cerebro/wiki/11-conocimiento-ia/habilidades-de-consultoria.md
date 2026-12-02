@@ -36,7 +36,7 @@ Haz 3 entrevistas de práctica (con conocidos), grábalas con permiso y evalúa 
 - Video de YouTube: «Lo que aprendimos entrevistando a 10 empresarios colombianos sobre IA».
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 11.
+- [[curriculo]]: asignatura n.º 11.
 - [[precio-basado-en-valor]]: la técnica de precios.
 - [[caso-de-exito]]: cómo se escribe.
 - [[roles-de-socios]]: prioridad del Rol 1.

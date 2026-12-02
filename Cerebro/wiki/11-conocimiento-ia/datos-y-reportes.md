@@ -36,7 +36,7 @@ Toma un archivo de ventas ficticio de 12 meses, límpialo con IA, crea un tabler
 - Video de YouTube: «De Excel desordenado a tablero en 30 minutos con IA».
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 7.
+- [[curriculo]]: asignatura n.º 7.
 - [[medicion-de-roi]]: el tablero muestra el ROI.
 - [[automatizacion-de-procesos]]: reportes automáticos.
 - [[casos-de-uso-por-sector]]: reporte semanal de ventas.

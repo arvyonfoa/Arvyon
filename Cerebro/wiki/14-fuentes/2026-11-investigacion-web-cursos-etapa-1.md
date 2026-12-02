@@ -6,12 +6,12 @@ confianza: media
 resumen: "Catálogo verificado en la web (2026-11-08) de cursos y lecturas de alfabetización en IA: Elements of AI, IA Para Todos, AI Fluency, Google AI Essentials, OpenAI Academy, Cointeligencia y Platzi."
 fuentes: []
 creado: 2026-11-08
-actualizado: 2026-11-12
+actualizado: 2026-12-02
 revisar_antes: 2027-02-08
 etiquetas: [fase-1]
 ---
 
-# Investigación web: cursos y lecturas para la Etapa 1
+# Investigación web: cursos y lecturas para las asignaturas 1–4
 
 ## Ficha
 | Campo | Valor |
@@ -43,7 +43,7 @@ etiquetas: [fase-1]
 | «Cointeligencia», Ethan Mollick | español | ~240 páginas | libro de pago | Marcial Pons, Librería Nacional |
 
 ## Qué cambia en la wiki
-- [[guia-etapa-1]]: creada a partir de esta fuente.
+- [[guia-etapa-1|Guía del nivel principiante]]: creada a partir de esta fuente.
 - [[curriculo]], [[fundamentos-llm]], [[prompting-para-empresas]]: recursos concretos.
 - [[metodo-4d]]: posible confusión de nombre con las «4D» de Anthropic.
 
@@ -56,6 +56,6 @@ etiquetas: [fase-1]
 - [ ] ¿Algún curso de Anthropic Academy tiene versión o subtítulos en español?
 
 ## Conexiones
-- [[guia-etapa-1]]: la guía que usa estos recursos.
+- [[guia-etapa-1|Guía del nivel principiante]]: la guía que usa estos recursos.
 - [[curriculo]]: el plan de estudio.
 - [[alfabetizacion-en-ia]]: el concepto que enseñan estos cursos.

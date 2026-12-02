@@ -93,7 +93,7 @@ etiquetas: [fase-1, curso, fundamentos]
 ## Qué cambia en la wiki
 
 - [[fundamentos-llm]]: se añaden IA estrecha vs. IAG, aprendizaje supervisado A→B, datos, big data, GPU, la diferencia entre aprendizaje automático y ciencia de datos, las redes neuronales, qué hace buena a una empresa en IA y las reglas de viabilidad.
-- [[curriculo]]: la sesión 1 queda registrada como apunte listo; el contador sigue en 0/54 hasta hacer el ejercicio y las preguntas.
+- [[curriculo]]: el tema 1 de la asignatura 1 queda registrado como apunte listo; falta el ejercicio y las preguntas para marcarlo.
 - [[glosario]]: términos nuevos (IA estrecha, IAG, aprendizaje supervisado, datos estructurados y no estructurados, GPU, ciencia de datos, prueba A/B, almacén de datos, viabilidad técnica, regla del segundo, etc.).
 - [[lagunas]]: las dos preguntas de la sesión quedan resueltas: la publicidad en línea como **teoría no comprobada** y el plazo de la IAG como **opinión / teoría no comprobada**; la fecha del curso se verificó (2019-02-28). Las verificaciones de los videos 4–6 se añaden el 2026-12-01.
 - [[2026-11-30-ia-para-todos-modulo-1]] y [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]]: apuntes de la sesión.
@@ -136,9 +136,9 @@ etiquetas: [fase-1, curso, fundamentos]
 
 ## Conexiones
 
-- [[fundamentos-llm]]: página del bloque 1, donde se integran estos conceptos.
-- [[curriculo]]: sesión 1 del tramo 1.
-- [[guia-etapa-1]]: guía de la etapa en curso.
+- [[fundamentos-llm]]: página de la asignatura 1, donde se integran estos conceptos.
+- [[curriculo]]: tema 1 de la asignatura 1.
+- [[guia-etapa-1|Guía del nivel principiante]]: guía de las asignaturas 1–4.
 - [[2026-11-investigacion-web-cursos-etapa-1]]: catálogo que recomendó el curso.
 - [[glosario]]: los términos nuevos, en lenguaje simple.
 - [[2026-11-30-ia-para-todos-modulo-1-verificacion]]: adenda con las fuentes y el detalle de la verificación.

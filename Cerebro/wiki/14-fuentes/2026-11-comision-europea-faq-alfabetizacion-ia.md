@@ -34,7 +34,7 @@ etiquetas: []
 
 ## Qué cambia en la wiki
 - [[reglamento-europeo-de-ia]] y [[alfabetizacion-en-ia]]: se actualiza la descripción del artículo 4.
-- [[guia-etapa-1]]: lectura oficial breve recomendada.
+- [[guia-etapa-1|Guía del nivel principiante]]: lectura oficial breve recomendada.
 
 ## Contradicciones
 > [!warning] Contradicción con la wiki y dentro de la propia fuente
@@ -47,4 +47,4 @@ etiquetas: []
 ## Conexiones
 - [[reglamento-europeo-de-ia]]: la norma.
 - [[alfabetizacion-en-ia]]: el concepto.
-- [[gobernanza-y-regulacion]]: bloque de estudio.
+- [[gobernanza-y-regulacion]]: asignatura 4 del plan.

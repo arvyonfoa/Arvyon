@@ -55,7 +55,7 @@ No basta con usar unas redes neuronales. Una empresa líder en IA hace lo que la
 - **Detección de automatizaciones:** convertir tareas repetitivas en asignaciones A→B.
 - **Cargos nuevos:** por ejemplo, ingeniero de aprendizaje automático.
 
-Y sigue un proceso de cinco pasos ([[guia-etapa-1]] lo usará en la Etapa 2): 1) pilotos, 2) equipo interno, 3) formación amplia, 4) estrategia de IA y 5) comunicación interna y externa. ([[2026-12-01-ia-para-todos-modulo-1-videos-4-6]], video 5)
+Y sigue un proceso de cinco pasos ([[guia-etapa-1|Guía del nivel principiante]] lo usará en la asignatura 5): 1) pilotos, 2) equipo interno, 3) formación amplia, 4) estrategia de IA y 5) comunicación interna y externa. ([[2026-12-01-ia-para-todos-modulo-1-videos-4-6]], video 5)
 
 ### Viabilidad técnica: qué pedir antes de prometer
 
@@ -98,7 +98,7 @@ Toma una tarea real de una pyme colombiana (por ejemplo, responder 20 preguntas 
 
 ## Recursos (por verificar)
 - Apuntes de la sesión 1: [[2026-11-30-ia-para-todos-modulo-1]] (videos 1–3) y [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]] (videos 4–6); ficha y verificaciones en [[2026-11-ia-para-todos-modulo-1]].
-- Detalle verificado el 2026-11-08 en [[guia-etapa-1]]: «IA Para Todos (Español)», Elements of AI y «Cointeligencia».
+- Detalle verificado el 2026-11-08 en [[guia-etapa-1|Guía del nivel principiante]]: «IA Para Todos (Español)», Elements of AI y «Cointeligencia».
 - Documentación oficial de cada proveedor (políticas de datos de los planes empresariales).
 - Cursos introductorios de IA generativa de universidades o de los propios proveedores.
 - Stanford AI Index (contexto general).
@@ -109,8 +109,8 @@ Toma una tarea real de una pyme colombiana (por ejemplo, responder 20 preguntas 
 - Reel: «3 errores de la IA que te pueden costar un cliente».
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 1.
-- [[prompting-para-empresas]]: el siguiente bloque.
+- [[curriculo]]: asignatura n.º 1.
+- [[prompting-para-empresas]]: la siguiente asignatura.
 - [[gobernanza-y-regulacion]]: privacidad y riesgos.
 - [[herramientas-para-pymes]]: elección de herramientas.
 - [[2026-11-ia-para-todos-modulo-1]]: fuente de la sesión 1 y corrección de la cifra de McKinsey.

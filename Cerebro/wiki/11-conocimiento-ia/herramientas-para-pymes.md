@@ -36,10 +36,10 @@ Construye en `wiki/15-analisis/` una tabla de 15 herramientas con: caso de uso, 
 - Video de YouTube: «Las 5 herramientas de IA que toda pyme colombiana debería conocer (y cuánto cuestan)».
 
 ## Lo que usa la competencia (2026-11)
-Los talleres de la competencia enseñan con las herramientas que la empresa ya tiene: **Microsoft 365 Copilot, Gemini en Google Workspace, ChatGPT o Claude** ([[capacidades-de-la-competencia]], [[2026-11-barrido-ligero-competidores]]). La Etapa 1 incluye practicar con las cuatro ([[guia-etapa-1]]).
+Los talleres de la competencia enseñan con las herramientas que la empresa ya tiene: **Microsoft 365 Copilot, Gemini en Google Workspace, ChatGPT o Claude** ([[capacidades-de-la-competencia]], [[2026-11-barrido-ligero-competidores]]). Las asignaturas 1–3 incluyen practicar con las cuatro ([[guia-etapa-1|Guía del nivel principiante]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 3.
+- [[curriculo]]: asignatura n.º 3.
 - [[stack-herramientas]]: las herramientas internas de Arvyon (es otra lista).
 - [[casos-de-uso-por-sector]]: qué herramienta para qué caso.
 - [[tendencias]]: herramientas que vienen.

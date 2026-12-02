@@ -40,6 +40,7 @@ Cada hipótesis tiene un **estado** (sin validar · reforzada · debilitada · v
 3. Que las herramientas de software incorporen la IA "sin consultor" (Copilot, el software contable) → ver [[mapa-competitivo]].
 
 ## Historial de la tesis
+- 2026-12-02: la Fase 1 sustituye el contador de 54 sesiones por un plan de 12 asignaturas (11 obligatorias y la 12 opcional), ordenadas por prerrequisito y medidas por temas y entregables ([[dec-009-fase-de-aprendizaje]], [[curriculo]]).
 - 2026-11-30: la Fase 1 deja el calendario por fechas y pasa a un contador de 54 sesiones de 1 hora desde ese día, sin días fijos ni fecha límite ([[dec-009-fase-de-aprendizaje]], [[curriculo]]).
 - 2026-11-22: el fundador reajusta la Fase 1: el estudio empieza el 2026-11-23 a 1 hora al día y la fase se extiende al 2027-01-15 ([[dec-009-fase-de-aprendizaje]], [[curriculo]]).
 - 2026-11-08: el barrido de competidores muestra que la oferta tipo Inicia (taller + política de IA + seguimiento) ya existe en Colombia; se refuerza la necesidad de demostrar el diferencial europeo y la medición (afecta a H2 y H4) ([[2026-11-barrido-ligero-competidores]]). Fase 1 fijada del 2026-11-09 al 2026-12-15.

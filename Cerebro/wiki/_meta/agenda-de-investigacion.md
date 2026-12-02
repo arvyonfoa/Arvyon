@@ -52,7 +52,7 @@ Es el plan de trabajo del segundo cerebro. Las preguntas detalladas viven en cad
 - **Terminado cuando:** los socios aprueban el plan del trimestre 2.
 
 ## Antes de los sprints: estudio
-El plan de 54 sesiones de [[curriculo]] va primero.
+El plan de 12 asignaturas de [[curriculo]] va primero.
 
 ## Conexiones
 - [[preguntas-abiertas]]: la versión corta.

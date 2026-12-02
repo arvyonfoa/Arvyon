@@ -42,7 +42,7 @@ Es usar Pi como base en blanco para construir un [[arnes-de-agentes]] propio, pi
 > Según The Register (2026-02-20), Anthropic limita el acceso con suscripción personal de Claude a Claude Code y Claude.ai, así que para usar Claude dentro de Pi lo previsto sería una clave de API de pago por uso. No se leyó el texto de las condiciones de Anthropic ([[lagunas]]).
 
 ## Relevancia para Arvyon
-**El concepto, sí; la herramienta, no por ahora.** Pi es para quien programa a diario y no es lo que usa ni vende una consultora para pymes ([[programacion-y-bases-de-datos]]). Sirve como ejemplo de una idea útil: menos funciones y más control sobre lo que ve el modelo. Si al completar las 54 sesiones el fundador quiere ver un arnés por dentro, este cerebro es un caso más sencillo.
+**El concepto, sí; la herramienta, no por ahora.** Pi es para quien programa a diario y no es lo que usa ni vende una consultora para pymes ([[programacion-y-bases-de-datos]]). Sirve como ejemplo de una idea útil: menos funciones y más control sobre lo que ve el modelo. Si al completar las 11 asignaturas obligatorias el fundador quiere ver un arnés por dentro, este cerebro es un caso más sencillo.
 
 ## Menciones
 - [[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]: sitio oficial, artículo de su creador, tutorial en español y curso.
@@ -50,5 +50,5 @@ Es usar Pi como base en blanco para construir un [[arnes-de-agentes]] propio, pi
 ## Conexiones
 - [[arnes-de-agentes]]: el concepto que Pi lleva al extremo.
 - [[programacion-y-bases-de-datos]]: por qué no entra en la Fase 1.
-- [[rag-y-agentes]]: el bloque donde se estudian los agentes.
+- [[rag-y-agentes]]: la asignatura donde se estudian los agentes.
 - [[stack-herramientas]]: no forma parte de las herramientas internas de Arvyon.

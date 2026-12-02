@@ -4,11 +4,11 @@
 > Formato: `[[página]]: resumen de una línea · *estado* · número de fuentes`.
 > Las plantillas están en `wiki/_plantillas/` y no se indexan.
 
-**Páginas:** 116 · **Fuentes ingeridas:** 8 · **Última actualización:** 2026-12-01 · **Fase vigente:** 1 · Aprender (54 sesiones de 1 h, sin fecha límite)
+**Páginas:** 116 · **Fuentes ingeridas:** 8 · **Última actualización:** 2026-12-02 · **Fase vigente:** 1 · Aprender (12 asignaturas, 11 obligatorias, sin fecha límite)
 
 **Manual para humanos:** `manual/manual-cerebro-arvyon.html` (v2.3)
 
-**Empieza por aquí (Fase 1):** [[curriculo]] → [[guia-etapa-1]] → [[dec-009-fase-de-aprendizaje]] → [[tesis-arvyon]]
+**Empieza por aquí (Fase 1):** [[curriculo]] → [[guia-etapa-1|Guía del nivel principiante]] → [[dec-009-fase-de-aprendizaje]] → [[tesis-arvyon]]
 
 ## Panorama · tesis, prioridades y hoja de ruta
 
@@ -101,9 +101,9 @@
 
 ## 11 · Conocimiento de IA (currículo)
 
-- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 bloques por niveles, plan de la Fase 1 por sesiones (54 h, sin fecha límite) y avance. · *borrador* · fuentes: 4
-- [[guia-etapa-1]]: Guía detallada de la Etapa 1: calendario de 21 sesiones (sin fechas), cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 3
-- [[alfabetizacion-tecnica]]: Bloque complementario de la Etapa 2: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar. · *semilla* · fuentes: 0
+- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 asignaturas en orden por nivel, con temas, criterios, cursos, entregables y avance. · *borrador* · fuentes: 4
+- [[guia-etapa-1]]: Guía detallada de las asignaturas 1–4 (principiante): cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 3
+- [[alfabetizacion-tecnica]]: Parte de la asignatura 5: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar. · *semilla* · fuentes: 0
 - [[automatizacion-de-procesos]]: Bloque 4: automatizar cotizaciones, facturas, correos y reportes con Make, n8n o Zapier y con IA en medio del flujo. · *semilla* · fuentes: 2
 - [[contenido-y-marca-personal]]: Bloque 12: guion, ganchos, SEO de YouTube, miniaturas, retención y un sistema de contenido sostenible para dos socios. · *borrador* · fuentes: 2
 - [[datos-y-reportes]]: Bloque 7: limpiar datos, analizar con IA y construir tableros para que la gerencia decida con números. · *semilla* · fuentes: 0
@@ -159,7 +159,7 @@
 ## 15 · Análisis archivados
 
 - [[evaluacion-video-software-factory]]: Evaluación del video de Eric Risco sobre fábricas de software: buen mapa con relato optimista; aciertos, exageraciones, cinco incoherencias, doce piezas que faltan y ocho temas nuevos para el estudio. · *borrador* · fuentes: 2
-- [[programacion-y-bases-de-datos]]: Respuesta del consultor: no en la Fase 1; sí alfabetización técnica (API, JSON, webhooks, datos en tablas) y, al completar las 54 sesiones, Python básico y SQL básico. · *borrador* · fuentes: 1
+- [[programacion-y-bases-de-datos]]: Respuesta del consultor: la programación es la asignatura 12, opcional; primero la alfabetización técnica (API, JSON, webhooks, datos en tablas) y, al cerrar las 11 asignaturas obligatorias, Python básico y SQL básico. · *borrador* · fuentes: 1
 
 ## 16 · Decisiones
 

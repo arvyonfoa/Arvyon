@@ -42,6 +42,6 @@ Son tres meses para pasar de la idea a los primeros 3 clientes que pagan, con un
 
 ## Conexiones
 - [[agenda-de-investigacion]]: los sprints de investigación van en paralelo a estos meses.
-- [[curriculo]]: el plan de estudio de 54 sesiones va antes de estos meses.
+- [[curriculo]]: el plan de 12 asignaturas va antes de estos meses.
 - [[embudo]]: las metas del mes 2 y 3 son métricas del embudo.
 - [[registro-de-riesgos]]: lo que puede retrasar el plan.

@@ -62,4 +62,4 @@ etiquetas: [fase-1]
 ## Conexiones
 - [[capacidades-de-la-competencia]]: la síntesis para el estudio.
 - [[mapa-competitivo]]: dónde se ubican.
-- [[guia-etapa-1]]: lo que esta fuente cambia en la Etapa 1.
+- [[guia-etapa-1|Guía del nivel principiante]]: lo que esta fuente cambia en las asignaturas 1–4.

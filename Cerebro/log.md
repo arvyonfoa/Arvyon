@@ -243,4 +243,12 @@
 - `revisar_pdf.py`: 6 páginas, sin páginas vacías. `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
 - Pendiente de decisión del fundador: si este plan reemplaza el currículo de 54 sesiones en la wiki o queda como documento de consulta.
 
+## [2026-12-02] decision | El plan de 12 asignaturas reemplaza las 54 sesiones en la wiki
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], [[dec-009-fase-de-aprendizaje]], [[registro-de-decisiones]], [[tesis-arvyon]], [[hoja-de-ruta-90-dias]], [[capacidades-de-la-competencia]], [[programacion-y-bases-de-datos]], [[evaluacion-video-software-factory]], [[fundamentos-llm]], [[prompting-para-empresas]], [[herramientas-para-pymes]], [[gobernanza-y-regulacion]], [[automatizacion-de-procesos]], [[ia-en-whatsapp-y-atencion]], [[datos-y-reportes]], [[gestion-del-cambio]], [[medicion-de-roi]], [[contenido-y-marca-personal]], [[habilidades-de-consultoria|habilidades de consultoría]], [[rag-y-agentes]], [[alfabetizacion-tecnica]], [[fabrica-de-ia]], [[enrutamiento-de-modelos]], [[arnes-de-agentes]], [[pi-coding-agent]], [[sistema-de-contenido]], [[paquetes-estandar]], [[agenda-de-investigacion]], fuentes y `index.md`
+- El fundador decidió que el plan de 12 asignaturas del PDF **sustituye** el contador de 54 sesiones. [[curriculo]] se reescribe con una sola tabla lineal (asignatura, temas, nivel, duración, requisito, criterio, cursos y entregable), detalle por asignatura, avance (0/73 temas, 0/11 obligatorias) y registro de estudio.
+- Se eliminan las etiquetas de bloque, sesión, tramo y etapa del plan visible; se conservan los tres niveles. Remapeo: 1→1, 2→2, 3→3, 8→4, 4→5, 5→6, 7→7, 9+10→8, 12→9, 6→10, 11→11; programación pasa a asignatura 12 opcional y alfabetización técnica a la 5.
+- [[guia-etapa-1]] pasa a «Guía del nivel principiante · Asignaturas 1–4», sin sesiones ni tramos, con los mismos cursos, ejercicios y preguntas. Se mantiene el nombre del archivo para no romper enlaces de `raw/`.
+- Se borran `salidas/2026-12-01-plan-de-estudio.pdf` y `.html`; el entregable vigente es `salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas), ajustado a «11 obligatorias + 1 opcional».
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas. El manual HTML queda pendiente de actualización si el fundador lo pide.
+
 

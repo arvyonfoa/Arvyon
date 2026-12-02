@@ -32,7 +32,7 @@ Idea (de una entrevista, objeción, búsqueda o caso)
 - Objeciones → [[objeciones]]
 - Búsquedas reales → [[senales-de-demanda]]
 - Casos de uso → [[casos-de-uso-por-sector]]
-- Lo que estudian los socios → [[curriculo]] (cada bloque genera al menos 2 videos)
+- Lo que estudian los socios → [[curriculo]] (cada asignatura genera al menos 2 videos)
 
 ## Banco de ideas
 | Idea | Pilar | Origen | Estado |
