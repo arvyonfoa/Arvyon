@@ -235,3 +235,12 @@
 - Verificado contra [[curriculo]] y [[guia-etapa-1]]: tramos, sesiones, cursos y contador 0/54 coinciden. `revisar_pdf.py`: 12 páginas, sin páginas vacías.
 - Siguiente: el fundador revisa el PDF; la sesión 1 sigue abierta hasta hacer el ejercicio o las preguntas.
 
+## [2026-12-02] schema | Plan de estudio simplificado: 12 asignaturas en orden
+- Páginas tocadas: — (entregable en `salidas/`)
+- Entregable nuevo: `Cerebro/salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas, A4 horizontal) y su `.html`. Una sola tabla con 12 asignaturas ordenadas por prerrequisito: temas, nivel, duración estimada por temas, criterio, cursos sugeridos y entregable. Se añade «Requiere» para mostrar el orden.
+- Se eliminan del documento las etiquetas de fase, bloque, tramo y sesión: el orden se lee de la 1 a la 12. El contenido de los 12 bloques se conserva y se añade «Programación y bases de datos» como asignatura 12 opcional. La Fase 2 queda resumida en una línea de cierre (10 diagnósticos, 2 pilotos y 3 clientes en 90 días).
+- Criterio de diseño: *backward design* (se parte del entregable), secuencia por prerrequisito y duración por temas logrados, no por horas. Verificado contra [[curriculo]] y [[guia-etapa-1]].
+- `revisar_pdf.py`: 6 páginas, sin páginas vacías. `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- Pendiente de decisión del fundador: si este plan reemplaza el currículo de 54 sesiones en la wiki o queda como documento de consulta.
+
+
