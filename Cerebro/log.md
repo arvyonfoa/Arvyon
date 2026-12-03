@@ -251,4 +251,18 @@
 - Se borran `salidas/2026-12-01-plan-de-estudio.pdf` y `.html`; el entregable vigente es `salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas), ajustado a «11 obligatorias + 1 opcional».
 - `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas. El manual HTML queda pendiente de actualización si el fundador lo pide.
 
+## [2026-12-03] decision | El objetivo son los temas del plan, no completar cursos
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], `AGENTS.md`, `PROMPT-MAESTRO.md` (§7.9)
+- El fundador aclaró que la unidad de avance es el **tema del plan de estudios**, no el curso ni el módulo. Los cursos son un menú: se toma lo que cubre el tema y se salta el contenido que no aporta; no se completan cursos «por cumplir».
+- Se ajustan el principio «Cómo se lee el plan» de [[curriculo]], la guía del nivel principiante, la fase vigente de `AGENTS.md` y el flujo 7.9 de `PROMPT-MAESTRO.md`.
+- Consecuencia práctica: no hay que terminar los módulos 2–4 de «IA Para Todos». Para la asignatura 1 solo se tomará de ellos lo que cubra los temas 6 (LLM) y 7 (límites y verificación); el resto se descarta.
+
+## [2026-12-03] ingest | Fundamentos de la IA: investigación de los 7 temas de la asignatura 1
+- Páginas tocadas: [[2026-12-informe-fundamentos-inteligencia-artificial]], [[fundamentos-llm]], [[curriculo]], [[guia-etapa-1|Guía del nivel principiante]], [[rag-y-agentes]], [[gobernanza-y-regulacion]], [[glosario]], [[lagunas]], `index.md`
+- Fuente guardada: `raw/informes/2026-12-03-informe-fundamentos-inteligencia-artificial.pdf` (14 páginas, 67 referencias). Sin autor ni fecha; fiabilidad **3**: buena síntesis, pero mezcla fuentes primarias con blogs y varias cifras de 2026 no se pudieron verificar.
+- La investigación cubre los 7 temas: definición de IA (OCDE/EU AI Act/ISO), IA estrecha vs. AGI, aprendizaje A→B, datos, Transformer, LLM (tokens, contexto, alucinaciones, sesgos y adulación) y límites y verificación.
+- Aportes principales: el **contexto nominal no es el efectivo** (*Lost in the Middle*, RULER, NoLiMa), las alucinaciones nacen de optimizar plausibilidad y de evaluar sin penalizar el error, el RLHF produce adulación y colapso de preferencias, y la verificación se diseña en la arquitectura (RAG, validación determinista, calibración y supervisión humana).
+- Se actualizan los temas 6 y 7 de [[fundamentos-llm]], la tríada RAG en [[rag-y-agentes]], el Top 10 de OWASP en [[gobernanza-y-regulacion]] y el glosario. El contador sigue en **0/73** hasta hacer el ejercicio y las preguntas.
+- Quedan por verificar: autor y fecha del documento, ARC-AGI-3 y modelos de 2026, consumo eléctrico 2023–2030, fecha de alto riesgo del EU AI Act y cifras de RLHF → [[lagunas]].
+
 

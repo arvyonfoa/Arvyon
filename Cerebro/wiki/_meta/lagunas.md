@@ -6,7 +6,7 @@ confianza: media
 resumen: "Lista viva de datos que faltan, fuentes por conseguir y afirmaciones por verificar, detectadas en ingestas y revisiones."
 fuentes: []
 creado: 2026-11-03
-actualizado: 2026-12-01
+actualizado: 2026-12-03
 revisar_antes: 2027-02-28
 etiquetas: []
 ---
@@ -70,6 +70,15 @@ Cada `[!question] Por verificar` de la wiki debería tener aquí su línea. Al r
 - [x] ¿Siguen vigentes los límites de 2019 (informe de 50 páginas, respuesta empática)? No como límites generales: en 2026 hay agentes de investigación y modelos que redactan respuestas empáticas; siguen exigiendo verificación → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion]]
 - [x] ¿El 15 % de prima por vivienda renovada es un dato? No: es un ejemplo hipotético sin fuente → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]]
 - [ ] No hay un umbral publicado de «cuántos ejemplos hacen falta» para que un modelo funcione; depende de la tarea y de la calidad de las etiquetas → [[fundamentos-llm]]
+
+## De la investigación del 2026-12-03 (fundamentos)
+
+- [ ] Autor, fecha y método del informe «Fundamentos de la inteligencia artificial»: el PDF no trae metadatos ni bibliografía propia → [[2026-12-informe-fundamentos-inteligencia-artificial]]
+- [ ] Resultados de ARC-AGI-3 y de los modelos citados (GPT-5.5, GPT-6 Astra, Claude Opus 4.7) en fuentes primarias → [[2026-12-informe-fundamentos-inteligencia-artificial]]
+- [ ] Cifras de consumo eléctrico de centros de datos 2023–2030 (IEA, *Key Questions on Energy and AI*, 2026) → [[2026-12-informe-fundamentos-inteligencia-artificial]]
+- [ ] Fecha de aplicación del alto riesgo del EU AI Act (el documento dice 2027-12-02) → [[reglamento-europeo-de-ia]]
+- [ ] Cifras de adulación mayoritaria (>99 %) y colapso de preferencias en RLHF → [[2026-12-informe-fundamentos-inteligencia-artificial]]
+- [ ] Configuración pública de Llama 4 Scout usada para el cálculo de la caché KV → [[2026-12-informe-fundamentos-inteligencia-artificial]]
 
 ## Conexiones
 - [[agenda-de-investigacion]]: donde se planifican.

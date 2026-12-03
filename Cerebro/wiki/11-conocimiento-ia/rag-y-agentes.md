@@ -3,10 +3,10 @@ tipo: estudio
 area: conocimiento
 estado: borrador
 confianza: media
-resumen: "Bloque 6: asistentes que responden con los documentos de la empresa y agentes que ejecutan tareas, con sus riesgos y costos."
-fuentes: ["[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]", "[[2026-10-youtube-eric-risco-software-factory]]"]
+resumen: "Asignatura 10: asistentes que responden con los documentos de la empresa y agentes que ejecutan tareas, con sus riesgos y costos."
+fuentes: ["[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]", "[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-12-informe-fundamentos-inteligencia-artificial]]"]
 creado: 2026-11-03
-actualizado: 2026-11-11
+actualizado: 2026-12-03
 revisar_antes: 2027-02-03
 etiquetas: []
 ---
@@ -35,6 +35,15 @@ Crea un asistente con el manual de procedimientos de una empresa ficticia. Dise�
 - Módulo nuevo propuesto: «Asistente con los documentos de tu empresa» ([[paquete-a-la-medida]]).
 - Video de YouTube: «Pon a la IA a responder con los manuales de tu empresa».
 
+## Anclaje documental y contexto largo (2026-12)
+
+La investigación del 2026-12-03 refuerza una idea: el RAG no es solo un producto para «chatear con los manuales», es una **técnica de verificación** ([[2026-12-informe-fundamentos-inteligencia-artificial]], págs. 7–11).
+
+- **La evidencia importa por su posición.** *Lost in the Middle* muestra una curva en U: la precisión cae entre 15 y más de 25 puntos porcentuales cuando la evidencia está en el centro del contexto. Pon lo crítico al inicio o al final y poda distractores.
+- **Contexto largo no es gratis.** La caché KV crece con cada token; una ventana de 2 millones de tokens puede costar cientos de GB de memoria. Anunciar una ventana enorme no garantiza que el modelo razone bien con ella.
+- **Evalúa con la tríada RAG:** relevancia del contexto, fundamentación fáctica y relevancia de la respuesta. Sin esas tres pruebas, no sabes si el asistente funciona o solo suena bien.
+- **Regla para el cliente:** vende recuperación + citas + evaluación, no «un modelo con 2M de contexto».
+
 ## Lo que hay que saber de los agentes (2026-11)
 - **Agente = modelo + arnés.** Lo que hace fiable a un agente no es el modelo sino su entorno: instrucciones, memoria, herramientas, permisos y comprobaciones ([[arnes-de-agentes]], [[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]).
 - **Fábricas de agentes.** Las empresas de vanguardia organizan varios agentes en línea, con pasos de código y aprobación humana entre ellos ([[fabrica-de-ia]], [[evaluacion-video-software-factory]]).
@@ -53,3 +62,4 @@ Crea un asistente con el manual de procedimientos de una empresa ficticia. Dise�
 - [[fundamentos-llm]]: base técnica.
 - [[arnes-de-agentes]]: lo que rodea al modelo y lo hace fiable.
 - [[fabrica-de-ia]]: cómo se organizan varios agentes.
+- [[2026-12-informe-fundamentos-inteligencia-artificial]]: contexto largo, *Lost in the Middle* y tríada RAG.

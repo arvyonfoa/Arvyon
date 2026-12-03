@@ -331,7 +331,7 @@ Las plantillas completas están en `wiki/_plantillas/`. Si no existen, créalas 
 3. Genera un resumen de una página (o una presentación Marp) en `15-analisis/` para la reunión de socios.
 
 ### 7.9 Bloque de estudio (Fase 1)
-1. Antes de empezar, lee [[curriculo]] y la guía del nivel en curso (por ejemplo, [[guia-etapa-1|Guía del nivel principiante]]) y di qué tema toca.
+1. Antes de empezar, lee [[curriculo]] y la guía del nivel en curso (por ejemplo, [[guia-etapa-1|Guía del nivel principiante]]) y di qué tema toca. El objetivo es el **tema**, no el curso: usa el curso como menú y salta el contenido que no aporte a un tema del plan; no propongas completar cursos «por cumplir».
 2. Si el fundador trae apuntes de un curso o un libro, guárdalos en `raw/cursos/AAAA-MM-DD-curso-tema.md` (curso, lección, fecha) e ingiérelos con el flujo 7.2.
 3. Explica lo que no quedó claro, con un ejemplo de una pyme colombiana.
 4. Propón un ejercicio corto aplicado a una empresa ficticia y, cuando el fundador lo haga, revísalo con criterio de consultor.

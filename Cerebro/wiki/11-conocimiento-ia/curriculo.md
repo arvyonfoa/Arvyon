@@ -4,9 +4,9 @@ area: conocimiento
 estado: borrador
 confianza: media
 resumen: "Página central del estudio: mapa de lo que piden las empresas, 12 asignaturas en orden por nivel, con temas, criterios, cursos, entregables y avance."
-fuentes: ["[[2026-11-barrido-ligero-competidores]]", "[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]"]
+fuentes: ["[[2026-11-barrido-ligero-competidores]]", "[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-10-youtube-eric-risco-software-factory]]", "[[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]", "[[2026-12-informe-fundamentos-inteligencia-artificial]]"]
 creado: 2026-11-03
-actualizado: 2026-12-02
+actualizado: 2026-12-03
 revisar_antes: 2027-02-28
 etiquetas: [curriculo]
 ---
@@ -24,7 +24,7 @@ Estudia lo que el cliente va a comprar, no lo que está de moda. Cada asignatura
 1. **El orden manda.** Se empieza por la 1 y no se salta ninguna: cada asignatura usa lo aprendido en las anteriores. La línea «Requiere» dice de cuáles depende.
 2. **El nivel es dificultad, no prisa.** Principiante, intermedio y avanzado. Puedes tardar más o menos en cada uno.
 3. **La duración es una estimación por temas, no un plazo.** La asignatura termina cuando el entregable está hecho y puedes explicarlo sin leer.
-4. **Los cursos son sugerencias.** Sirven para aprender, pero puedes usar otra academia o estudiar por tu cuenta. Lo que cuenta es el entregable.
+4. **Los cursos son un menú, no una meta.** El objetivo son los **temas del plan**: se toma del curso lo que cubre el tema y se salta lo que no aporta. No hay que terminar un curso ni un módulo para «cumplir»; la asignatura se cierra con el entregable y con poder explicar el tema sin leer.
 5. **La asignatura 12 es opcional.** Las 11 primeras son la base para diagnosticar, construir y vender; la programación se estudia cuando un proyecto concreto la exija.
 
 ## Mapa de demanda
@@ -189,6 +189,7 @@ La asignatura 12 no bloquea el paso a la Fase 2. Se hace cuando un proyecto conc
 | Fecha | Asignatura | Tema o módulo | Fuente | Estado |
 |---|---|---|---|---|
 | 2026-11-30 · 2026-12-01 | 1 · Fundamentos de IA | IA Para Todos, módulo 1 (videos 1–6) | [[2026-11-ia-para-todos-modulo-1]] | Apunte y fuente listos; pendiente ejercicio y preguntas |
+| 2026-12-03 | 1 · Fundamentos de IA | Investigación completa de los 7 temas (14 págs., 67 referencias) | [[2026-12-informe-fundamentos-inteligencia-artificial]] | Apunte y fuente listos; pendiente ejercicio y preguntas |
 
 El tema se marca cuando el ejercicio y las preguntas están hechos. La asignatura se cierra cuando su entregable está hecho y puedes explicarlo sin leer.
 

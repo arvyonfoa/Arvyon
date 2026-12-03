@@ -4,7 +4,7 @@
 > Formato: `[[página]]: resumen de una línea · *estado* · número de fuentes`.
 > Las plantillas están en `wiki/_plantillas/` y no se indexan.
 
-**Páginas:** 116 · **Fuentes ingeridas:** 8 · **Última actualización:** 2026-12-02 · **Fase vigente:** 1 · Aprender (12 asignaturas, 11 obligatorias, sin fecha límite)
+**Páginas:** 117 · **Fuentes ingeridas:** 9 · **Última actualización:** 2026-12-03 · **Fase vigente:** 1 · Aprender (12 asignaturas, 11 obligatorias, sin fecha límite)
 
 **Manual para humanos:** `manual/manual-cerebro-arvyon.html` (v2.3)
 
@@ -101,21 +101,21 @@
 
 ## 11 · Conocimiento de IA (currículo)
 
-- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 asignaturas en orden por nivel, con temas, criterios, cursos, entregables y avance. · *borrador* · fuentes: 4
-- [[guia-etapa-1]]: Guía detallada de las asignaturas 1–4 (principiante): cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 3
+- [[curriculo]]: Página central del estudio: mapa de lo que piden las empresas, 12 asignaturas en orden por nivel, con temas, criterios, cursos, entregables y avance. · *borrador* · fuentes: 5
+- [[guia-etapa-1]]: Guía detallada de las asignaturas 1–4 (principiante): cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación. · *borrador* · fuentes: 4
 - [[alfabetizacion-tecnica]]: Parte de la asignatura 5: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar. · *semilla* · fuentes: 0
-- [[automatizacion-de-procesos]]: Bloque 4: automatizar cotizaciones, facturas, correos y reportes con Make, n8n o Zapier y con IA en medio del flujo. · *semilla* · fuentes: 2
-- [[contenido-y-marca-personal]]: Bloque 12: guion, ganchos, SEO de YouTube, miniaturas, retención y un sistema de contenido sostenible para dos socios. · *borrador* · fuentes: 2
-- [[datos-y-reportes]]: Bloque 7: limpiar datos, analizar con IA y construir tableros para que la gerencia decida con números. · *semilla* · fuentes: 0
-- [[fundamentos-llm]]: Bloque 1: qué es un modelo de lenguaje, qué puede y qué no puede hacer, cuánto cuesta y qué pasa con los datos. · *semilla* · fuentes: 1
-- [[gestion-del-cambio]]: Bloque 9: por qué fallan las adopciones, el modelo ADKAR, campeones internos y formación por roles con métricas de adopción. · *semilla* · fuentes: 0
-- [[gobernanza-y-regulacion]]: Bloque 8: política de uso de IA, IA en la sombra, Ley 1581, RGPD, Reglamento Europeo de IA y marcos como ISO/IEC 42001 y NIST AI RMF. · *borrador* · fuentes: 1
-- [[habilidades-de-consultoria]]: Bloque 11: entrevista de descubrimiento, propuestas, alcance, precio por valor, manejo de objeciones y venta consultiva. · *semilla* · fuentes: 0
-- [[herramientas-para-pymes]]: Bloque 3: qué herramientas usan y pueden pagar las pymes colombianas, por caso de uso, por presupuesto y por riesgo. · *semilla* · fuentes: 1
-- [[ia-en-whatsapp-y-atencion]]: Bloque 5: asistentes de WhatsApp con base de conocimiento y traspaso a un humano, métricas y costos de la plataforma. · *semilla* · fuentes: 1
-- [[medicion-de-roi]]: Bloque 10: línea base, KPIs, cálculo del ROI y del periodo de recuperación, e informes de resultados que justifican la renovación. · *borrador* · fuentes: 1
-- [[prompting-para-empresas]]: Bloque 2: escribir instrucciones claras para la IA, crear bibliotecas por área y enseñarlo en un taller de 3 horas. · *semilla* · fuentes: 1
-- [[rag-y-agentes]]: Bloque 6: asistentes que responden con los documentos de la empresa y agentes que ejecutan tareas, con sus riesgos y costos. · *borrador* · fuentes: 2
+- [[automatizacion-de-procesos]]: Asignatura 5: automatizar cotizaciones, facturas, correos y reportes con Make, n8n o Zapier y con IA en medio del flujo. · *semilla* · fuentes: 2
+- [[contenido-y-marca-personal]]: Asignatura 9: guion, ganchos, SEO de YouTube, miniaturas, retención y un sistema de contenido sostenible para dos socios. · *borrador* · fuentes: 2
+- [[datos-y-reportes]]: Asignatura 7: limpiar datos, analizar con IA y construir tableros para que la gerencia decida con números. · *semilla* · fuentes: 0
+- [[fundamentos-llm]]: Asignatura 1: qué es la IA y qué no, IA estrecha frente a general, aprendizaje A→B, datos, redes neuronales, LLM (tokens, contexto, alucinaciones y sesgos), límites y verificación. · *borrador* · fuentes: 3
+- [[gestion-del-cambio]]: Asignatura 8: por qué fallan las adopciones, el modelo ADKAR, campeones internos y formación por roles con métricas de adopción. · *semilla* · fuentes: 0
+- [[gobernanza-y-regulacion]]: Asignatura 4: política de uso de IA, IA en la sombra, Ley 1581, RGPD, Reglamento Europeo de IA y marcos como ISO/IEC 42001 y NIST AI RMF. · *borrador* · fuentes: 1
+- [[habilidades-de-consultoria]]: Asignatura 11: entrevista de descubrimiento, propuestas, alcance, precio por valor, manejo de objeciones y venta consultiva. · *semilla* · fuentes: 0
+- [[herramientas-para-pymes]]: Asignatura 3: qué herramientas usan y pueden pagar las pymes colombianas, por caso de uso, por presupuesto y por riesgo. · *semilla* · fuentes: 1
+- [[ia-en-whatsapp-y-atencion]]: Asignatura 6: asistentes de WhatsApp con base de conocimiento y traspaso a un humano, métricas y costos de la plataforma. · *semilla* · fuentes: 1
+- [[medicion-de-roi]]: Asignatura 8: línea base, KPIs, cálculo del ROI y del periodo de recuperación, e informes de resultados que justifican la renovación. · *borrador* · fuentes: 1
+- [[prompting-para-empresas]]: Asignatura 2: escribir instrucciones claras para la IA, crear bibliotecas por área y enseñarlo en un taller de 3 horas. · *semilla* · fuentes: 1
+- [[rag-y-agentes]]: Asignatura 10: asistentes que responden con los documentos de la empresa y agentes que ejecutan tareas, con sus riesgos y costos. · *borrador* · fuentes: 2
 
 ## 12 · Entidades
 
@@ -154,6 +154,7 @@
 - [[2026-11-investigacion-web-cursos-etapa-1]]: Catálogo verificado en la web (2026-11-08) de cursos y lecturas de alfabetización en IA: Elements of AI, IA Para Todos, AI Fluency, Google AI Essentials, OpenAI Academy, Cointeligencia y Platzi. · *borrador* · fuentes: 0
 - [[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]: Investigación web (2026-11-11) sobre fábricas de software con agentes (Stripe, StrongDM, OpenAI), harness engineering (Thoughtworks), Pi, enrutamiento de modelos (FinOps Foundation, Anthropic) y seguridad de agentes. · *borrador* · fuentes: 0
 - [[2026-11-investigacion-web-opencode]]: Documentación oficial de OpenCode versión 2 (2026-11-12): solo lee AGENTS.md, permite casi todo por defecto, se conecta a modelos con /connect y su integración con GitHub está documentada para la versión 1. · *borrador* · fuentes: 0
+- [[2026-12-informe-fundamentos-inteligencia-artificial]]: Investigación en PDF (14 páginas, 67 referencias) sobre los 7 temas de la asignatura 1: definición de IA, IA estrecha vs. AGI, aprendizaje A→B, datos, Transformer y redes neuronales, LLM (tokens, contexto, alucinaciones y sesgos) y límites y verificación. · *borrador* · fuentes: 0
 - [[presentacion-socios-2026-10]]: Propuesta de negocio de 19 diapositivas: idea, problema, diferencial, clientes, paquetes, método, ingresos, canales, operación, socios, hoja de ruta y riesgos. · *estable* · fuentes: 0
 
 ## 15 · Análisis archivados
