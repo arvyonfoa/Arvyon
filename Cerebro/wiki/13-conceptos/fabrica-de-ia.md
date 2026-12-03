@@ -51,7 +51,7 @@ El video enseña la línea de montaje. Esto es lo que le falta, según las empre
 12. Saber cuándo no montar una fábrica.
 
 > [!tip] Supuesto
-> El tamaño de un cambio no es su riesgo: un texto legal es pequeño y puede tener consecuencias grandes. La puerta humana debe decidirse por lo que está en juego (dinero, datos personales, textos legales) y no por el tamaño. Se valida al diseñar la demo del tramo 6 ([[ia-en-whatsapp-y-atencion]]).
+> El tamaño de un cambio no es su riesgo: un texto legal es pequeño y puede tener consecuencias grandes. La puerta humana debe decidirse por lo que está en juego (dinero, datos personales, textos legales) y no por el tamaño. Se valida al diseñar la demo de la asignatura 6 ([[ia-en-whatsapp-y-atencion]]).
 
 ## Cómo lo aplicamos en Arvyon
 - **En el diagnóstico:** las doce piezas son la lista de preguntas que separa una propuesta seria de una demostración: ¿cómo sabemos que lo hizo bien?, ¿cuánto cuesta cada caso?, ¿quién aprueba qué?, ¿qué pasa si se equivoca?, ¿cómo lo deshacemos? ([[diagnostico-expres]], para la Fase 2).
@@ -60,7 +60,7 @@ El video enseña la línea de montaje. Esto es lo que le falta, según las empre
 - **Lo que no hacemos:** montar una fábrica de código. Exige programar y no es lo que compra una pyme ([[programacion-y-bases-de-datos]]).
 
 ## Ejemplos
-**Ferretería ficticia: cotizaciones por WhatsApp** (ejemplo inventado para estudiar; coincide con la demo 1 de los tramos 4 y 5 del [[curriculo]]):
+**Ferretería ficticia: cotizaciones por WhatsApp** (ejemplo inventado para estudiar; coincide con la demo 1 de la asignatura 5 del [[curriculo]]):
 
 | # | Paso | Tipo | Cómo se revisa |
 |---|---|---|---|
@@ -80,7 +80,7 @@ Memoria de esta fábrica: lista de precios, política de descuentos, tono de la 
 ## Conexiones
 - [[arnes-de-agentes]]: el entorno que hace fiable cada paso de agente.
 - [[enrutamiento-de-modelos]]: qué modelo usa cada paso y cuánto cuesta.
-- [[automatizacion-de-procesos]]: el bloque donde se practica (n8n).
+- [[automatizacion-de-procesos]]: la asignatura donde se practica (n8n).
 - [[evaluacion-video-software-factory]]: el análisis del video que introdujo el concepto.
 - [[rag-y-agentes]]: los agentes, sus riesgos y cuándo no usarlos.
 - [[metodo-4d]]: Diseñar y Desplegar son, en la práctica, dibujar y montar la fábrica.

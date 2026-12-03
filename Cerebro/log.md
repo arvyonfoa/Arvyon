@@ -200,3 +200,55 @@
 - Manual v2.3: píldora y portada al 30 de noviembre, tabla de estado, historial de versiones, tarjeta de la Fase 1, ejemplo de commit, respuesta de arranque, línea de tiempo, historial del proyecto, sección y tabla de la Fase 1 por tramos, fila de `dec-009`, glosario y pie.
 - `index.md` cita la versión nueva del manual.
 - `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+
+## [2026-11-30] study | Sesión 1: «IA Para Todos», módulo 1 (apunte y verificación)
+- Páginas tocadas: [[fundamentos-llm]], [[curriculo]], [[guia-etapa-1]], [[2026-11-ia-para-todos-modulo-1]], [[glosario]], [[lagunas]]
+- Apunte: `raw/cursos/2026-11-30-ia-para-todos-modulo-1.md`; transcripción completa en `raw/transcripciones/2026-11-30-ia-para-todos-modulo-1-transcripcion.md`. `index.md`: nueva fuente y contadores (116 páginas, 8 fuentes).
+- Ideas: IA estrecha vs. IAG; aprendizaje supervisado A→B; datos (etiquetado manual, observación, descarga, socios); datos estructurados y no estructurados; por qué despegó el aprendizaje profundo (datos + redes + GPU).
+- Verificación: la cifra de McKinsey es ~13 billones USD **acumulados hasta 2030** (≈1,2 % de PIB adicional al año), no 13 billones **por año** como dice el curso; el informe es de 2018 y es una simulación. La fecha de la IAG es una opinión de Ng, no un consenso. La publicidad en línea como aplicación más lucrativa queda por verificar.
+- La sesión **no se marca todavía**: faltan el ejercicio de la ferretería y las preguntas de comprobación. El contador sigue en 0/54.
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- Siguiente: responder las 3 preguntas o hacer el ejercicio; después se marca 1/54 y se pasa al módulo 2.
+
+## [2026-11-30] query | Verificación de las preguntas abiertas de la sesión 1
+- Páginas tocadas: [[2026-11-ia-para-todos-modulo-1]], [[fundamentos-llm]], [[lagunas]]
+- Publicidad en línea: no se encontró un estudio que compare la rentabilidad de todas las aplicaciones del aprendizaje supervisado. La publicidad digital mueve ~0,57–0,81 billones USD en 2025 (según la definición) y la predicción de clics es central (Facebook, 2014), pero «la más lucrativa» queda como **teoría no comprobada**.
+- Plazo de la IAG: encuestas de AI Impacts con mediana de 2047 (2023, 2.778 investigadores) y 2042 (2024, 1.580), y 2116/2098 para automatizar todas las ocupaciones; Metaculus ronda 2030. La afirmación de Ng es una **opinión / teoría no comprobada**, no un consenso.
+- Fecha del curso: **verificada** el 2019-02-28 (original en inglés; anunciado el 2018-11-14). La versión en español ya existía a finales de 2019, pero no se encontró su fecha exacta.
+- Adenda con fuentes: `raw/cursos/2026-11-30-ia-para-todos-modulo-1-verificacion.md`.
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos.
+- La sesión sigue en 0/54: faltan el ejercicio de la ferretería y las preguntas de comprobación.
+
+## [2026-12-01] study | Sesión 1 (cont.): «IA Para Todos», módulo 1, videos 4–6
+- Páginas tocadas: [[2026-11-ia-para-todos-modulo-1]], [[fundamentos-llm]], [[glosario]], [[curriculo]], [[guia-etapa-1]], [[lagunas]]
+- Apunte nuevo: `raw/cursos/2026-12-01-ia-para-todos-modulo-1-videos-4-6.md`; transcripción nueva en `raw/transcripciones/2026-12-01-ia-para-todos-modulo-1-videos-4-6-transcripcion.md`; verificación en `raw/cursos/2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion.md`. Se añaden archivos nuevos para no tocar los de los videos 1–3.
+- Ideas: aprendizaje automático (software A→B) frente a ciencia de datos (conclusiones para decidir); red neuronal = aprendizaje profundo, inspirada en el cerebro solo de origen; qué hace buena a una empresa en IA (datos, almacén unificado, automatización, cargos) y los cinco pasos de la guía de transformación; viabilidad técnica con la regla del segundo y la necesidad de muchos ejemplos A y B.
+- Verificación: la definición de Samuel es una **atribución dudosa** (no aparece literalmente en su artículo de 1959) y el programa jugaba mejor que Samuel, no que «el inventor del juego»; los cinco pasos del *AI Transformation Playbook* (2018) quedan confirmados y el video solo resume tres; «la IA es la nueva electricidad» es de Ng (Stanford, 2017); los límites de 2019 sobre informes de 50 páginas y respuestas empáticas están **superados en parte** por los agentes de investigación y los LLM de 2026, aunque siguen exigiendo verificación; el 15 % de prima por renovación es una ilustración, no un dato.
+- `revisar_wiki.py` y `mapa.py`: ver el cierre de la sesión.
+- La sesión sigue en **0/54**: faltan el ejercicio de la ferretería y las preguntas de comprobación.
+
+## [2026-12-01] schema | Skill `pdf-moderno` y PDF del plan de estudio completo
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]]
+- Skill nueva en `.agents/skills/pdf-moderno/`: `SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py`, con puntero en `.claude/skills/pdf-moderno/`. Renderiza HTML y CSS a PDF con Edge o Chrome en modo headless y revisa el resultado página por página con PyMuPDF.
+- Carpeta nueva `Cerebro/salidas/` para entregables (el `.html` fuente y el `.pdf`); `_vista/` queda ignorada en `.gitignore`. Se actualizan la skill `estructura-cerebro`, su `mapa.py` y `PROMPT-MAESTRO.md` §4.
+- Entregable: `Cerebro/salidas/2026-12-01-plan-de-estudio.pdf` (12 páginas, A4). Cubre el principio rector, las tres etapas, los 12 bloques con el porqué de cada uno, los 8 tramos de la Fase 1, los cursos de la Etapa 1, las Etapas 2 y 3, la Fase 2 (criterios, 90 días y sprints) y el ritual de cada sesión.
+- Verificado contra [[curriculo]] y [[guia-etapa-1]]: tramos, sesiones, cursos y contador 0/54 coinciden. `revisar_pdf.py`: 12 páginas, sin páginas vacías.
+- Siguiente: el fundador revisa el PDF; la sesión 1 sigue abierta hasta hacer el ejercicio o las preguntas.
+
+## [2026-12-02] schema | Plan de estudio simplificado: 12 asignaturas en orden
+- Páginas tocadas: — (entregable en `salidas/`)
+- Entregable nuevo: `Cerebro/salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas, A4 horizontal) y su `.html`. Una sola tabla con 12 asignaturas ordenadas por prerrequisito: temas, nivel, duración estimada por temas, criterio, cursos sugeridos y entregable. Se añade «Requiere» para mostrar el orden.
+- Se eliminan del documento las etiquetas de fase, bloque, tramo y sesión: el orden se lee de la 1 a la 12. El contenido de los 12 bloques se conserva y se añade «Programación y bases de datos» como asignatura 12 opcional. La Fase 2 queda resumida en una línea de cierre (10 diagnósticos, 2 pilotos y 3 clientes en 90 días).
+- Criterio de diseño: *backward design* (se parte del entregable), secuencia por prerrequisito y duración por temas logrados, no por horas. Verificado contra [[curriculo]] y [[guia-etapa-1]].
+- `revisar_pdf.py`: 6 páginas, sin páginas vacías. `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- Pendiente de decisión del fundador: si este plan reemplaza el currículo de 54 sesiones en la wiki o queda como documento de consulta.
+
+## [2026-12-02] decision | El plan de 12 asignaturas reemplaza las 54 sesiones en la wiki
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], [[dec-009-fase-de-aprendizaje]], [[registro-de-decisiones]], [[tesis-arvyon]], [[hoja-de-ruta-90-dias]], [[capacidades-de-la-competencia]], [[programacion-y-bases-de-datos]], [[evaluacion-video-software-factory]], [[fundamentos-llm]], [[prompting-para-empresas]], [[herramientas-para-pymes]], [[gobernanza-y-regulacion]], [[automatizacion-de-procesos]], [[ia-en-whatsapp-y-atencion]], [[datos-y-reportes]], [[gestion-del-cambio]], [[medicion-de-roi]], [[contenido-y-marca-personal]], [[habilidades-de-consultoria|habilidades de consultoría]], [[rag-y-agentes]], [[alfabetizacion-tecnica]], [[fabrica-de-ia]], [[enrutamiento-de-modelos]], [[arnes-de-agentes]], [[pi-coding-agent]], [[sistema-de-contenido]], [[paquetes-estandar]], [[agenda-de-investigacion]], fuentes y `index.md`
+- El fundador decidió que el plan de 12 asignaturas del PDF **sustituye** el contador de 54 sesiones. [[curriculo]] se reescribe con una sola tabla lineal (asignatura, temas, nivel, duración, requisito, criterio, cursos y entregable), detalle por asignatura, avance (0/73 temas, 0/11 obligatorias) y registro de estudio.
+- Se eliminan las etiquetas de bloque, sesión, tramo y etapa del plan visible; se conservan los tres niveles. Remapeo: 1→1, 2→2, 3→3, 8→4, 4→5, 5→6, 7→7, 9+10→8, 12→9, 6→10, 11→11; programación pasa a asignatura 12 opcional y alfabetización técnica a la 5.
+- [[guia-etapa-1]] pasa a «Guía del nivel principiante · Asignaturas 1–4», sin sesiones ni tramos, con los mismos cursos, ejercicios y preguntas. Se mantiene el nombre del archivo para no romper enlaces de `raw/`.
+- Se borran `salidas/2026-12-01-plan-de-estudio.pdf` y `.html`; el entregable vigente es `salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas), ajustado a «11 obligatorias + 1 opcional».
+- `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas. El manual HTML queda pendiente de actualización si el fundador lo pide.
+
+

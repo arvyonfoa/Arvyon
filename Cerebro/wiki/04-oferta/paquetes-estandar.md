@@ -18,7 +18,7 @@ Son tres paquetes de precio fijo y alcance claro, para que el cliente decida rá
 
 ## Inicia: para micro y pequeñas empresas · 2 semanas
 **Objetivo:** dar el primer paso con IA, sin complicaciones.
-- Taller en vivo «IA para tu negocio» (3 h) → contenido del bloque [[prompting-para-empresas]].
+- Taller en vivo «IA para tu negocio» (3 h) → contenido de la asignatura [[prompting-para-empresas]].
 - 3 herramientas configuradas: atención al cliente, contenido y documentos → [[herramientas-para-pymes]].
 - Guía de uso y buenas prácticas → incluye la política básica de [[gobernanza-y-regulacion]].
 - 30 días de soporte por WhatsApp.

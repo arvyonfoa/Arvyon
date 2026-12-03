@@ -25,7 +25,7 @@ Es la respuesta a «no los conocemos y están lejos» ([[objeciones]]). El conte
 - [ ] **Avanzado (diseñarlo y venderlo):** sistema de contenido sostenible con reaprovechamiento ([[sistema-de-contenido]]) y medición de contenido a diagnóstico a cliente.
 
 ## Ejercicio práctico
-Produce el primer video largo de [[youtube]] a partir del ejercicio del bloque 4. Después saca 3 Shorts, 1 carrusel y 1 artículo del blog. Mide el tiempo total invertido para validar que el ritmo es sostenible.
+Produce el primer video largo de [[youtube]] a partir del ejercicio de la asignatura 5. Después saca 3 Shorts, 1 carrusel y 1 artículo del blog. Mide el tiempo total invertido para validar que el ritmo es sostenible.
 
 ## Recursos (por verificar)
 - Recursos oficiales para creadores de YouTube (YouTube Creators).
@@ -45,7 +45,7 @@ El mismo patrón de [[fabrica-de-ia]] aplicado a editar video: grabación en bru
 > YouTube retira la monetización al contenido repetitivo o producido en masa, con o sin IA, y pide etiquetar el contenido realista alterado o sintético. Viene de prensa; falta leer la política oficial ([[lagunas]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 12.
+- [[curriculo]]: asignatura n.º 9.
 - [[sistema-de-contenido]]: el sistema.
 - [[metricas-de-marketing]]: la medición.
 - [[posicionamiento]]: el mensaje.

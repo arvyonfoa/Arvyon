@@ -6,8 +6,8 @@ confianza: media
 resumen: "Lista viva de datos que faltan, fuentes por conseguir y afirmaciones por verificar, detectadas en ingestas y revisiones."
 fuentes: []
 creado: 2026-11-03
-actualizado: 2026-11-12
-revisar_antes: 2027-02-03
+actualizado: 2026-12-01
+revisar_antes: 2027-02-28
 etiquetas: []
 ---
 
@@ -56,6 +56,20 @@ Cada `[!question] Por verificar` de la wiki debería tener aquí su línea. Al r
 - [x] ¿Existe el comando `/init` en la versión 2? Sí → [[2026-11-investigacion-web-opencode]]
 - [x] ¿Carga OpenCode la skill `estructura-cerebro` desde `.agents/skills/`? Sí, la lista en la 2.2.7 → [[opencode]]
 - [ ] Primera conversación real con OpenCode en el computador del fundador: ¿sigue las reglas, carga la skill por su cuenta y pregunta antes de `git push`? → [[opencode]]
+
+## De la sesión de estudio del 2026-11-30
+- [x] ¿La publicidad en línea es la aplicación más lucrativa del aprendizaje supervisado? El curso dice «podría ser» y no da fuente. No se encontró un estudio comparativo; la publicidad digital es enorme y la predicción de clics es central, pero «la más lucrativa» queda como **teoría no comprobada** → [[2026-11-ia-para-todos-modulo-1]]
+- [x] ¿Qué evidencia independiente hay sobre el plazo de la IAG? Las encuestas de AI Impacts dan medianas de 2047 (2023, 2.778 investigadores) y 2042 (2024, 1.580), con gran dispersión; no hay consenso ni métrica aceptada. La afirmación de Ng es una **opinión / teoría no comprobada** → [[2026-11-ia-para-todos-modulo-1]]
+- [x] Fecha de publicación del curso: 2019-02-28 (original en inglés; anunciado el 2018-11-14). La versión en español ya existía a finales de 2019, pero no se encontró su fecha exacta → [[2026-11-ia-para-todos-modulo-1]]
+
+## De la sesión de estudio del 2026-12-01 (videos 4–6)
+
+- [x] ¿La definición de aprendizaje automático es textual de Arthur Samuel? No: la frase se le atribuye, pero no aparece literalmente en su artículo de 1959; allí dice que un computador puede aprender a jugar mejor a las damas que quien lo programó → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion]]
+- [x] ¿Cuáles son los cinco pasos de la guía de transformación? *AI Transformation Playbook* (Landing AI, 2018): pilotos, equipo interno, formación amplia, estrategia y comunicación. El video resume tres → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion]]
+- [x] ¿De quién es «la IA es la nueva electricidad»? Andrew Ng, Stanford Graduate School of Business, 2017 → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion]]
+- [x] ¿Siguen vigentes los límites de 2019 (informe de 50 páginas, respuesta empática)? No como límites generales: en 2026 hay agentes de investigación y modelos que redactan respuestas empáticas; siguen exigiendo verificación → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6-verificacion]]
+- [x] ¿El 15 % de prima por vivienda renovada es un dato? No: es un ejemplo hipotético sin fuente → [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]]
+- [ ] No hay un umbral publicado de «cuántos ejemplos hacen falta» para que un modelo funcione; depende de la tarea y de la calidad de las etiquetas → [[fundamentos-llm]]
 
 ## Conexiones
 - [[agenda-de-investigacion]]: donde se planifican.

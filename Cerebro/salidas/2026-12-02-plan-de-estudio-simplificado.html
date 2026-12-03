@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Plan de estudio · De cero a consultor de IA</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #1d2a25; background: #e9e4d8; font-size: 9pt; line-height: 1.45;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 297mm; height: 210mm; padding: 12mm 14mm 9mm;
+    background: #fbf8f1; position: relative; page-break-after: always; overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page-head {
+    display: flex; justify-content: space-between; font-size: 7pt;
+    letter-spacing: .14em; text-transform: uppercase; color: #7d8b82;
+    border-bottom: 1px solid #d8d0bf; padding-bottom: 2.2mm; margin-bottom: 4mm;
+  }
+  .page-foot {
+    position: absolute; left: 14mm; right: 14mm; bottom: 6mm;
+    display: flex; justify-content: space-between; font-size: 7pt;
+    color: #8a958d; border-top: 1px solid #ded7c8; padding-top: 2.2mm;
+  }
+  .eyebrow {
+    font-size: 7pt; letter-spacing: .2em; text-transform: uppercase;
+    color: #b06f1f; font-weight: 600; margin-bottom: 1.5mm;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif; font-size: 27pt;
+    line-height: 1.04; font-weight: 400; letter-spacing: -.01em;
+    margin: 0 0 2.5mm; color: #16352b;
+  }
+  h3 { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .12em; margin: 0 0 2mm; color: #6d7b72; }
+  p { margin: 0 0 2.5mm; }
+  .lead { font-size: 10pt; color: #44534c; line-height: 1.45; margin-bottom: 4mm; max-width: 230mm; }
+  .small { font-size: 8pt; color: #5f6d65; }
+  .muted { color: #7d8b82; }
+  strong { font-weight: 600; color: #16352b; }
+
+  /* Portada */
+  .cover { background: #16352b; color: #f6f1e7; padding: 16mm 20mm 12mm; }
+  .cover .brand { font-size: 7.5pt; letter-spacing: .3em; text-transform: uppercase; color: #c9b98f; margin-bottom: 20mm; }
+  .cover .eyebrow { color: #d9a45a; }
+  .cover h1 { color: #f6f1e7; font-size: 50pt; line-height: .98; margin-bottom: 5mm; }
+  .cover .sub { font-size: 12.5pt; line-height: 1.45; color: #d8d2c1; max-width: 175mm; }
+  .cover .rule { width: 28mm; height: 2px; background: #d9a45a; margin: 8mm 0; }
+  .cover .meta { font-size: 8.5pt; color: #b9c3b6; letter-spacing: .04em; line-height: 1.9; }
+  .cover .ghost {
+    position: absolute; right: 12mm; bottom: 24mm; font-family: Georgia, serif;
+    font-size: 150pt; line-height: 1; color: rgba(246,241,231,.05);
+  }
+  .cover .foot {
+    position: absolute; left: 20mm; right: 20mm; bottom: 11mm;
+    display: flex; justify-content: space-between; font-size: 7.5pt;
+    color: #9fb0a3; border-top: 1px solid #35584a; padding-top: 3mm;
+  }
+
+  /* Ruta */
+  .route-wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: 10mm; align-items: start; }
+  .route { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 8mm; }
+  .r-item {
+    display: flex; gap: 3mm; align-items: baseline;
+    border-bottom: 1px dotted #d8d0bf; padding: 2.2mm 0;
+  }
+  .r-item:nth-child(6), .r-item:nth-child(12) { border-bottom: 0; }
+  .r-num { font-family: Georgia, serif; font-size: 12pt; color: #b06f1f; width: 8mm; flex: none; }
+  .r-name { font-size: 8.8pt; font-weight: 600; color: #16352b; line-height: 1.2; }
+  .r-meta { font-size: 6.8pt; color: #7d8b82; margin-top: .6mm; }
+
+  .rules {
+    background: #fffdf8; border: 1px solid #ddd5c4; border-radius: 4px; padding: 4.5mm 5mm;
+  }
+  .rules ol { margin: 0; padding-left: 4.5mm; }
+  .rules li { font-size: 7.8pt; color: #44534c; margin-bottom: 2.6mm; line-height: 1.4; }
+  .rules li:last-child { margin-bottom: 0; }
+  .rules b { color: #16352b; }
+  .total {
+    margin-top: 7mm; border-top: 1px solid #ded7c8; padding-top: 3mm;
+    font-size: 8.2pt; color: #5f6d65;
+  }
+  .total strong { color: #16352b; }
+  .note {
+    margin: 4mm 0 0; padding-top: 2.5mm; border-top: 1px dotted #d8d0bf;
+    font-size: 8pt; color: #5f6d65;
+  }
+
+  /* Tabla */
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 7.6pt; line-height: 1.32; }
+  th {
+    text-align: left; font-size: 6.3pt; text-transform: uppercase; letter-spacing: .1em;
+    color: #6d7b72; border-bottom: 1.5px solid #16352b; padding: 1.7mm 1.5mm 2.1mm;
+    vertical-align: bottom;
+  }
+  td { border-bottom: 1px solid #e0d8c8; padding: 2.4mm 1.5mm; vertical-align: top; }
+  tbody tr:nth-child(even) td { background: #f8f3e7; }
+  .c-num { width: 7mm; text-align: center; }
+  .c-sub { width: 33mm; }
+  .c-top { width: 64mm; }
+  .c-level { width: 19mm; }
+  .c-dur { width: 21mm; }
+  .c-why { width: 49mm; }
+  .c-course { width: 36mm; }
+  .c-out { width: 33mm; }
+  .num-cell { font-family: Georgia, serif; font-size: 13pt; line-height: 1; color: #b06f1f; text-align: center; }
+  .name { font-size: 8.4pt; font-weight: 600; color: #16352b; line-height: 1.2; }
+  .req { font-size: 6.4pt; color: #8a958d; margin-top: .7mm; }
+  .topics { color: #33423b; }
+  .why { color: #44534c; }
+  .courses { font-size: 6.9pt; color: #4d5c54; }
+  .courses span { display: block; margin-bottom: .6mm; }
+  .courses span:last-child { margin-bottom: 0; }
+  .out { font-size: 7pt; color: #33423b; }
+  .dur b { font-size: 7.6pt; color: #16352b; font-weight: 600; }
+  .dur span { font-size: 6.7pt; color: #7d8b82; }
+  .chip {
+    display: inline-block; font-size: 6pt; letter-spacing: .05em; text-transform: uppercase;
+    padding: .6mm 1.4mm; border-radius: 2px; white-space: nowrap; font-weight: 600;
+  }
+  .beg { color: #2f6b4f; background: #edf2eb; border: 1px solid #a9c4b4; }
+  .mid { color: #9a5f18; background: #f7eddd; border: 1px solid #d9b98a; }
+  .adv { color: #16352b; background: #e7ece5; border: 1px solid #9fb3a7; }
+
+  /* Cierre */
+  .checks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin: 5mm 0; }
+  .check { border-top: 2px solid #16352b; padding-top: 3mm; }
+  .check .cnum { font-family: Georgia, serif; font-size: 20pt; color: #b06f1f; line-height: 1; margin-bottom: 1.5mm; }
+  .check p { font-size: 8.2pt; color: #44534c; margin: 0; }
+  .callout { background: #f4ecdc; border-left: 3px solid #b06f1f; padding: 3.5mm 4.5mm; margin: 0; }
+  .callout p { margin: 0; font-size: 8.3pt; color: #33423b; }
+  .quote {
+    font-family: Georgia, serif; font-size: 13pt; font-style: italic; color: #44534c;
+    border-left: 3px solid #b06f1f; padding-left: 5mm; margin: 7mm 0 0; line-height: 1.4;
+  }
+  .start {
+    background: #16352b; color: #f6f1e7; border-radius: 4px;
+    padding: 4mm 5mm; margin-top: 6mm; display: flex; gap: 6mm; align-items: baseline;
+  }
+  .start .k {
+    font-size: 6.8pt; letter-spacing: .16em; text-transform: uppercase;
+    color: #d9a45a; white-space: nowrap; font-weight: 600;
+  }
+  .start p { margin: 0; font-size: 8.4pt; color: #e4ddcc; }
+  .start strong { color: #fffdf8; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 5mm; }
+</style>
+</head>
+<body>
+
+<!-- 01 · PORTADA -->
+<section class="page cover">
+  <div class="brand">ARVYON · SEGUNDO CEREBRO</div>
+  <div class="eyebrow">Plan de estudio · 2026</div>
+  <h1>De cero a<br>consultor de IA</h1>
+  <div class="rule"></div>
+  <div class="sub">Doce asignaturas en orden, con sus temas, nivel, criterios, cursos sugeridos y entregables. Sin fechas: avanzas cuando dominas los temas.</div>
+  <div class="meta" style="margin-top:8mm">
+    12 asignaturas · 3 niveles · 73 temas<br>
+    11 obligatorias + 1 opcional · Ordenadas por prerrequisito
+  </div>
+  <div class="ghost">12</div>
+  <div class="foot"><span>Arvyon · Documento de trabajo</span><span>2 de diciembre de 2026</span></div>
+</section>
+
+<!-- 02 · LA RUTA -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · PLAN DE ESTUDIO</span><span>LA RUTA</span></div>
+  <div class="eyebrow">El orden</div>
+  <h1>Doce asignaturas,<br>un solo camino.</h1>
+  <p class="lead">Se empieza por la 1 y no se salta ninguna de las 11 obligatorias: cada asignatura usa lo que aprendiste en las anteriores. La 12 es opcional. El número indica el orden; el nivel, la dificultad.</p>
+
+  <div class="route-wrap">
+    <div class="route">
+      <div class="r-item"><div class="r-num">01</div><div class="r-body"><div class="r-name">Fundamentos de IA</div><div class="r-meta">Principiante · 2–3 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">02</div><div class="r-body"><div class="r-name">Instrucciones y asistentes</div><div class="r-meta">Principiante · 2 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">03</div><div class="r-body"><div class="r-name">Herramientas para la pyme</div><div class="r-meta">Principiante · 1–2 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">04</div><div class="r-body"><div class="r-name">Gobernanza y uso responsable</div><div class="r-meta">Principiante · 2 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">05</div><div class="r-body"><div class="r-name">Automatización de procesos</div><div class="r-meta">Intermedio · 3–4 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">06</div><div class="r-body"><div class="r-name">Atención al cliente con IA</div><div class="r-meta">Intermedio · 2–3 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">07</div><div class="r-body"><div class="r-name">Datos y reportes</div><div class="r-meta">Intermedio · 2 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">08</div><div class="r-body"><div class="r-name">Adopción y medición</div><div class="r-meta">Intermedio · 2–3 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">09</div><div class="r-body"><div class="r-name">Contenido y autoridad</div><div class="r-meta">Intermedio · 2 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">10</div><div class="r-body"><div class="r-name">RAG y agentes</div><div class="r-meta">Avanzado · 3–4 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">11</div><div class="r-body"><div class="r-name">Consultoría de IA</div><div class="r-meta">Avanzado · 3 semanas</div></div></div>
+      <div class="r-item"><div class="r-num">12</div><div class="r-body"><div class="r-name">Programación y bases de datos</div><div class="r-meta">Avanzado · opcional · 4–6 semanas</div></div></div>
+    </div>
+
+    <aside class="rules">
+      <h3>Cómo se avanza</h3>
+      <ol>
+        <li><b>El orden manda.</b> No se salta ninguna de las 11 obligatorias: cada una usa lo anterior.</li>
+        <li><b>El nivel es dificultad, no prisa.</b> Puedes tardar más o menos; lo importante es dominar los temas.</li>
+        <li><b>La duración es una estimación por temas, no un plazo.</b> La asignatura termina cuando el entregable está hecho.</li>
+        <li><b>Los cursos son sugerencias.</b> Puedes usar otra academia o estudiar por tu cuenta; lo que cuenta es el entregable.</li>
+        <li><b>Un tema está aprendido</b> cuando lo explicas sin leer y lo aplicas a una empresa ficticia.</li>
+      </ol>
+    </aside>
+  </div>
+
+  <div class="total"><strong>En total:</strong> 73 temas y 12 entregables: 11 obligatorios y 1 opcional. La suma de las semanas es solo una referencia; el plan no tiene fecha de cierre.</div>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>02 / 06</span></div>
+</section>
+
+<!-- 03 · ASIGNATURAS 1–4 -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · PLAN DE ESTUDIO</span><span>ASIGNATURAS 1–4</span></div>
+  <div class="eyebrow">Principiante</div>
+  <h1>Empieza por la base.</h1>
+  <p class="lead">Qué es la IA, cómo se le pide algo, qué herramientas existen y qué datos no se tocan antes de trabajar con un cliente.</p>
+
+  <table>
+    <colgroup>
+      <col class="c-num"><col class="c-sub"><col class="c-top"><col class="c-level"><col class="c-dur"><col class="c-why"><col class="c-course"><col class="c-out">
+    </colgroup>
+    <thead>
+      <tr><th>#</th><th>Asignatura</th><th>Temas de estudio</th><th>Nivel</th><th>Duración</th><th>Criterio</th><th>Cursos sugeridos</th><th>Entregable</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num-cell">1</td>
+        <td><div class="name">Fundamentos de IA</div><div class="req">Requiere: —</div></td>
+        <td class="topics">Qué es la IA y qué no · IA estrecha vs. general · Aprendizaje automático (A→B) · Datos: etiquetado, estructurados y no estructurados · Redes neuronales y aprendizaje profundo · LLM: tokens, contexto, alucinaciones y sesgos · Límites y verificación</td>
+        <td><span class="chip beg">Principiante</span></td>
+        <td class="dur"><b>7 temas</b><br><span>2–3 semanas</span></td>
+        <td class="why">Es la base de todo el plan. Sin entender qué hace la IA, qué la hace fallar y de dónde salen los datos, no se pueden usar las herramientas ni explicar los riesgos a un cliente.</td>
+        <td class="courses"><span>IA Para Todos (Coursera)</span><span>Elements of AI (Helsinki)</span></td>
+        <td class="out">Explicación de 5 minutos, sin tecnicismos, y 3 preguntas de comprobación respondidas.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">2</td>
+        <td><div class="name">Instrucciones y asistentes</div><div class="req">Requiere: 1</div></td>
+        <td class="topics">Estructura rol–tarea–contexto–formato · Bibliotecas de instrucciones por área · Asistentes personalizados · Ingeniería de contexto · Verificación de respuestas · Privacidad y planes (gratuito vs. empresarial) · Comparación de ChatGPT, Claude, Gemini y Copilot</td>
+        <td><span class="chip beg">Principiante</span></td>
+        <td class="dur"><b>7 temas</b><br><span>2 semanas</span></td>
+        <td class="why">Es la habilidad que se usa el primer día y la que sostiene el taller de alfabetización. Una instrucción clara separa una respuesta útil de una inútil; aquí también se aprende qué datos no se pegan.</td>
+        <td class="courses"><span>AI Fluency: Framework &amp; Foundations (Anthropic Academy)</span><span>Google Prompting Essentials</span><span>Claude 101</span></td>
+        <td class="out">Biblioteca de 15 instrucciones probadas y tabla comparativa de 3 asistentes.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">3</td>
+        <td><div class="name">Herramientas para la pyme</div><div class="req">Requiere: 2</div></td>
+        <td class="topics">Microsoft 365 Copilot y Google Workspace Gemini · Canva y CapCut con IA · Transcripción de audio y video · Notion y Google Workspace · Costos en COP · Privacidad según el plan</td>
+        <td><span class="chip beg">Principiante</span></td>
+        <td class="dur"><b>6 temas</b><br><span>1–2 semanas</span></td>
+        <td class="why">El cliente ya paga estas suites; recomendarlas sin conocerlas es regalar la ventaja a la competencia. Permite recomendar por presupuesto, utilidad y riesgo.</td>
+        <td class="courses"><span>Google AI Essentials</span><span>AI Fluency for Small Businesses</span><span>OpenAI Academy</span></td>
+        <td class="out">Tabla de herramientas con costo, plan y nivel de privacidad.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">4</td>
+        <td><div class="name">Gobernanza y uso responsable</div><div class="req">Requiere: 2</div></td>
+        <td class="topics">Clasificación de datos · Ley 1581 y RGPD · Reglamento Europeo de IA (artículo 4) · Política de uso de IA · Inventario de herramientas · IA en la sombra · Seguridad de agentes</td>
+        <td><span class="chip beg">Principiante</span></td>
+        <td class="dur"><b>7 temas</b><br><span>2 semanas</span></td>
+        <td class="why">«¿Qué datos no puedo pegar en ChatGPT?» es la objeción que frena todas las compras. Saberlo abre salud, finanzas y sector público, y produce un entregable que se cobra aparte.</td>
+        <td class="courses"><span>Preguntas y respuestas sobre alfabetización en IA (Comisión Europea)</span><span>AI Fluency: Framework &amp; Foundations</span></td>
+        <td class="out">Política de uso de IA de 2 páginas.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="note"><strong>Cómo se estudia la base:</strong> sin matemáticas, pero con lectura y práctica. Cada tema se explica con un ejemplo de una ferretería, una clínica o un comercio.</p>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>03 / 06</span></div>
+</section>
+
+<!-- 04 · ASIGNATURAS 5–9 -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · PLAN DE ESTUDIO</span><span>ASIGNATURAS 5–8</span></div>
+  <div class="eyebrow">Intermedio</div>
+  <h1>Construye, atiende<br>y mide.</h1>
+  <p class="lead">Con la base clara, se automatiza, se atiende por WhatsApp, se ordenan los datos y se mide el resultado con números.</p>
+
+  <table>
+    <colgroup>
+      <col class="c-num"><col class="c-sub"><col class="c-top"><col class="c-level"><col class="c-dur"><col class="c-why"><col class="c-course"><col class="c-out">
+    </colgroup>
+    <thead>
+      <tr><th>#</th><th>Asignatura</th><th>Temas de estudio</th><th>Nivel</th><th>Duración</th><th>Criterio</th><th>Cursos sugeridos</th><th>Entregable</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num-cell">5</td>
+        <td><div class="name">Automatización de procesos</div><div class="req">Requiere: 2 y 4</div></td>
+        <td class="topics">Disparadores, acciones y conectores · Make, n8n y Zapier · API, JSON y webhooks · Datos en tablas · Manejo de errores · Horas ahorradas</td>
+        <td><span class="chip mid">Intermedio</span></td>
+        <td class="dur"><b>6 temas</b><br><span>3–4 semanas</span></td>
+        <td class="why">El dolor más caro de una mediana son las horas repetidas: cotizaciones, facturas, correos y conciliaciones. Es el corazón del paquete que más se vende y la primera demo que se enseña.</td>
+        <td class="courses"><span>Documentación de n8n</span><span>Make Academy</span><span>Zapier Learn</span></td>
+        <td class="out">Cotización automática funcionando de punta a punta.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">6</td>
+        <td><div class="name">Atención al cliente con IA</div><div class="req">Requiere: 5</div></td>
+        <td class="topics">WhatsApp Business vs. API · Base de conocimiento · Plantillas aprobadas · Traspaso a humano por riesgo · Métricas de atención</td>
+        <td><span class="chip mid">Intermedio</span></td>
+        <td class="dur"><b>5 temas</b><br><span>2–3 semanas</span></td>
+        <td class="why">En Colombia la venta y la atención ocurren en WhatsApp. Un asistente que responde y pasa a un humano se entiende en 30 segundos y es la segunda demo vendible.</td>
+        <td class="courses"><span>WhatsApp Business Platform (docs)</span><span>AI Fluency for Small Businesses</span></td>
+        <td class="out">Asistente de WhatsApp con traspaso a humano.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">7</td>
+        <td><div class="name">Datos y reportes</div><div class="req">Requiere: 3</div></td>
+        <td class="topics">Limpieza de datos · IA en hojas de cálculo · Tableros en Power BI o Looker Studio · KPIs · Reportes para gerencia</td>
+        <td><span class="chip mid">Intermedio</span></td>
+        <td class="dur"><b>5 temas</b><br><span>2 semanas</span></td>
+        <td class="why">La gerencia no compra IA, compra reportes confiables y decisiones más rápidas. Sin datos ordenados, la automatización solo acelera el desorden.</td>
+        <td class="courses"><span>Google Data Analytics</span><span>Power BI Learning</span><span>Looker Studio (docs)</span></td>
+        <td class="out">Tablero con 3 KPIs y un informe de una página.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">8</td>
+        <td><div class="name">Adopción y medición</div><div class="req">Requiere: 5 y 7</div></td>
+        <td class="topics">Por qué fallan las adopciones · ADKAR · Campeones internos · Formación por roles · Métricas de adopción · Línea base y KPIs · ROI y periodo de recuperación</td>
+        <td><span class="chip mid">Intermedio</span></td>
+        <td class="dur"><b>7 temas</b><br><span>2–3 semanas</span></td>
+        <td class="why">La IA casi nunca falla por la tecnología; falla porque el equipo no la usa. Y sin números no hay renovación: el acompañamiento mensual se vende con resultados, no con promesas.</td>
+        <td class="courses"><span>AI Fluency for Small Businesses</span><span>Prosci ADKAR (lectura)</span></td>
+        <td class="out">Plan de adopción de 1 página y cálculo de ROI de una automatización ficticia.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="note"><strong>Cómo se practica:</strong> cada asignatura se aplica a una empresa ficticia. Las demos se prueban con datos inventados; todavía no se contacta a clientes reales.</p>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>04 / 06</span></div>
+</section>
+
+<!-- 05 · ASIGNATURAS 9–12 -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · PLAN DE ESTUDIO</span><span>ASIGNATURAS 9–12</span></div>
+  <div class="eyebrow">Del intermedio al avanzado</div>
+  <h1>Comunica, especialízate<br>y vende.</h1>
+  <p class="lead">Se construye autoridad, se especializa en documentos y agentes, se aprende a vender el servicio y, si hace falta, se programa lo justo.</p>
+
+  <table>
+    <colgroup>
+      <col class="c-num"><col class="c-sub"><col class="c-top"><col class="c-level"><col class="c-dur"><col class="c-why"><col class="c-course"><col class="c-out">
+    </colgroup>
+    <thead>
+      <tr><th>#</th><th>Asignatura</th><th>Temas de estudio</th><th>Nivel</th><th>Duración</th><th>Criterio</th><th>Cursos sugeridos</th><th>Entregable</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num-cell">9</td>
+        <td><div class="name">Contenido y autoridad</div><div class="req">Requiere: 2 y 3</div></td>
+        <td class="topics">Ganchos · Guion · Edición · SEO de YouTube · Miniaturas · Calendario de 30 días · Medición</td>
+        <td><span class="chip mid">Intermedio</span></td>
+        <td class="dur"><b>7 temas</b><br><span>2 semanas</span></td>
+        <td class="why">El contenido atrae diagnósticos mientras el fundador duerme. Sin autoridad pública, cada venta empieza de cero; se estudia aquí porque se alimenta de todo lo anterior.</td>
+        <td class="courses"><span>YouTube Creators</span><span>Canva Design School</span></td>
+        <td class="out">Calendario de 30 días y 3 guiones.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">10</td>
+        <td><div class="name">RAG y agentes</div><div class="req">Requiere: 5 y 7</div></td>
+        <td class="topics">RAG con documentos propios · Permisos y seguridad · Evaluación y alucinación · Agentes con herramientas · MCP · Supervisión humana</td>
+        <td><span class="chip adv">Avanzado</span></td>
+        <td class="dur"><b>6 temas</b><br><span>3–4 semanas</span></td>
+        <td class="why">«¿Puedo chatear con mis manuales?» es la pregunta que abre las cuentas grandes. También es donde hay más riesgo de filtrar datos o inventar respuestas.</td>
+        <td class="courses"><span>OpenAI y Anthropic (docs de RAG y agentes)</span><span>DeepLearning.AI (cursos de RAG)</span></td>
+        <td class="out">Prototipo de RAG con 10 documentos y evaluación de 20 preguntas.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">11</td>
+        <td><div class="name">Consultoría de IA</div><div class="req">Requiere: 5–10</div></td>
+        <td class="topics">Entrevista de descubrimiento · Diagnóstico · Priorización impacto/esfuerzo · Propuesta y SOW · Precio por valor · Objeciones y renovación</td>
+        <td><span class="chip adv">Avanzado</span></td>
+        <td class="dur"><b>6 temas</b><br><span>3 semanas</span></td>
+        <td class="why">Saber hacer no es saber vender. La diferencia entre un técnico y un consultor es el diagnóstico, el alcance y el precio; sin esto no hay negocio.</td>
+        <td class="courses"><span>McKinsey Forward</span><span>Cursos de consultoría y venta consultiva (Coursera/edX)</span></td>
+        <td class="out">Propuesta completa para una empresa ficticia.</td>
+      </tr>
+      <tr>
+        <td class="num-cell">12</td>
+        <td><div class="name">Programación y bases de datos</div><div class="req">Requiere: 5 · opcional</div></td>
+        <td class="topics">Python básico · SQL · Lectura de APIs · Estructura de datos</td>
+        <td><span class="chip adv">Avanzado</span></td>
+        <td class="dur"><b>4 temas</b><br><span>4–6 semanas</span></td>
+        <td class="why">No es obligatorio para vender, pero evita depender de un desarrollador en cada integración. Se estudia cuando el negocio lo pida, no antes.</td>
+        <td class="courses"><span>CS50 (Harvard, edX)</span><span>Kaggle Learn</span><span>SQLBolt</span></td>
+        <td class="out">Script que lee una API y guarda un CSV, y 10 consultas SQL.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="small" style="margin-top:3.5mm">La asignatura 12 es opcional. Las 11 primeras son la base para diagnosticar, construir y vender; la programación se aprende cuando un proyecto concreto la exija.</p>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>05 / 06</span></div>
+</section>
+
+<!-- 06 · CIERRE -->
+<section class="page">
+  <div class="page-head"><span>ARVYON · PLAN DE ESTUDIO</span><span>EL CRITERIO</span></div>
+  <div class="eyebrow" style="margin-top:10mm">El cierre</div>
+  <h1>¿Cómo sabes que<br>terminaste?</h1>
+  <p class="lead">No hay examen final. Una asignatura está terminada cuando puedes hacer tres cosas, no cuando ves el último video.</p>
+
+  <div class="checks">
+    <div class="check">
+      <div class="cnum">01</div>
+      <p><strong>Explicarlo sin leer.</strong> Das una explicación de 5 minutos, sin tecnicismos, y respondes las preguntas de un cliente.</p>
+    </div>
+    <div class="check">
+      <div class="cnum">02</div>
+      <p><strong>Tener el entregable.</strong> Está hecho, probado con una empresa ficticia y guardado; no es una maqueta ni una idea.</p>
+    </div>
+    <div class="check">
+      <div class="cnum">03</div>
+      <p><strong>Saber los límites.</strong> Sabes qué no puede hacer la IA en ese tema y qué datos no se le pueden entregar.</p>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="callout">
+      <p><strong>Al completar las 11 obligatorias:</strong> puedes diagnosticar, construir y vender los servicios de Arvyon. Los cursos y certificados son opcionales; los entregables no.</p>
+    </div>
+    <div class="callout">
+      <p><strong>Después:</strong> se aplica con clientes reales —10 diagnósticos, 2 pilotos y 3 clientes en 90 días—. El detalle está en la hoja de ruta de los primeros 90 días.</p>
+    </div>
+  </div>
+
+  <p class="small" style="margin-top:5mm"><strong>Lecturas de fondo:</strong> <em>Cointeligencia</em> (Ethan Mollick) · ISO/IEC 42001 · NIST AI RMF. No ocupan una asignatura; acompañan el estudio y se pueden leer en paralelo.</p>
+
+  <div class="start">
+    <div class="k">Empieza hoy</div>
+    <p><strong>Asignatura 1, tema 1.</strong> Lee o mira el curso, guarda el apunte y explica el concepto con un ejemplo de una empresa ficticia. Después pasa al tema 2.</p>
+  </div>
+
+  <div class="quote">«El plan no se mide en horas. Se mide en temas que puedes explicar y aplicar.»</div>
+
+  <div class="page-foot"><span>Arvyon · Plan de estudio</span><span>06 / 06</span></div>
+</section>
+
+</body>
+</html>

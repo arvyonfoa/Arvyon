@@ -39,7 +39,7 @@ Monta un asistente de demostración para una clínica estética ficticia: pregun
 Es el servicio más repetido entre las agencias que atienden pymes: asistentes de WhatsApp que responden, agendan, califican clientes y cobran, conectados al CRM; algunas suman **agentes de voz** telefónicos ([[capacidades-de-la-competencia]], [[2026-11-barrido-ligero-competidores]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 5.
+- [[curriculo]]: asignatura n.º 6.
 - [[whatsapp-business]]: el mismo canal para Arvyon.
 - [[automatizacion-de-procesos]]: la tecnología de fondo.
 - [[proteccion-de-datos]]: datos de clientes finales.

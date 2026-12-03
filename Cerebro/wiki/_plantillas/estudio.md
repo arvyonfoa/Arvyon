@@ -32,4 +32,4 @@ etiquetas: []
 - Reel o carrusel:
 
 ## Conexiones
-- [[curriculo]]: bloque n.º _.
+- [[curriculo]]: asignatura n.º _.

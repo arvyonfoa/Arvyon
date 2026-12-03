@@ -17,14 +17,14 @@ etiquetas: [fase-1, agentes]
 El fundador vio el video «Programar con agentes ya no basta: monta tu Software Factory» y preguntó: ¿aportan a mi aprendizaje la fábrica de software, la fábrica de contenido, el *harness engineering* basado en Pi y la disciplina que elige modelo y razonamiento para ahorrar? ¿Qué plantea el video, qué tiene mal y qué le faltó? ¿Qué más debería saber?
 
 ## Respuesta corta
-Los cuatro temas valen la pena como **conceptos** y son en el fondo el mismo: cómo organizar el trabajo de una IA para que sea repetible, comprobable y barato. Ninguno pide construir nada ni programar antes de completar las 54 sesiones.
+Los cuatro temas valen la pena como **conceptos** y son en el fondo el mismo: cómo organizar el trabajo de una IA para que sea repetible, comprobable y barato. Ninguno pide construir nada ni programar antes de completar las 11 asignaturas obligatorias.
 
 | Tema | ¿Aporta? | ¿Cuándo? |
 |---|---|---|
-| [[fabrica-de-ia]] (software) | Sí, el concepto: es el patrón que se diseñará para una pyme. No, el proyecto: una fábrica de código exige programar | Idea ya; práctica en los tramos 4 y 5 |
-| Fábrica de contenido | Sí, para el canal de YouTube; solo cubre la posproducción | Fase 2 |
-| [[arnes-de-agentes]] y [[pi-coding-agent]] | El concepto sí (este cerebro ya es un arnés). Pi es para programadores | Concepto en el tramo 2; Pi, opcional después |
-| [[enrutamiento-de-modelos]] | Sí: es la respuesta ordenada a «¿cuánto cuesta?» | Tramos 2 y 5 |
+| [[fabrica-de-ia]] (software) | Sí, el concepto: es el patrón que se diseñará para una pyme. No, el proyecto: una fábrica de código exige programar | Idea ya; práctica en la asignatura 5 |
+| Fábrica de contenido | Sí, para el canal de YouTube; solo cubre la posproducción | Asignatura 9 |
+| [[arnes-de-agentes]] y [[pi-coding-agent]] | El concepto sí (este cerebro ya es un arnés). Pi es para programadores | Concepto en la asignatura 2; Pi, opcional después |
+| [[enrutamiento-de-modelos]] | Sí: es la respuesta ordenada a «¿cuánto cuesta?» | Asignaturas 2 y 8 |
 
 **Veredicto sobre el video:** buen mapa con un relato optimista. La estructura es correcta y coincide con lo que publican Stripe, OpenAI y Thoughtworks. No cuenta lo que hace que una fábrica funcione: costo, defensa de la entrada, comprobaciones automáticas, tope de vueltas y datos que demuestren que funciona.
 
@@ -91,19 +91,19 @@ El video le dedica dos minutos (min 13:51 a 15:49): grabación en bruto → reco
 ### 6. Ocho temas que no estaban en la lista
 | # | Tema | Qué es | Dónde encaja |
 |---|---|---|---|
-| 1 | Evaluaciones | Pruebas para una IA: una entrada, una salida y una regla para calificar. Sin ellas no se puede elegir modelo ni demostrar resultados | [[medicion-de-roi]] · tramo 5 |
-| 2 | Seguridad de agentes | Inyección de instrucciones y «tríada letal»: datos privados, contenido no confiable y un canal de salida | [[gobernanza-y-regulacion]] · tramos 2 y 5 |
-| 3 | Flujo o agente | En un flujo el camino lo fija el código; en un agente, el modelo. La mayoría de los casos de una pyme son flujos | [[automatizacion-de-procesos]] · tramo 3 |
-| 4 | Ingeniería de contexto | Decidir qué información llega al modelo en cada momento | [[prompting-para-empresas]] · tramo 2 |
-| 5 | Supervisión humana bien diseñada | Qué aprueba una persona, por qué canal y con qué información; n8n ya lo permite | [[ia-en-whatsapp-y-atencion]] · tramo 4 |
-| 6 | Escribir especificaciones | El encargo bien escrito: qué se quiere, cómo se acepta y cómo se comprueba | [[habilidades-de-consultoria]] · tramo 5 |
-| 7 | Registro y trazabilidad | Que cada paso deje rastro: qué entró, qué salió, qué modelo, cuánto costó | [[datos-y-reportes]] · tramo 4 |
-| 8 | Conectores y habilidades (MCP y *Skills*) | Cómo un agente se conecta a herramientas y aprende procedimientos | [[rag-y-agentes]] · Fase 2 |
+| 1 | Evaluaciones | Pruebas para una IA: una entrada, una salida y una regla para calificar. Sin ellas no se puede elegir modelo ni demostrar resultados | [[medicion-de-roi]] · asignatura 8 |
+| 2 | Seguridad de agentes | Inyección de instrucciones y «tríada letal»: datos privados, contenido no confiable y un canal de salida | [[gobernanza-y-regulacion]] · asignaturas 4 y 10 |
+| 3 | Flujo o agente | En un flujo el camino lo fija el código; en un agente, el modelo. La mayoría de los casos de una pyme son flujos | [[automatizacion-de-procesos]] · asignatura 5 |
+| 4 | Ingeniería de contexto | Decidir qué información llega al modelo en cada momento | [[prompting-para-empresas]] · asignatura 2 |
+| 5 | Supervisión humana bien diseñada | Qué aprueba una persona, por qué canal y con qué información; n8n ya lo permite | [[ia-en-whatsapp-y-atencion]] · asignatura 6 |
+| 6 | Escribir especificaciones | El encargo bien escrito: qué se quiere, cómo se acepta y cómo se comprueba | [[habilidades-de-consultoria]] · asignatura 11 |
+| 7 | Registro y trazabilidad | Que cada paso deje rastro: qué entró, qué salió, qué modelo, cuánto costó | [[datos-y-reportes]] · asignatura 7 |
+| 8 | Conectores y habilidades (MCP y *Skills*) | Cómo un agente se conecta a herramientas y aprende procedimientos | [[rag-y-agentes]] · asignatura 10 |
 
 ### 7. Lo que no se recomienda ahora
 - Montar una fábrica de software ni instalar RSC Harness o Pi.
 - Esperar a RSC Factory: no estaba publicado el 2026-11-11.
-- Cambiar el plan de la Fase 1: las ideas entran en bloques que ya están en el [[curriculo]].
+- Cambiar el plan de la Fase 1: las ideas entran en asignaturas que ya están en el [[curriculo]].
 
 ### 8. Tres ejercicios con empresas ficticias
 1. **Dibuja una fábrica.** Elige un proceso de una empresa inventada y llena una tabla de pasos como la de [[fabrica-de-ia]].

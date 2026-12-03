@@ -3,18 +3,18 @@ tipo: estudio
 area: conocimiento
 estado: borrador
 confianza: media
-resumen: "Guía detallada de la Etapa 1: calendario de 21 sesiones (sin fechas), cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
+resumen: "Guía detallada de las asignaturas 1–4 (principiante): cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
 fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-barrido-ligero-competidores]]", "[[2026-11-comision-europea-faq-alfabetizacion-ia]]"]
 creado: 2026-11-08
-actualizado: 2026-11-30
+actualizado: 2026-12-02
 revisar_antes: 2027-02-28
-etiquetas: [fase-1, etapa-1]
+etiquetas: [fase-1, principiante]
 ---
 
-# Guía de la Etapa 1 · Usar la IA con criterio (21 sesiones)
+# Guía del nivel principiante · Asignaturas 1–4
 
 ## En una frase
-En 21 sesiones de una hora pasas de «uso ChatGPT de vez en cuando» a **entender, usar y explicar la IA con criterio**, que es exactamente lo que vas a enseñar en el paquete [[paquetes-estandar|Inicia]].
+Con las asignaturas 1 a 4 pasas de «uso ChatGPT de vez en cuando» a **entender, usar y explicar la IA con criterio**, que es exactamente lo que vas a enseñar en el paquete [[paquetes-estandar|Inicia]].
 
 ## Qué vas a poder hacer al terminar (objetivos)
 1. Explicar en 5 minutos, sin tecnicismos, qué es la IA generativa, qué hace bien, en qué falla y por qué.
@@ -23,26 +23,21 @@ En 21 sesiones de una hora pasas de «uso ChatGPT de vez en cuando» a **entende
 4. Saber qué datos de una empresa **nunca** se pegan en una IA y por qué.
 5. Hablar con propiedad de la alfabetización en IA del Reglamento Europeo, que es parte de tu diferencial ([[posicionamiento]]).
 
-Corresponde a los bloques [[fundamentos-llm]] (1), [[prompting-para-empresas]] (2), [[herramientas-para-pymes]] (3) y el nivel básico de [[gobernanza-y-regulacion]] (8) del [[curriculo]].
+Corresponde a las asignaturas 1–4 del [[curriculo]]: [[fundamentos-llm]], [[prompting-para-empresas]], [[herramientas-para-pymes]] y [[gobernanza-y-regulacion]].
 
 > [!tip] Supuesto de dedicación
-> El plan supone **1 hora por sesión**, sin días fijos, hasta completar 21 sesiones en la Etapa 1. Si un día no puedes estudiar, no pasa nada: la siguiente sesión continúa donde quedaste. Nunca recortes los ejercicios.
+> No hay horas fijas ni sesiones. Cada asignatura se cierra cuando su entregable está hecho; la duración de la tabla del [[curriculo]] es solo una referencia. Si un día no puedes estudiar, retomas donde quedaste. Nunca recortes los ejercicios.
 
-## Calendario (21 sesiones)
-No hay días fijos: avanza una sesión cada vez que tengas una hora. Si un día no puedes, retomas en la siguiente sesión.
+## Orden de estudio
 
-| Sesión | Tramo 1 · Entender (1–7) | Tramo 2 · Practicar (8–14) | Tramo 3 · Cerrar (15–21) |
-|---|---|---|---|
-| 1 | IA Para Todos: módulo 1 | AI Fluency: lecciones 1–4 (Delegación) | Elements of AI: módulo 6 (Implicaciones) |
-| 2 | IA Para Todos: módulo 2 | AI Fluency: lecciones 5–8 (Descripción) | Lectura oficial de la UE (30 min) + apuntes |
-| 3 | IA Para Todos: módulo 3 | AI Fluency: lecciones 9–12 (Discernimiento y Diligencia) | Ejercicio 5: comparar 3 asistentes en una tarea real |
-| 4 | IA Para Todos: módulo 4 | Ejercicio 4: biblioteca de 15 instrucciones (ventas y atención) | Ejercicio 1: guion de la explicación de 5 min |
-| 5 | Elements of AI: módulo 1 (¿Qué es la IA?) | Ejercicio 4: biblioteca de 15 instrucciones (administración y prueba) | Grabar y transcribir la explicación de 5 min |
-| 6 | Elements of AI: módulo 3 (Aplicaciones reales) | Ejercicio 3: tabla de herramientas y privacidad | Repaso de las preguntas de comprobación y corrección de lagunas |
-| 7 | Repaso + bitácora + preguntas del tramo 1 | Repaso + bitácora + preguntas del tramo 2 | Cierre de la Etapa 1: entregables, bitácora y avance |
-| Cada sesión | Bitácora de 10 minutos: para qué usaste la IA, qué funcionó y qué falló | Igual | Igual |
+| Asignatura | Qué estudiar | Ejercicio o entregable |
+|---|---|---|
+| **1 · Fundamentos de IA** (7 temas) | IA Para Todos, módulos 1–4 · Elements of AI, módulos 1, 3 y 6 | Explicación de 5 min y preguntas de comprobación |
+| **2 · Instrucciones y asistentes** (7 temas) | AI Fluency, 12 lecciones · Google Prompting Essentials · Claude 101 | Biblioteca de 15 instrucciones y comparación de 3 asistentes |
+| **3 · Herramientas para la pyme** (6 temas) | Google AI Essentials · AI Fluency for Small Businesses · OpenAI Academy | Tabla de herramientas, costo y privacidad |
+| **4 · Gobernanza y uso responsable** (7 temas) | Preguntas de la Comisión Europea · AI Fluency (Diligencia) | Política de uso de IA de 2 páginas |
 
-«Cointeligencia» (capítulos 1–3 en el tramo 1 y 4 en adelante en el tramo 3) y los módulos 2, 4 y 5 de Elements of AI son lectura de fondo: no ocupan la hora de la sesión y se pueden completar hasta terminar la Fase 1.
+«Cointeligencia» (capítulos 1–3 al empezar las asignaturas 1–2 y 4 en adelante al cerrar las 3–4) y los módulos 2, 4 y 5 de Elements of AI son lectura de fondo: no bloquean el avance y se pueden completar hasta terminar la Fase 1.
 
 ## Recursos núcleo
 
@@ -62,7 +57,7 @@ No hay días fijos: avanza una sesión cada vez que tengas una hora. Si un día 
 - **De qué trata (6 módulos):** ¿Qué es la IA?, Resolver problemas con IA, Aplicaciones reales, Aprendizaje automático, Redes neuronales, Implicaciones.
 - **Qué aprendes:** los conceptos de fondo (qué es aprender de datos, por qué la IA se equivoca, qué son los sesgos) sin matemáticas difíciles.
 - **Para qué te sirve en Arvyon:** te da vocabulario sólido y, sobre todo, **es un curso europeo**: puedes recomendarlo a tus clientes y encaja con «traemos lo que ya funciona en Europa».
-- **Cuánto dura:** la web oficial no lo dice; las fuentes hablan de unas 30 a 50 horas para todo el curso. Por eso en la Etapa 1 solo se hacen los módulos 1, 3 y 6.
+- **Cuánto dura:** la web oficial no lo dice; las fuentes hablan de unas 30 a 50 horas para todo el curso. Por eso en la asignatura 1 solo se hacen los módulos 1, 3 y 6; los módulos 2, 4 y 5 son lectura de fondo.
 
 ### 3. «AI Fluency: Framework & Foundations» · Anthropic Academy
 - **Qué es:** curso gratuito de Anthropic (la empresa de Claude), creado con los profesores Rick Dakan y Joseph Feller. 12 lecciones, unas 3 a 4 horas, en inglés, con certificado ([[2026-11-investigacion-web-cursos-etapa-1]]).
@@ -72,7 +67,7 @@ No hay días fijos: avanza una sesión cada vez que tengas una hora. Si un día 
   - **Discernimiento:** evaluar con criterio lo que la IA entrega (¿es correcto?, ¿sirve?).
   - **Diligencia:** responsabilizarse de lo que se hace con la IA (transparencia, privacidad, ética).
 - **Qué aprendes:** a **trabajar con** la IA y no solo a «pedirle cosas». Es independiente de la herramienta: sirve igual para ChatGPT, Gemini o Copilot.
-- **Para qué te sirve en Arvyon:** es casi el temario del taller de Inicia. Puedes adaptar el marco a tus clientes (citando la fuente; la licencia es CC BY-NC-SA, revisa qué permite).
+- **Para qué te sirve en Arvyon:** es casi el temario de la asignatura 2. Puedes adaptar el marco a tus clientes (citando la fuente; la licencia es CC BY-NC-SA, revisa qué permite).
 - **Ojo:** está en inglés. Si te cuesta, ve despacio con subtítulos o pídeme que te explique cada lección en español.
 
 > [!warning] Choque de nombres con tu Método 4D
@@ -97,43 +92,56 @@ No hay días fijos: avanza una sesión cada vez que tengas una hora. Si un día 
 ## Lo que los cursos NO cubren (y tienes que practicar por tu cuenta)
 La investigación muestra cinco huecos entre lo que enseñan los cursos y lo que piden las empresas o enseña la competencia ([[2026-11-barrido-ligero-competidores]]):
 1. **Privacidad y planes de cada herramienta.** Ningún curso compara qué hacen ChatGPT, Claude, Gemini y Copilot con los datos según el plan (gratuito, de pago, de empresa). → Ejercicio 3.
-2. **Copilot en Microsoft 365 y Gemini en Google Workspace.** La competencia enseña «con las herramientas que el equipo ya tiene». Muchas empresas ya pagan una de las dos. → Pruébalas con cuentas de prueba y revisa sus guías oficiales (por verificar cuáles hay gratis).
+2. **Copilot en Microsoft 365 y Gemini en Google Workspace.** La competencia enseña «con las herramientas que el equipo ya tiene». Muchas empresas ya pagan una de las dos. → Practícalas en la asignatura 3 y revisa sus guías oficiales (por verificar cuáles hay gratis).
 3. **Usos del día a día de una pyme:** actas y resúmenes de reuniones, correos, propuestas, PQR, documentos PDF, transcripción de audio. Es el módulo «productividad y documentación» que enseña la competencia. → Ejercicio 4.
-4. **Verificación de respuestas.** Saber detectar y corregir errores de la IA con un método (pedir fuentes, contrastar, pedir que razone, revisar cifras).
+4. **Verificación de respuestas.** Saber detectar y corregir errores de la IA con un método (pedir fuentes, contrastar, pedir que razone, revisar cifras). → Asignatura 2.
 5. **Enseñar.** Vas a dar talleres. Saber usar no es lo mismo que saber explicar. → Ejercicio 1.
 
-## Ejercicios (entregables de la etapa)
-1. **Explicación grabada de 5 minutos:** «Qué es la IA, qué hace bien, en qué falla y qué datos nunca debes pegarle», para el dueño de una ferretería ficticia. Guárdala y transcríbela en `raw/cursos/`.
-2. **Bitácora diaria** (10 minutos): qué tarea hiciste con IA, qué herramienta, qué salió bien y qué mal.
-3. **Tabla de herramientas y privacidad:** ChatGPT, Claude, Gemini y Copilot × plan gratuito, de pago y de empresa × precio en COP (con fecha), si entrenan con tus datos y dónde se guardan. Va a `wiki/15-analisis/`.
-4. **Biblioteca de 15 instrucciones** para una pyme de comercio ficticia: 5 de ventas, 5 de atención al cliente y 5 de administración, probadas y mejoradas. Es la base de la guía del paquete Inicia ([[prompting-para-empresas]]).
-5. **Comparación de 3 asistentes** en una tarea real (por ejemplo, responder 20 preguntas frecuentes de una clínica): calidad, errores, tiempo y costo ([[fundamentos-llm]]).
+## Ejercicios (entregables de las asignaturas 1–4)
+1. **Explicación grabada de 5 minutos:** «Qué es la IA, qué hace bien, en qué falla y qué datos nunca debes pegarle», para el dueño de una ferretería ficticia. Guárdala y transcríbela en `raw/cursos/`. Es el entregable de la asignatura 1.
+2. **Bitácora diaria** (10 minutos): qué tarea hiciste con IA, qué herramienta, qué salió bien y qué mal. Es un hábito transversal, no un entregable.
+3. **Tabla de herramientas y privacidad:** ChatGPT, Claude, Gemini y Copilot × plan gratuito, de pago y de empresa × precio en COP (con fecha), si entrenan con tus datos y dónde se guardan. Va a `wiki/15-analisis/`. Es el entregable de la asignatura 3.
+4. **Biblioteca de 15 instrucciones** para una pyme de comercio ficticia: 5 de ventas, 5 de atención al cliente y 5 de administración, probadas y mejoradas. Es la base de la guía del paquete Inicia ([[prompting-para-empresas]]) y el entregable de la asignatura 2.
+5. **Comparación de 3 asistentes** en una tarea real (por ejemplo, responder 20 preguntas frecuentes de una clínica): calidad, errores, tiempo y costo ([[fundamentos-llm]]). Complementa el entregable de la asignatura 2.
+6. **Política de uso de IA de 2 páginas** para una empresa ficticia: qué datos se pueden usar, qué herramientas están aprobadas, quién responde y cómo se maneja un incidente. Es el entregable de la asignatura 4.
 
 ## Preguntas de comprobación
-**Fin del tramo 1**
+
+**Asignatura 1 · Fundamentos**
 - ¿Por qué una IA generativa puede inventar un dato con total seguridad?
 - ¿Qué dos preguntas te haces para saber si un proyecto de IA vale la pena en una empresa?
 - Da 3 ejemplos de tareas de una pyme colombiana donde la IA ayuda y 2 donde no conviene usarla.
 
-**Fin del tramo 2**
+**Asignatura 2 · Instrucciones y asistentes**
 - Explica las 4D de la fluidez en IA con un ejemplo de atención al cliente.
 - ¿Qué diferencia hay, en cuanto a datos, entre usar un asistente gratuito y uno con plan de empresa?
 - ¿Cómo verificas una respuesta de la IA antes de usarla con un cliente?
 
-**Fin del tramo 3**
-- ¿Qué exige hoy el artículo 4 del Reglamento Europeo de IA y qué cambió en 2026?
-- Haz la explicación de 5 minutos sin leer y sin tecnicismos. ¿Qué parte te trabó?
+**Asignatura 3 · Herramientas para la pyme**
 - ¿Qué herramienta elegirías para una pyme que ya paga Microsoft 365 y por qué?
+- ¿Qué hay que mirar además del precio del plan antes de recomendar una herramienta?
+- ¿Qué herramienta usarías para transcribir una reunión y qué harías con la transcripción?
 
-## Lo que la competencia te dice sobre esta etapa
-Según [[capacidades-de-la-competencia]], la capacitación que ya se vende en Colombia cubre: fundamentos, productividad y documentación, ventas y servicio al cliente, análisis de datos sin código, seguridad y política interna, y automatización. **La Etapa 1 cubre los tres primeros y la base de seguridad**; el resto llega en las etapas 2 y 3. Para diferenciarte, tu taller debe incluir lo que ellos no destacan: el estándar europeo (alfabetización según el Reglamento de IA) y la medición del antes y el después.
+**Asignatura 4 · Gobernanza y uso responsable**
+- ¿Qué exige hoy el artículo 4 del Reglamento Europeo de IA y qué cambió en 2026?
+- ¿Qué datos de una empresa **nunca** se pegan en una IA y por qué?
+- ¿Qué debe incluir una política de uso de IA de 2 páginas?
+
+**Cierre de las asignaturas 1–4**
+- Haz la explicación de 5 minutos sin leer y sin tecnicismos. ¿Qué parte te trabó?
+- ¿Puedes explicar qué hace bien la IA, en qué falla y qué datos no se le pegan?
+
+## Lo que la competencia te dice sobre estas asignaturas
+Según [[capacidades-de-la-competencia]], la capacitación que ya se vende en Colombia cubre: fundamentos, productividad y documentación, ventas y servicio al cliente, análisis de datos sin código, seguridad y política interna, y automatización. **Las asignaturas 1–4 cubren los tres primeros y la base de seguridad**; el resto llega en las asignaturas 5–11. Para diferenciarte, tu taller debe incluir lo que ellos no destacan: el estándar europeo (alfabetización según el Reglamento de IA) y la medición del antes y el después.
 
 ## Cómo registrar el avance
-Al terminar cada curso o capítulo, guarda tus apuntes en `raw/cursos/AAAA-MM-DD-curso-tema.md` y pídeme «Ingiere». Yo actualizo esta guía, el bloque correspondiente y el avance en [[curriculo]].
+Al terminar cada curso o capítulo, guarda tus apuntes en `raw/cursos/AAAA-MM-DD-curso-tema.md` y pídeme «Ingiere». Yo actualizo esta guía, la página de la asignatura y el avance en [[curriculo]].
+
+- **Asignatura 1, tema 1 (2026-11-30, continúa el 2026-12-01):** apuntes del módulo 1 en [[2026-11-30-ia-para-todos-modulo-1]] (videos 1–3) y [[2026-12-01-ia-para-todos-modulo-1-videos-4-6]] (videos 4–6); ficha y verificaciones en [[2026-11-ia-para-todos-modulo-1]]. Pendiente el ejercicio y las preguntas para marcar el tema.
 
 ## Conexiones
-- [[curriculo]]: la Etapa 1 dentro del plan de la Fase 1.
+- [[curriculo]]: las asignaturas 1–4 dentro del plan.
 - [[dec-009-fase-de-aprendizaje]]: por qué ahora se aprende antes de actuar.
 - [[capacidades-de-la-competencia]]: qué enseña y usa la competencia.
 - [[alfabetizacion-en-ia]]: lo que vas a enseñar después.
-- [[programacion-y-bases-de-datos]]: qué hacer con Python, TypeScript y SQL.
+- [[programacion-y-bases-de-datos]]: la asignatura 12, opcional.

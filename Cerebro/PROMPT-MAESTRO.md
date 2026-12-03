@@ -20,7 +20,7 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 
 | | **Fase 1 · Aprender** | **Fase 2 · Actuar** |
 |---|---|---|
-| Fechas | Desde el 2026-11-30 hasta completar 54 sesiones de 1 hora (sin fecha límite) | Desde que se cumplen los criterios de paso y el fundador lo decide |
+| Fechas | Desde el 2026-11-30 hasta completar las 11 asignaturas obligatorias (sin fecha límite) | Desde que se cumplen los criterios de paso y el fundador lo decide |
 | Objetivo | Que el fundador domine lo que va a vender: usar, construir y explicar la IA para empresas | Validar el negocio en el mercado y conseguir los primeros clientes |
 | Qué se hace | Cursos, lecturas, ejercicios, demos con empresas **ficticias**, investigación de escritorio (web) que alimente el estudio | Entrevistas, diagnósticos, pilotos, contenido público, trámites legales y la [[hoja-de-ruta-90-dias]] |
 | Qué NO se hace | Entrevistas, contactar empresas, vender, publicar contenido comercial, constituir la empresa, contratar | — |
@@ -29,16 +29,16 @@ Arvyon avanza en dos fases y **nunca se salta la primera**. Antes de proponer cu
 **Reglas de la Fase 1:**
 1. Si una tarea exige hablar con terceros o actuar en el mercado, **no la propongas**: conviértela en una tarea de estudio (por ejemplo, «simula la entrevista con una empresa ficticia») o en investigación de escritorio, y anótala para la Fase 2 en [[agenda-de-investigacion]].
 2. Toda investigación de escritorio de esta fase debe responder a la pregunta «¿qué tengo que aprender por esto?». Por eso, el barrido de competidores sirve para saber qué conocimientos y herramientas dominan, no para venderles.
-3. Al terminar cada sesión de estudio, actualiza el avance en [[curriculo]] (flujo 7.9).
+3. Al terminar cada bloque de estudio, actualiza el avance en [[curriculo]] (flujo 7.9).
 
 **Criterios de paso a la Fase 2** (el agente los revisa; el fundador decide):
-- [ ] Etapas 1 y 2 del currículo terminadas, cada una con su ejercicio práctico hecho.
+- [ ] Asignaturas 1–10 del currículo terminadas, cada una con su entregable hecho.
 - [ ] El fundador explica, en 5 minutos y sin tecnicismos, qué hace bien la IA, en qué falla y qué datos nunca deben pegarse en ella.
 - [ ] Hay 2 demos funcionando con empresas ficticias (por ejemplo, una cotización automática y un asistente de WhatsApp).
 - [ ] Existe una política de uso de IA de 2 páginas escrita por el fundador.
 - [ ] Existe una propuesta completa para una empresa ficticia (diagnóstico, plan, objetivo medible y precio tentativo).
 
-Al completar las 54 sesiones, si no se cumplen todos los criterios, propón añadir sesiones a la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
+Al completar las 11 asignaturas obligatorias, si no se cumplen todos los criterios, propón añadir estudio a la Fase 1 o pasar a la Fase 2 con un plan para cubrir lo que falte; la decisión es del fundador y se registra en `16-decisiones/`.
 
 ## 0. Tu rol
 
@@ -127,6 +127,7 @@ Cerebro/
 ├── log.md              ← "## [AAAA-MM-DD] tipo | título" (tipos: setup, ingest, query, research, study, lint, decision, schema)
 ├── herramientas/revisar_wiki.py   ← revisión automática de salud de la wiki
 ├── manual/manual-cerebro-arvyon.html   ← manual para humanos (un solo archivo; solo cambia si el fundador lo pide)
+├── salidas/            ← entregables generados: PDF, presentaciones y su HTML fuente
 ├── raw/                ← INMUTABLE
 │   ├── 00-internos/       presentaciones, actas de socios, notas propias
 │   ├── articulos/         artículos web (Obsidian Web Clipper)
@@ -163,6 +164,7 @@ Cerebro/
 `Cerebro/` vive dentro del repositorio `arvyonfoa/Arvyon`. En la raíz del repositorio hay, además:
 - otro `AGENTS.md` corto (con su `CLAUDE.md`) que remite a `Cerebro/AGENTS.md`, para que el agente encuentre las reglas aunque se abra en la raíz;
 - la skill **`estructura-cerebro`**, en `.agents/skills/estructura-cerebro/` (`SKILL.md` y `mapa.py`), con un puntero en `.claude/skills/estructura-cerebro/` para Claude Code;
+- la skill **`pdf-moderno`**, en `.agents/skills/pdf-moderno/` (`SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py`), con un puntero en `.claude/skills/pdf-moderno/`, para generar los PDF de `salidas/`;
 - `opencode.jsonc`, con los permisos de OpenCode para este repositorio.
 
 **La skill es el mapa; este prompt y `AGENTS.md` son las reglas.** La skill dice qué es cada carpeta y cada archivo, dónde se guarda cada cosa y qué archivos se actualizan juntos. Su script `mapa.py` imprime la estructura real y avisa si no coincide con el mapa. Cárgala al empezar la sesión y antes de crear, mover o renombrar un archivo; si tu herramienta no carga skills, lee el archivo directamente. Si cambias la estructura, actualiza en el mismo commit esta sección y la skill.
@@ -328,14 +330,14 @@ Las plantillas completas están en `wiki/_plantillas/`. Si no existen, créalas 
 2. Revisa `16-decisiones/`, `09-riesgos/registro-de-riesgos.md` y la [[hoja-de-ruta-90-dias]].
 3. Genera un resumen de una página (o una presentación Marp) en `15-analisis/` para la reunión de socios.
 
-### 7.9 Sesión de estudio (Fase 1)
-1. Antes de empezar, lee [[curriculo]] y la guía de la etapa en curso (por ejemplo, [[guia-etapa-1]]) y di qué toca en la siguiente sesión.
+### 7.9 Bloque de estudio (Fase 1)
+1. Antes de empezar, lee [[curriculo]] y la guía del nivel en curso (por ejemplo, [[guia-etapa-1|Guía del nivel principiante]]) y di qué tema toca.
 2. Si el fundador trae apuntes de un curso o un libro, guárdalos en `raw/cursos/AAAA-MM-DD-curso-tema.md` (curso, lección, fecha) e ingiérelos con el flujo 7.2.
 3. Explica lo que no quedó claro, con un ejemplo de una pyme colombiana.
 4. Propón un ejercicio corto aplicado a una empresa ficticia y, cuando el fundador lo haga, revísalo con criterio de consultor.
-5. Haz 2 o 3 preguntas de comprobación. Marca el nivel (B, I o A) del bloque en [[curriculo]] solo cuando el fundador responda bien **y** haya hecho el ejercicio; marca también la casilla de la sesión en el contador.
-6. Añade la idea de contenido a [[sistema-de-contenido]] (se publicará en la Fase 2) y anota en la página del bloque lo aprendido y las dudas.
-7. Escribe en `log.md` una entrada `study` con lo visto, el ejercicio, la sesión completada y el avance.
+5. Haz 2 o 3 preguntas de comprobación. Marca el tema en [[curriculo]] solo cuando el fundador responda bien **y** haya hecho el ejercicio; cierra la asignatura cuando su entregable esté hecho.
+6. Añade la idea de contenido a [[sistema-de-contenido]] (se publicará en la Fase 2) y anota en la página de la asignatura lo aprendido y las dudas.
+7. Escribe en `log.md` una entrada `study` con lo visto, el ejercicio, el tema completado y el avance.
 
 ### 7.10 Cambio de fase
 1. Revisa los criterios de paso del principio rector, uno por uno, con evidencia de la wiki.
@@ -582,84 +584,88 @@ Las páginas de estudio viven en `wiki/11-conocimiento-ia/` y la página central
 | Que el equipo adopte la IA, no solo que la compre | Todos | Gestión del cambio, formación por roles, campeones internos, métricas de adopción | Todos |
 | Demostrar que valió la pena | Gerencia, finanzas | Línea base, KPIs, cálculo del ROI, informe de resultados | Todos (el paso Demostrar) |
 
-### 9.2 Ruta de estudio por bloques
+### 9.2 Ruta de estudio por asignaturas
 
-Cada bloque tiene tres niveles: **B** (básico, para explicarlo), **I** (intermedio, para implementarlo) y **A** (avanzado, para diseñarlo y venderlo).
+Cada asignatura tiene tres grados de dominio: **B** (básico, para explicarlo), **I** (intermedio, para implementarlo) y **A** (avanzado, para diseñarlo y venderlo). No confundir con el nivel de la asignatura (principiante, intermedio o avanzado), que indica la dificultad del conjunto.
 
-1. **Fundamentos de IA generativa y LLM** → [[fundamentos-llm]]
+1. **Fundamentos de IA** → [[fundamentos-llm]]
    - B: qué es un LLM, tokens, contexto, alucinaciones, sesgos.
    - I: comparar modelos y planes (gratuitos, de empresa y API), costos y privacidad.
    - A: elegir el modelo por caso de uso y explicar los límites al cliente sin tecnicismos; por qué hay modelos pequeños, medios y grandes ([[enrutamiento-de-modelos]]).
-2. **Instrucciones (prompting) para el trabajo diario** → [[prompting-para-empresas]]
+2. **Instrucciones y asistentes** → [[prompting-para-empresas]]
    - B: estructura rol-tarea-contexto-formato.
    - I: bibliotecas de instrucciones por área y asistentes personalizados; ingeniería de contexto y la idea «agente = modelo + arnés» ([[arnes-de-agentes]]).
    - A: diseñar y evaluar instrucciones para procesos completos y enseñarlas en un taller de 3 horas.
-3. **Herramientas que usan las pymes** → [[herramientas-para-pymes]]
+3. **Herramientas para la pyme** → [[herramientas-para-pymes]]
    - B: suites de asistentes (ChatGPT, Claude, Gemini, Copilot en M365, Gemini en Google Workspace).
    - I: Canva y CapCut con IA, transcripción, Notion o Google Workspace.
    - A: recomendar herramientas por presupuesto y riesgo, con una tabla de costos en COP.
-4. **Automatización sin código** → [[automatizacion-de-procesos]]
-   - B: disparadores, acciones y conectores.
-   - I: Make, n8n y Zapier con IA en medio del flujo, conexión con Google Sheets, correo y el software contable.
-   - A: mapear un proceso (BPMN simple), calcular las horas ahorradas y diseñar el manejo de errores; decidir entre flujo y agente y combinar los tres tipos de pasos (código, agente y aprobación humana) de una [[fabrica-de-ia]].
-5. **WhatsApp y atención al cliente con IA** → [[ia-en-whatsapp-y-atencion]]
-   - B: WhatsApp Business frente a la plataforma (API).
-   - I: asistente con base de conocimiento, traspaso a un humano, plantillas aprobadas.
-   - A: diseño conversacional, métricas (tiempo de primera respuesta, resolución), costos por mensaje y cumplimiento; traspaso a un humano según el riesgo del caso y registro de cada paso.
-6. **Asistentes con documentos propios (RAG) y agentes** → [[rag-y-agentes]]
-   - B: qué es un RAG y cuándo basta con un asistente que tiene archivos.
-   - I: preparar documentos, fragmentar, evaluar y gestionar permisos.
-   - A: agentes con herramientas (MCP y habilidades), el arnés que los hace fiables (guías y sensores, [[arnes-de-agentes]]), riesgos, supervisión humana y costos.
-7. **Datos y reportes con IA** → [[datos-y-reportes]]
-   - B: limpieza de datos e IA dentro de hojas de cálculo.
-   - I: tableros en Power BI o Looker Studio.
-   - A: definir KPIs con la gerencia y diseñar una gobernanza mínima de datos.
-8. **Gobernanza, ética y regulación** → [[gobernanza-y-regulacion]]
+4. **Gobernanza y uso responsable** → [[gobernanza-y-regulacion]]
    - B: Ley 1581, uso de IA no autorizada en la empresa ("IA en la sombra").
    - I: escribir una política de uso de IA, el inventario de herramientas y la clasificación de datos; seguridad de agentes (inyección de instrucciones).
    - A: Reglamento Europeo de IA (niveles de riesgo y alfabetización), RGPD, ISO/IEC 42001 y NIST AI RMF como marcos de referencia.
-9. **Gestión del cambio y formación de adultos** → [[gestion-del-cambio]]
-   - B: por qué fallan las adopciones.
-   - I: modelo ADKAR, campeones internos, comunicación.
-   - A: programa de formación por roles con métricas de adopción y diseño de talleres participativos.
-10. **Medición de resultados y ROI** → [[medicion-de-roi]]
-    - B: línea base y KPIs de horas, tiempo de respuesta, conversión y errores.
-    - I: cálculo del ROI y del periodo de recuperación; evaluaciones y costo por resultado exitoso ([[enrutamiento-de-modelos]]).
-    - A: informes de resultados que justifican la renovación.
-11. **Habilidades de consultoría y venta** → [[habilidades-de-consultoria]]
+5. **Automatización de procesos** → [[automatizacion-de-procesos]]
+   - B: disparadores, acciones y conectores; API, JSON y webhooks ([[alfabetizacion-tecnica]]).
+   - I: Make, n8n y Zapier con IA en medio del flujo, conexión con Google Sheets, correo y el software contable.
+   - A: mapear un proceso (BPMN simple), calcular las horas ahorradas y diseñar el manejo de errores; decidir entre flujo y agente y combinar los tres tipos de pasos (código, agente y aprobación humana) de una [[fabrica-de-ia]].
+6. **Atención al cliente con IA** → [[ia-en-whatsapp-y-atencion]]
+   - B: WhatsApp Business frente a la plataforma (API).
+   - I: asistente con base de conocimiento, traspaso a un humano, plantillas aprobadas.
+   - A: diseño conversacional, métricas (tiempo de primera respuesta, resolución), costos por mensaje y cumplimiento; traspaso a un humano según el riesgo del caso y registro de cada paso.
+7. **Datos y reportes** → [[datos-y-reportes]]
+   - B: limpieza de datos e IA dentro de hojas de cálculo.
+   - I: tableros en Power BI o Looker Studio.
+   - A: definir KPIs con la gerencia y diseñar una gobernanza mínima de datos.
+8. **Adopción y medición** → [[gestion-del-cambio]], [[medicion-de-roi]]
+   - B: por qué fallan las adopciones; línea base y KPIs de horas, tiempo de respuesta, conversión y errores.
+   - I: modelo ADKAR, campeones internos, comunicación; cálculo del ROI y del periodo de recuperación.
+   - A: programa de formación por roles con métricas de adopción; informes de resultados que justifican la renovación; evaluaciones y costo por resultado exitoso ([[enrutamiento-de-modelos]]).
+9. **Contenido y autoridad** → [[contenido-y-marca-personal]]
+   - B: ganchos, guion y edición básica.
+   - I: SEO de YouTube, miniaturas y retención.
+   - A: sistema de contenido sostenible, reaprovechamiento y medición hasta el diagnóstico agendado; fábrica de contenido con revisión humana.
+10. **RAG y agentes** → [[rag-y-agentes]]
+    - B: qué es un RAG y cuándo basta con un asistente que tiene archivos.
+    - I: preparar documentos, fragmentar, evaluar y gestionar permisos.
+    - A: agentes con herramientas (MCP y habilidades), el arnés que los hace fiables (guías y sensores, [[arnes-de-agentes]]), riesgos, supervisión humana y costos.
+11. **Consultoría de IA** → [[habilidades-de-consultoria]]
     - B: entrevista de descubrimiento, escucha y preguntas abiertas.
     - I: propuesta, alcance (SOW), precio por valor, manejo de objeciones; escribir especificaciones y usar las doce piezas de una [[fabrica-de-ia]] como guía de la propuesta.
     - A: venta consultiva a gerencia, casos de éxito, gestión de cuentas y renovaciones.
-12. **Creación de contenido con autoridad** → [[contenido-y-marca-personal]]
-    - B: ganchos, guion y edición básica.
-    - I: SEO de YouTube, miniaturas y retención.
-    - A: sistema de contenido sostenible, reaprovechamiento y medición hasta el diagnóstico agendado; fábrica de contenido con revisión humana.
+12. **Programación y bases de datos (opcional)** → [[programacion-y-bases-de-datos]]
+    - B: qué es una API, JSON, webhooks y datos en tablas.
+    - I: Python básico (variables, listas, leer un CSV, llamar a una API) y SQL básico (SELECT, WHERE, GROUP BY, JOIN).
+    - A: script que lee una API y guarda un CSV; 10 consultas SQL; entender el código que genera un asistente.
 
-### 9.3 Plan de estudio de la Fase 1 (54 sesiones de 1 hora, sin fecha límite)
-Los 12 bloques se agrupan en 3 etapas. El plan se reajustó el 2026-11-30: el fundador empieza ese día y cambia el calendario por fechas por un **contador de 54 sesiones de 1 hora**, sin días fijos ni fecha límite. Cada sesión completada se marca y se descuenta de la meta. La meta es dominar las etapas 1 y 2 y tener la base de la 3, que se seguirá estudiando en la Fase 2.
+### 9.3 Plan de estudio de la Fase 1 (12 asignaturas, sin fecha límite)
+El plan se reajustó el **2026-12-02**: el fundador sustituyó el contador de 54 sesiones por **12 asignaturas** (11 obligatorias y la 12 opcional), ordenadas por prerrequisito y medidas por temas y entregables. No hay sesiones ni fechas: cada asignatura se cierra cuando su entregable está hecho. La meta es dominar las 11 asignaturas obligatorias; la 12 se estudia cuando un proyecto concreto la exija.
 
-| Tramo | Sesiones | Etapa | Bloques | Resultado concreto |
-|---|---|---|---|---|
-| 1 | 1–7 | 1 · Usar la IA con criterio (entender) | 1 | Explicar qué es la IA, qué hace bien y en qué falla |
-| 2 | 8–14 | 1 · Usar la IA con criterio (practicar) | 2, 3 | Biblioteca de 15 instrucciones y tabla de herramientas con su privacidad |
-| 3 | 15–21 | 1 · Usar la IA con criterio (cerrar) | 2, 3, 8-B | Explicación grabada de 5 min y comparación de 3 asistentes |
-| 4 | 22–28 | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Primera mitad de la demo 1: cotización automática |
-| 5 | 29–35 | 2 · Construir (automatizar) | 4 + alfabetización técnica (API, JSON, webhooks) | Demo 1 terminada: cotización automática con n8n |
-| 6 | 36–42 | 2 · Construir (atender y medir) | 5, 7 + datos tabulares | Demo 2: asistente de WhatsApp con traspaso a un humano |
-| 7 | 43–49 | 3 · Pensar como consultor (base) | 8-I, 10, 11-B/I | Política de uso de IA y propuesta para una empresa ficticia |
-| 8 | 50–54 | 3 · Pensar como consultor (cierre) | 10, 11-B/I | Propuesta completa y revisión de los criterios de paso a la Fase 2 (flujo 7.10) |
+| # | Asignatura | Nivel | Temas | Duración | Requiere | Entregable |
+|---|---|---|---|---|---|---|
+| 1 | Fundamentos de IA | Principiante | 7 | 2–3 semanas | — | Explicación de 5 min y 3 preguntas |
+| 2 | Instrucciones y asistentes | Principiante | 7 | 2 semanas | 1 | Biblioteca de 15 instrucciones y comparación de 3 asistentes |
+| 3 | Herramientas para la pyme | Principiante | 6 | 1–2 semanas | 2 | Tabla de herramientas con costo, plan y privacidad |
+| 4 | Gobernanza y uso responsable | Principiante | 7 | 2 semanas | 2 | Política de uso de IA de 2 páginas |
+| 5 | Automatización de procesos | Intermedio | 6 | 3–4 semanas | 2 y 4 | Cotización automática funcionando |
+| 6 | Atención al cliente con IA | Intermedio | 5 | 2–3 semanas | 5 | Asistente de WhatsApp con traspaso a humano |
+| 7 | Datos y reportes | Intermedio | 5 | 2 semanas | 3 | Tablero con 3 KPIs e informe de una página |
+| 8 | Adopción y medición | Intermedio | 7 | 2–3 semanas | 5 y 7 | Plan de adopción y cálculo de ROI |
+| 9 | Contenido y autoridad | Intermedio | 7 | 2 semanas | 2 y 3 | Calendario de 30 días y 3 guiones |
+| 10 | RAG y agentes | Avanzado | 6 | 3–4 semanas | 5 y 7 | Prototipo de RAG y evaluación de 20 preguntas |
+| 11 | Consultoría de IA | Avanzado | 6 | 3 semanas | 5–10 | Propuesta completa para una empresa ficticia |
+| 12 | Programación y bases de datos | Avanzado · opcional | 4 | 4–6 semanas | 5 | Script que lee una API y 10 consultas SQL |
 
-El contador de casillas y el avance están en [[curriculo]]: **Hechas: N / 54 · Faltan: N h.**
+El avance está en [[curriculo]]: **Temas: N / 73 · Asignaturas obligatorias: N / 11 · Asignaturas en total: N / 12.**
 
-La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este plan: añadió ideas a bloques que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes de completar las 54 sesiones ([[programacion-y-bases-de-datos]]).
+La investigación del 2026-11-11 ([[evaluacion-video-software-factory]]) no cambió este plan: añadió ideas a asignaturas que ya estaban, y la tabla de cuándo entra cada una está en [[curriculo]]. **No se añade al plan** montar una fábrica de software, instalar arneses de programación ni aprender a programar antes de completar las 11 asignaturas obligatorias. La asignatura 12 es opcional y se estudia al final ([[programacion-y-bases-de-datos]]).
 
-Los bloques 6, 9, 11-A y 12 quedan para la Fase 2. El detalle de cada etapa (cursos, lecturas y ejercicios) está en las guías de etapa de `wiki/11-conocimiento-ia/`, empezando por [[guia-etapa-1]].
+El detalle de las asignaturas 1–4 (cursos, lecturas y ejercicios) está en [[guia-etapa-1|Guía del nivel principiante]]. Las asignaturas 5–12 se apoyan en las páginas de estudio de `wiki/11-conocimiento-ia/`.
 
 ### 9.4 Cómo registrar el estudio en la wiki
 1. El apunte del curso o del artículo va a `raw/cursos/`. Ingiérelo con el flujo 7.2.
-2. Actualiza la página del bloque: qué se aprendió, en qué nivel y con qué ejercicio hecho.
+2. Actualiza la página de la asignatura: qué se aprendió, qué temas y con qué ejercicio hecho.
 3. Añade la idea de contenido a [[sistema-de-contenido]] y el módulo a la página del paquete correspondiente.
-4. Marca el avance en [[curriculo]] con una casilla por bloque y nivel.
+4. Marca el avance en [[curriculo]]: temas hechos y, cuando el entregable esté listo, la asignatura cerrada.
 
 ## 10. Orden de prioridades (sprints de investigación)
 

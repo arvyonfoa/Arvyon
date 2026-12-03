@@ -49,7 +49,7 @@ Lo que hay que saber antes de prometer ahorros:
 - **Un buen arnés permite un modelo más barato** ([[arnes-de-agentes]]).
 
 > [!tip] Supuesto
-> En una pyme, el modelo no suele ser el costo mayor: pesan más las horas de montaje, el mantenimiento y el tiempo de las personas que revisan. Se valida con los números de las demos (tramos 4 a 6) ([[estructura-de-costos]]).
+> En una pyme, el modelo no suele ser el costo mayor: pesan más las horas de montaje, el mantenimiento y el tiempo de las personas que revisan. Se valida con los números de las demos (asignaturas 5 a 7) ([[estructura-de-costos]]).
 
 ## Cómo lo aplicamos en Arvyon
 **Las cinco preguntas del consultor** (para propuestas y para el informe de resultados):
@@ -59,7 +59,7 @@ Lo que hay que saber antes de prometer ahorros:
 4. ¿Qué puede esperar y procesarse por lotes?
 5. ¿Cuánto cuesta cada resultado correcto, comparado con hacerlo a mano?
 
-Dónde se estudia: tramo 2 ([[herramientas-para-pymes]], por qué hay modelos pequeños, medios y grandes) y tramo 5 ([[medicion-de-roi]], costo por resultado exitoso).
+Dónde se estudia: asignaturas 1–3 ([[herramientas-para-pymes]], por qué hay modelos pequeños, medios y grandes) y asignatura 8 ([[medicion-de-roi]], costo por resultado exitoso).
 
 ## Ejemplos
 > [!tip] Supuesto · reparto de tareas por nivel

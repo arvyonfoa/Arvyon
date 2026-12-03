@@ -47,7 +47,7 @@ Redacta la política de uso de IA de una pyme ficticia de 30 empleados: herramie
 > El contenido exacto de la lista de OWASP y de la «regla de dos» de Meta se conoce por resúmenes; falta leer los documentos originales ([[lagunas]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 8.
+- [[curriculo]]: asignatura n.º 4.
 - [[proteccion-de-datos]]: el cumplimiento propio de Arvyon.
 - [[alfabetizacion-en-ia]]: obligación del Reglamento Europeo de IA.
 - [[politica-publica-ia]]: contexto colombiano.

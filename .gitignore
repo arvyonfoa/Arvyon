@@ -3,3 +3,6 @@
 /.obsidian/
 .trash/
 .DS_Store
+
+# Vistas temporales de revisión de PDF
+Cerebro/salidas/_vista/

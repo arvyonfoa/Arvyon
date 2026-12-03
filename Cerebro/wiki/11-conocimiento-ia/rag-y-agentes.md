@@ -47,7 +47,7 @@ Crea un asistente con el manual de procedimientos de una empresa ficticia. Dise�
 > Stripe integra más de mil cambios de código por semana escritos por agentes, todos revisados por personas, y limita cada tarea a dos rondas de comprobación (febrero de 2026, [[2026-11-investigacion-web-fabricas-arneses-enrutamiento]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 6.
+- [[curriculo]]: asignatura n.º 10.
 - [[tendencias]]: los agentes son tendencia.
 - [[gobernanza-y-regulacion]]: permisos y riesgos.
 - [[fundamentos-llm]]: base técnica.

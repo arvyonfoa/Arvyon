@@ -25,7 +25,7 @@ La gerencia y el área financiera necesitan demostrar que la inversión valió l
 - [ ] **Avanzado (diseñarlo y venderlo):** diseñar el informe mensual de resultados (qué hicimos, qué cambió, qué sigue) que convierte los números en renovación.
 
 ## Ejercicio práctico
-Para la automatización de cotizaciones del bloque 4: define la línea base, mide el después, calcula el ROI a 12 meses en COP y redacta el informe de una página para el gerente.
+Para la automatización de cotizaciones de la asignatura 5: define la línea base, mide el después, calcula el ROI a 12 meses en COP y redacta el informe de una página para el gerente.
 
 ## Recursos (por verificar)
 - Bibliografía de medición de valor en proyectos de transformación digital.
@@ -46,7 +46,7 @@ Para la automatización de cotizaciones del bloque 4: define la línea base, mid
 > Ahorro mensual = (casos resueltos × minutos ahorrados por caso × costo por minuto de la persona) − costo mensual de la IA − horas de revisión humana.
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 10.
+- [[curriculo]]: asignatura n.º 8.
 - [[unit-economics]]: las finanzas de Arvyon (otra perspectiva).
 - [[estrategia-de-precios]]: el valor medido justifica el precio.
 - [[datos-y-reportes]]: el tablero.

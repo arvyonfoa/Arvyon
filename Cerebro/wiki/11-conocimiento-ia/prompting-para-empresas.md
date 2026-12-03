@@ -28,7 +28,7 @@ La mayoría de las empresas «prueba ChatGPT suelto, sin método» ([[dolores-y-
 Crea una biblioteca de 15 instrucciones para una pyme de comercio: 5 de ventas, 5 de atención y 5 de administración. Pruébalas, mejóralas y conviértelas en la guía del paquete Inicia.
 
 ## Recursos (por verificar)
-- Detalle verificado el 2026-11-08 en [[guia-etapa-1]]: «AI Fluency: Framework & Foundations» (Anthropic), Google Prompting Essentials y OpenAI Academy.
+- Detalle verificado el 2026-11-08 en [[guia-etapa-1|Guía del nivel principiante]]: «AI Fluency: Framework & Foundations» (Anthropic), Google Prompting Essentials y OpenAI Academy.
 - Guías oficiales de escritura de instrucciones de los proveedores de IA.
 - Bibliotecas públicas de instrucciones (revisar la calidad).
 
@@ -38,7 +38,7 @@ Crea una biblioteca de 15 instrucciones para una pyme de comercio: 5 de ventas, 
 - Imán de clientes: la guía de las 10 tareas ([[iman-de-clientes]]).
 
 ## Conexiones
-- [[curriculo]]: bloque n.º 2.
+- [[curriculo]]: asignatura n.º 2.
 - [[fundamentos-llm]]: la base.
 - [[alfabetizacion-en-ia]]: el concepto que se vende.
 - [[gestion-del-cambio]]: cómo enseñarlo a adultos.

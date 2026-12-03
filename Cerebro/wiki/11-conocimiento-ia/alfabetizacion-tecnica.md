@@ -3,10 +3,10 @@ tipo: estudio
 area: conocimiento
 estado: semilla
 confianza: media
-resumen: "Bloque complementario de la Etapa 2: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar."
+resumen: "Parte de la asignatura 5: lo mínimo técnico para construir automatizaciones (API, JSON, webhooks, claves, datos en tablas), sin aprender a programar."
 fuentes: []
 creado: 2026-11-08
-actualizado: 2026-11-08
+actualizado: 2026-12-02
 revisar_antes: 2027-02-08
 etiquetas: [fase-1]
 ---
@@ -37,6 +37,6 @@ En n8n, crea un flujo que reciba los datos de un formulario por webhook, los con
 - Video de YouTube (Fase 2): «Qué es una API, explicado para dueños de negocio».
 
 ## Conexiones
-- [[curriculo]]: bloque complementario de la Etapa 2.
+- [[curriculo]]: parte de la asignatura 5 (API, JSON y webhooks).
 - [[automatizacion-de-procesos]]: donde se aplica.
 - [[programacion-y-bases-de-datos]]: qué viene después.
