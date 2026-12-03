@@ -6,7 +6,7 @@ confianza: media
 resumen: "Términos de IA, consultoría, finanzas y legal usados en la wiki, en lenguaje simple."
 fuentes: []
 creado: 2026-11-03
-actualizado: 2026-12-01
+actualizado: 2026-12-03
 revisar_antes: 2027-11-03
 etiquetas: []
 ---
@@ -30,7 +30,7 @@ etiquetas: []
 | FinOps para IA | Gestión financiera del gasto en IA | [[enrutamiento-de-modelos]] |
 | Flujo (workflow) | Automatización cuyo camino lo fija el código, no el modelo | [[automatizacion-de-procesos]] |
 | IA en la sombra | Uso de IA en la empresa sin conocimiento ni reglas | [[ia-en-la-sombra]] |
-| Inyección de instrucciones | Ataque en el que un texto ajeno le da órdenes al agente | [[gobernanza-y-regulacion]] |
+| Inyección de instrucciones (prompt injection) | Ataque en el que un texto ajeno le da órdenes al agente | [[gobernanza-y-regulacion]] |
 | KPI | Indicador clave que se mide | [[medicion-de-roi]] |
 | LLM | Modelo de lenguaje (ChatGPT, Claude, Gemini…) | [[fundamentos-llm]] |
 | LTV | Valor total que deja un cliente durante su relación con nosotros | [[unit-economics]] |
@@ -75,7 +75,22 @@ etiquetas: []
 | Silo de datos | Datos encerrados en áreas o sistemas que no se comunican | [[fundamentos-llm]] |
 | Viabilidad técnica | Comprobar si hay datos y si la tarea es del tipo que la IA puede aprender | [[fundamentos-llm]] |
 
+## Términos de los temas 6 y 7 (investigación del 2026-12-03)
+
+| Término | Significado simple | Página |
+|---|---|---|
+| Alucinación | Respuesta plausible y segura en el tono, pero falsa | [[fundamentos-llm]] |
+| Ventana de contexto | Cantidad de texto que el modelo puede recibir en una petición | [[fundamentos-llm]] |
+| Contexto efectivo (context rot) | Parte del contexto que el modelo realmente aprovecha; suele ser menor que el límite anunciado | [[fundamentos-llm]] |
+| Adulación (sycophancy) | El modelo prioriza validar lo que el usuario cree antes que decir la verdad | [[fundamentos-llm]] |
+| No determinismo | La misma entrada puede dar respuestas distintas entre ejecuciones, incluso con temperatura 0 | [[fundamentos-llm]] |
+| Calibración de incertidumbre | Hacer que el sistema exprese duda o pida aclaración en vez de adivinar | [[fundamentos-llm]] |
+| Transformer | Arquitectura basada en autoatención; es la base de los LLM actuales | [[fundamentos-llm]] |
+| Tríada RAG | Evaluar un RAG por relevancia del contexto, fundamentación fáctica y relevancia de la respuesta | [[rag-y-agentes]] |
+| Ley de escalado | Relación entre cómputo, parámetros, tokens y pérdida del modelo | [[fundamentos-llm]] |
+
 ## Conexiones
 - [[curriculo]]: donde se estudian estos términos.
+- [[2026-12-informe-fundamentos-inteligencia-artificial]]: fuente de los términos de los temas 6 y 7.
 - [[tesis-arvyon]]: el uso de los términos en la síntesis.
 - [[unit-economics]]: términos financieros.

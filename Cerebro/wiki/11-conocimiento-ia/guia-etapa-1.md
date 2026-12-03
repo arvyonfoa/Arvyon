@@ -4,9 +4,9 @@ area: conocimiento
 estado: borrador
 confianza: media
 resumen: "Guía detallada de las asignaturas 1–4 (principiante): cursos y lecturas con qué son y para qué sirven, lo que no cubren, ejercicios y preguntas de comprobación."
-fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-barrido-ligero-competidores]]", "[[2026-11-comision-europea-faq-alfabetizacion-ia]]"]
+fuentes: ["[[2026-11-investigacion-web-cursos-etapa-1]]", "[[2026-11-barrido-ligero-competidores]]", "[[2026-11-comision-europea-faq-alfabetizacion-ia]]", "[[2026-12-informe-fundamentos-inteligencia-artificial]]"]
 creado: 2026-11-08
-actualizado: 2026-12-02
+actualizado: 2026-12-03
 revisar_antes: 2027-02-28
 etiquetas: [fase-1, principiante]
 ---
@@ -34,12 +34,12 @@ Corresponde a las asignaturas 1–4 del [[curriculo]]: [[fundamentos-llm]], [[pr
 
 | Asignatura | Qué estudiar | Ejercicio o entregable |
 |---|---|---|
-| **1 · Fundamentos de IA** (7 temas) | IA Para Todos, módulos 1–4 · Elements of AI, módulos 1, 3 y 6 | Explicación de 5 min y preguntas de comprobación |
+| **1 · Fundamentos de IA** (7 temas) | IA Para Todos, módulo 1 (temas 1–5) · investigación 2026-12-03 (temas 6–7) · Elements of AI como apoyo | Explicación de 5 min y preguntas de comprobación |
 | **2 · Instrucciones y asistentes** (7 temas) | AI Fluency, 12 lecciones · Google Prompting Essentials · Claude 101 | Biblioteca de 15 instrucciones y comparación de 3 asistentes |
 | **3 · Herramientas para la pyme** (6 temas) | Google AI Essentials · AI Fluency for Small Businesses · OpenAI Academy | Tabla de herramientas, costo y privacidad |
 | **4 · Gobernanza y uso responsable** (7 temas) | Preguntas de la Comisión Europea · AI Fluency (Diligencia) | Política de uso de IA de 2 páginas |
 
-«Cointeligencia» (capítulos 1–3 al empezar las asignaturas 1–2 y 4 en adelante al cerrar las 3–4) y los módulos 2, 4 y 5 de Elements of AI son lectura de fondo: no bloquean el avance y se pueden completar hasta terminar la Fase 1.
+«Cointeligencia» (capítulos 1–3 al empezar las asignaturas 1–2 y 4 en adelante al cerrar las 3–4) y los módulos 2, 4 y 5 de Elements of AI son lectura de fondo: no bloquean el avance y se pueden leer si aportan a un tema. De «IA Para Todos» basta el módulo 1; los módulos 2–4 solo se consultan si un tema del plan los necesita, no para «terminar el curso».
 
 ## Recursos núcleo
 
