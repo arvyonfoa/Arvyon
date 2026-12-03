@@ -265,4 +265,11 @@
 - Se actualizan los temas 6 y 7 de [[fundamentos-llm]], la tríada RAG en [[rag-y-agentes]], el Top 10 de OWASP en [[gobernanza-y-regulacion]] y el glosario. El contador sigue en **0/73** hasta hacer el ejercicio y las preguntas.
 - Quedan por verificar: autor y fecha del documento, ARC-AGI-3 y modelos de 2026, consumo eléctrico 2023–2030, fecha de alto riesgo del EU AI Act y cifras de RLHF → [[lagunas]].
 
+## [2026-12-03] study | Libro guía «Fundamentos de IA» v1.0
+- Páginas tocadas: — (entregable en `salidas/`; se apoya en [[fundamentos-llm]], [[curriculo]] y [[guia-etapa-1|Guía del nivel principiante]])
+- Entregable: `Cerebro/salidas/2026-12-03-libro-guia-fundamentos-ia.pdf` (50 páginas, A4) y su `.html` fuente. Libro guía completo de la asignatura 1: portada, prólogo, mapa del recorrido, índice, los 7 temas en 7 capítulos con ejemplos, diagramas SVG y taller (ejercicio y 3 preguntas), explicación de 5 minutos, preguntas de comprobación con respuestas, glosario, checklist e historial de versiones.
+- Criterio: escrito para alguien que no sabe nada de IA; cada término se define la primera vez y cada capítulo cierra con una idea para llevar. Las cifras de 2026 y las estimaciones se marcan como «por verificar», coherente con la fiabilidad 3/5 de la investigación.
+- Verificación: `revisar_pdf.py` confirma 50 páginas y ninguna vacía; revisión visual página por página, con corrección de una referencia interna y un desborde en la p. 29. `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+- El contador de temas sigue en **0/73**: el libro es material de estudio, no la evidencia de cierre. La asignatura 1 se cierra cuando el fundador grabe la explicación de 5 minutos, la transcriba en `raw/cursos/` y responda las 3 preguntas del plan.
+
 
