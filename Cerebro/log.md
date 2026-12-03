@@ -251,4 +251,10 @@
 - Se borran `salidas/2026-12-01-plan-de-estudio.pdf` y `.html`; el entregable vigente es `salidas/2026-12-02-plan-de-estudio-simplificado.pdf` (6 páginas), ajustado a «11 obligatorias + 1 opcional».
 - `revisar_wiki.py`: 116 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas. El manual HTML queda pendiente de actualización si el fundador lo pide.
 
+## [2026-12-03] decision | El objetivo son los temas del plan, no completar cursos
+- Páginas tocadas: [[curriculo]], [[guia-etapa-1]], `AGENTS.md`, `PROMPT-MAESTRO.md` (§7.9)
+- El fundador aclaró que la unidad de avance es el **tema del plan de estudios**, no el curso ni el módulo. Los cursos son un menú: se toma lo que cubre el tema y se salta el contenido que no aporta; no se completan cursos «por cumplir».
+- Se ajustan el principio «Cómo se lee el plan» de [[curriculo]], la guía del nivel principiante, la fase vigente de `AGENTS.md` y el flujo 7.9 de `PROMPT-MAESTRO.md`.
+- Consecuencia práctica: no hay que terminar los módulos 2–4 de «IA Para Todos». Para la asignatura 1 solo se tomará de ellos lo que cubra los temas 6 (LLM) y 7 (límites y verificación); el resto se descarta.
+
 

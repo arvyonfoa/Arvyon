@@ -24,7 +24,7 @@ Estudia lo que el cliente va a comprar, no lo que está de moda. Cada asignatura
 1. **El orden manda.** Se empieza por la 1 y no se salta ninguna: cada asignatura usa lo aprendido en las anteriores. La línea «Requiere» dice de cuáles depende.
 2. **El nivel es dificultad, no prisa.** Principiante, intermedio y avanzado. Puedes tardar más o menos en cada uno.
 3. **La duración es una estimación por temas, no un plazo.** La asignatura termina cuando el entregable está hecho y puedes explicarlo sin leer.
-4. **Los cursos son sugerencias.** Sirven para aprender, pero puedes usar otra academia o estudiar por tu cuenta. Lo que cuenta es el entregable.
+4. **Los cursos son un menú, no una meta.** El objetivo son los **temas del plan**: se toma del curso lo que cubre el tema y se salta lo que no aporta. No hay que terminar un curso ni un módulo para «cumplir»; la asignatura se cierra con el entregable y con poder explicar el tema sin leer.
 5. **La asignatura 12 es opcional.** Las 11 primeras son la base para diagnosticar, construir y vender; la programación se estudia cuando un proyecto concreto la exija.
 
 ## Mapa de demanda

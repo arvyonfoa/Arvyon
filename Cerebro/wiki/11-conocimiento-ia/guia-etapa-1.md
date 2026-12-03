@@ -27,6 +27,8 @@ Corresponde a las asignaturas 1–4 del [[curriculo]]: [[fundamentos-llm]], [[pr
 
 > [!tip] Supuesto de dedicación
 > No hay horas fijas ni sesiones. Cada asignatura se cierra cuando su entregable está hecho; la duración de la tabla del [[curriculo]] es solo una referencia. Si un día no puedes estudiar, retomas donde quedaste. Nunca recortes los ejercicios.
+>
+> **Los cursos son un menú, no una meta.** La tabla dice dónde buscar cada tema, no qué hay que completar: se toma lo que cubre el tema y se salta el resto. Terminar un curso no cuenta como avance si el tema del plan no está entendido y ejercitado.
 
 ## Orden de estudio
 
