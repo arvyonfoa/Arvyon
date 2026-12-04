@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fundamentos de IA · Temas 1–3</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<!-- Marcadores de flecha para todos los diagramas -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16352b"></path>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b06f1f"></path>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7d8b82"></path>
+    </marker>
+  </defs>
+</svg>
+<section class="page cover">
+  <div class="brand">ARVYON · SEGUNDO CEREBRO</div>
+  <div class="stamp">Documento vivo · v1</div>
+  <div class="eyebrow">Asignatura 1 · Curso de fundamentos</div>
+  <h1>Libro guía<br>Fundamentos<br>de IA</h1>
+  <div class="rule"></div>
+  <div class="sub">De cero a entender qué hace la inteligencia artificial, por qué se equivoca y cómo usarla sin peligro.</div>
+  <div class="meta">7 temas · ejemplos · mapas · ejercicios<br>Versión 1.0 · 2026-12-03</div>
+
+  <svg class="cover-art" viewBox="0 0 400 400" aria-hidden="true">
+    <g stroke="#d9a45a" stroke-width="0.7" opacity=".28">
+      <line x1="40" y1="90" x2="150" y2="150"></line>
+      <line x1="150" y1="150" x2="90" y2="270"></line>
+      <line x1="150" y1="150" x2="285" y2="105"></line>
+      <line x1="285" y1="105" x2="350" y2="215"></line>
+      <line x1="90" y1="270" x2="215" y2="315"></line>
+      <line x1="215" y1="315" x2="350" y2="215"></line>
+      <line x1="285" y1="105" x2="215" y2="315"></line>
+      <line x1="60" y1="350" x2="90" y2="270"></line>
+      <line x1="60" y1="350" x2="215" y2="315"></line>
+      <line x1="350" y1="215" x2="370" y2="340"></line>
+      <line x1="370" y1="340" x2="215" y2="315"></line>
+    </g>
+    <g fill="#d9a45a" opacity=".55">
+      <circle cx="40" cy="90" r="3"></circle>
+      <circle cx="150" cy="150" r="5"></circle>
+      <circle cx="90" cy="270" r="3.4"></circle>
+      <circle cx="285" cy="105" r="4"></circle>
+      <circle cx="350" cy="215" r="3"></circle>
+      <circle cx="215" cy="315" r="5"></circle>
+      <circle cx="60" cy="350" r="2.6"></circle>
+      <circle cx="370" cy="340" r="2.6"></circle>
+    </g>
+    <g fill="none" stroke="#d9a45a" stroke-width="1" opacity=".35">
+      <circle cx="150" cy="150" r="48"></circle>
+      <circle cx="215" cy="315" r="58"></circle>
+    </g>
+  </svg>
+
+  <div class="foot">
+    <span>Arvyon · Fase 1 · Aprender</span>
+    <span class="pn"></span>
+  </div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Antes de empezar</span><span>Cómo leer este libro</span></div>
+
+  <div class="eyebrow">Una guía, no un examen</div>
+  <h1>No necesitas saber nada de IA. Solo curiosidad.</h1>
+  <p class="lead">Este libro explica la asignatura 1 del plan de Arvyon paso a paso. No hay matemáticas difíciles ni que programar. Cada idea viene con un ejemplo, un dibujo y una pregunta para comprobar que la entendiste.</p>
+
+  <div class="cols2">
+    <div class="card">
+      <div class="num-big">01</div>
+      <h2>Para quién es</h2>
+      <p>Para una persona que nunca ha estudiado inteligencia artificial, que usa ChatGPT o WhatsApp sin saber qué hay debajo y que quiere entenderlo sin humo.</p>
+      <div class="tag">Cero requisitos</div>
+    </div>
+    <div class="card">
+      <div class="num-big">02</div>
+      <h2>Qué vas a lograr</h2>
+      <p>Al final podrás dar una explicación de 5 minutos, sin tecnicismos, de qué es la IA, qué hace bien, en qué falla y qué datos no se le deben entregar.</p>
+      <div class="tag">Entregable de la asignatura</div>
+    </div>
+    <div class="card">
+      <div class="num-big">03</div>
+      <h2>Cómo está armado</h2>
+      <p>Siete capítulos, uno por tema. Cada capítulo abre con una idea, la desarrolla con ejemplos y cierra con un taller: un ejercicio y tres preguntas.</p>
+      <div class="tag">7 temas · 7 talleres</div>
+    </div>
+    <div class="card">
+      <div class="num-big">04</div>
+      <h2>Cómo se actualiza</h2>
+      <p>Es la versión 1.0 de un documento vivo. Cuando cambie un dato, una herramienta o una fuente, sube la versión y se anota en la última página. La fecha manda.</p>
+      <div class="tag">Versión 1.0 · 2026-12-03</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="split">
+    <div>
+      <h3>Las cuatro marcas del libro</h3>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Idea clave</span> lo que hay que recordar si solo lees una línea.</p>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Ejemplo</span> una situación concreta, casi siempre de una pyme.</p>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Cuidado</span> un error frecuente o un dato que suena mejor de lo que es.</p>
+      <p class="small" style="margin-bottom:0"><span class="pill">Por verificar</span> una cifra que la fuente no permite confirmar.</p>
+    </div>
+    <div>
+      <h3>Una advertencia honesta</h3>
+      <p class="small">La IA cambia rápido. Las ideas de fondo —inferencia, datos, probabilidad, verificación— envejecen despacio; los nombres de modelos, los precios y las cifras de 2026 envejecen rápido. Cuando el libro cita una cifra dudosa, lo dice. No conviertas una diapositiva en una verdad.</p>
+    </div>
+  </div>
+
+  <div class="callout key">
+    <span class="label">La promesa</span>
+    <p>No vas a salir sabiendo construir un modelo. Vas a salir sabiendo <strong>qué pedirle, qué creerle y qué comprobarle</strong> a la IA. Eso es lo que separa a un usuario de un consultor.</p>
+  </div>
+
+  <div class="page-foot"><span>Libro guía · Fundamentos de IA · v1</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Antes de empezar</span><span>Mapa del recorrido</span></div>
+
+  <div class="eyebrow">El recorrido completo en una página</div>
+  <h1>Siete preguntas, en orden.</h1>
+  <p class="lead">Cada capítulo responde una pregunta. No se puede entender el sexto sin haber pasado por los anteriores: la IA se construye por capas, como una casa.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 620 390" role="img" aria-label="Mapa conceptual de los siete temas del libro">
+      <rect x="0" y="0" width="620" height="390" fill="#fbf8f1"></rect>
+
+      <!-- fila 1 -->
+      <g>
+        <rect x="8" y="18" width="140" height="98" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="28" cy="38" r="11" fill="#b06f1f"></circle>
+        <text x="28" y="42" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">1</text>
+        <text x="46" y="41" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Qué es la IA?</text>
+        <text x="18" y="62" font-family="Segoe UI" font-size="8.8" fill="#44534c">Infiere, no obedece</text>
+        <text x="18" y="76" font-family="Segoe UI" font-size="8.8" fill="#44534c">reglas fijas.</text>
+        <text x="18" y="98" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">QUÉ ES</text>
+      </g>
+      <g>
+        <rect x="164" y="18" width="140" height="98" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="184" cy="38" r="11" fill="#b06f1f"></circle>
+        <text x="184" y="42" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">2</text>
+        <text x="202" y="41" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Qué existe hoy?</text>
+        <text x="174" y="62" font-family="Segoe UI" font-size="8.8" fill="#44534c">IA estrecha sí; general</text>
+        <text x="174" y="76" font-family="Segoe UI" font-size="8.8" fill="#44534c">y superinteligencia, no.</text>
+        <text x="174" y="98" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">QUÉ EXISTE</text>
+      </g>
+      <g>
+        <rect x="320" y="18" width="140" height="98" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="340" cy="38" r="11" fill="#b06f1f"></circle>
+        <text x="340" y="42" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">3</text>
+        <text x="358" y="41" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Cómo aprende?</text>
+        <text x="330" y="62" font-family="Segoe UI" font-size="8.8" fill="#44534c">De ejemplos A → B,</text>
+        <text x="330" y="76" font-family="Segoe UI" font-size="8.8" fill="#44534c">no de reglas escritas.</text>
+        <text x="330" y="98" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">CÓMO APRENDE</text>
+      </g>
+      <g>
+        <rect x="476" y="18" width="136" height="98" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="496" cy="38" r="11" fill="#b06f1f"></circle>
+        <text x="496" y="42" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">4</text>
+        <text x="514" y="41" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Con qué datos?</text>
+        <text x="486" y="62" font-family="Segoe UI" font-size="8.8" fill="#44534c">La calidad del dato es</text>
+        <text x="486" y="76" font-family="Segoe UI" font-size="8.8" fill="#44534c">el techo del resultado.</text>
+        <text x="486" y="98" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">CON QUÉ</text>
+      </g>
+
+      <!-- flechas fila 1 -->
+      <line x1="148" y1="67" x2="162" y2="67" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></line>
+      <line x1="304" y1="67" x2="318" y2="67" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></line>
+      <line x1="460" y1="67" x2="474" y2="67" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></line>
+
+      <!-- flecha de bajada -->
+      <path d="M 544 116 L 544 150 L 300 150 L 300 166" fill="none" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></path>
+
+      <!-- fila 2 -->
+      <g>
+        <rect x="60" y="170" width="150" height="104" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="80" cy="190" r="11" fill="#b06f1f"></circle>
+        <text x="80" y="194" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">5</text>
+        <text x="98" y="193" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Cómo es por dentro?</text>
+        <text x="70" y="214" font-family="Segoe UI" font-size="8.8" fill="#44534c">Redes neuronales y</text>
+        <text x="70" y="228" font-family="Segoe UI" font-size="8.8" fill="#44534c">Transformers.</text>
+        <text x="70" y="252" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">POR DENTRO</text>
+      </g>
+      <g>
+        <rect x="226" y="170" width="150" height="104" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="246" cy="190" r="11" fill="#b06f1f"></circle>
+        <text x="246" y="194" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">6</text>
+        <text x="264" y="193" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Qué es un LLM?</text>
+        <text x="236" y="214" font-family="Segoe UI" font-size="8.8" fill="#44534c">Predice el siguiente</text>
+        <text x="236" y="228" font-family="Segoe UI" font-size="8.8" fill="#44534c">token. Alucina y sesga.</text>
+        <text x="236" y="252" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">LLM</text>
+      </g>
+      <g>
+        <rect x="392" y="170" width="170" height="104" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <circle cx="412" cy="190" r="11" fill="#b06f1f"></circle>
+        <text x="412" y="194" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#fffdf8">7</text>
+        <text x="430" y="193" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">¿Dónde falla?</text>
+        <text x="402" y="214" font-family="Segoe UI" font-size="8.8" fill="#44534c">Límites y verificación:</text>
+        <text x="402" y="228" font-family="Segoe UI" font-size="8.8" fill="#44534c">RAG, permisos, humano.</text>
+        <text x="402" y="252" font-family="Segoe UI" font-size="7.4" fill="#7d8b82" letter-spacing="0.8">LÍMITES</text>
+      </g>
+
+      <!-- flechas fila 2 -->
+      <line x1="210" y1="222" x2="224" y2="222" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></line>
+      <line x1="376" y1="222" x2="390" y2="222" stroke="#b06f1f" stroke-width="1.4" marker-end="url(#arrowAmber)"></line>
+
+      <!-- base -->
+      <rect x="60" y="308" width="502" height="56" rx="5" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+      <text x="78" y="330" font-family="Segoe UI" font-size="9.6" font-weight="700" fill="#16352b">La idea que atraviesa todo el libro</text>
+      <text x="78" y="348" font-family="Segoe UI" font-size="8.8" fill="#44534c" textLength="530" lengthAdjust="spacingAndGlyphs">La IA calcula probabilidades, no verdades. La confianza se diseña fuera del modelo: fuentes, permisos, validación y una persona.</text>
+      <text x="78" y="362" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Capítulos 1–4: entender el mapa. Capítulos 5–7: entender la máquina y usarla sin daño.</text>
+
+      <!-- corchetes -->
+      <path d="M 8 128 L 8 140 L 604 140 L 604 128" fill="none" stroke="#d8d0bf" stroke-width="1"></path>
+      <text x="306" y="156" text-anchor="middle" font-family="Segoe UI" font-size="8" fill="#7d8b82">PRIMERO EL MAPA</text>
+      <path d="M 60 286 L 60 296 L 562 296 L 562 286" fill="none" stroke="#d8d0bf" stroke-width="1"></path>
+      <text x="311" y="306" text-anchor="middle" font-family="Segoe UI" font-size="8" fill="#7d8b82">DESPUÉS LA MÁQUINA Y SUS LÍMITES</text>
+    </svg>
+    <div class="caption">Figura 0.1 · El recorrido del libro. Los cuatro primeros capítulos dan el mapa; los tres últimos abren la máquina y enseñan a verificarla.</div>
+  </div>
+
+  <div class="callout">
+    <span class="label">Cómo usar el mapa</span>
+    <p>Si te pierdes, vuelve a esta página y pregúntate en qué casilla estás. Si no sabes qué es un token, estás en el 6. Si no sabes qué datos puedes darle a la IA, estás en el 4 y en el 7.</p>
+  </div>
+
+  <div class="page-foot"><span>Libro guía · Fundamentos de IA · v1</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Antes de empezar</span><span>Índice</span></div>
+
+  <div class="eyebrow">Contenido</div>
+  <h1>Lo que vas a encontrar.</h1>
+  <p class="lead">Puedes leer de corrido o ir al capítulo que te interesa. Si es tu primera vez, ve en orden: cada capítulo usa lo anterior.</p>
+
+  <table class="toc">
+    <tr class="part"><td></td><td class="t" colspan="2">Antes de empezar</td><td class="p"></td></tr>
+    <tr><td class="n"></td><td class="t">Cómo leer este libro</td><td class="s">La promesa, las marcas y la advertencia honesta</td><td class="p">02</td></tr>
+    <tr><td class="n"></td><td class="t">Mapa del recorrido</td><td class="s">Las siete preguntas en una página</td><td class="p">03</td></tr>
+    <tr><td class="n"></td><td class="t">La idea en una página</td><td class="s">El resumen que puedes contar en una cena</td><td class="p">05</td></tr>
+
+    <tr class="part"><td></td><td class="t" colspan="2">Los siete temas</td><td class="p"></td></tr>
+    <tr><td class="n">1</td><td class="t">¿Qué es la IA y qué no es?</td><td class="s">Inferencia, modelo, sistema y cinco mitos</td><td class="p">06</td></tr>
+    <tr><td class="n">2</td><td class="t">IA estrecha, general y superinteligencia</td><td class="s">Lo que existe, lo que no y por qué importa</td><td class="p">11</td></tr>
+    <tr><td class="n">3</td><td class="t">Aprendizaje automático: de A a B</td><td class="s">Supervisado, no supervisado, refuerzo y evaluación</td><td class="p">15</td></tr>
+    <tr><td class="n">4</td><td class="t">Datos: la materia prima y el techo</td><td class="s">Estructurados, etiquetado, calidad y privacidad</td><td class="p">20</td></tr>
+    <tr><td class="n">5</td><td class="t">Redes neuronales y aprendizaje profundo</td><td class="s">Neuronas, descenso de gradiente, Transformer</td><td class="p">25</td></tr>
+    <tr><td class="n">6</td><td class="t">LLM: cómo funciona ChatGPT por dentro</td><td class="s">Tokens, contexto, alucinaciones, sesgos y planes</td><td class="p">30</td></tr>
+    <tr><td class="n">7</td><td class="t">Límites y verificación</td><td class="s">Causalidad, seguridad, RAG y supervisión humana</td><td class="p">39</td></tr>
+
+    <tr class="part"><td></td><td class="t" colspan="2">Cerrar la asignatura</td><td class="p"></td></tr>
+    <tr><td class="n"></td><td class="t">Tu explicación de 5 minutos</td><td class="s">Plantilla y ejemplo para la ferretería ficticia</td><td class="p">46</td></tr>
+    <tr><td class="n"></td><td class="t">Preguntas de comprobación</td><td class="s">Las tres preguntas del plan, con respuestas</td><td class="p">47</td></tr>
+    <tr><td class="n"></td><td class="t">Glosario</td><td class="s">Treinta términos en lenguaje simple</td><td class="p">48</td></tr>
+    <tr><td class="n"></td><td class="t">Checklist y versión</td><td class="s">Qué has terminado y cómo se actualiza el libro</td><td class="p">49</td></tr>
+  </table>
+
+  <div class="callout quote">
+    <p>«La IA no piensa como tú. Calcula como una calculadora muy grande, con una biblioteca adentro.»</p>
+  </div>
+
+  <div class="page-foot"><span>Libro guía · Fundamentos de IA · v1</span><span class="pn"></span></div>
+</section>
+<section class="page dense">
+  <div class="page-head"><span>Antes de empezar</span><span>La idea en una página</span></div>
+
+  <div class="eyebrow">Si solo tienes cinco minutos</div>
+  <h1>La IA no piensa: calcula probabilidades.</h1>
+  <p class="lead">Esta es la frase que ordena todo el libro. Si la entiendes, el resto son detalles. Si la olvidas, vas a pedirle a la máquina algo que no puede darte: verdad, intención o sentido común.</p>
+
+  <div class="cols2">
+    <div>
+      <div class="kpi">
+        <div><div class="n">6</div><div class="l">ideas que sostienen todo</div></div>
+      </div>
+      <ol>
+        <li><strong>Infiera, no obedece.</strong> La IA no ejecuta una regla escrita para cada caso: deduce una salida probable a partir de datos.</li>
+        <li><strong>Aprende de ejemplos A→B.</strong> Correo→spam, audio→texto, mensaje→tipo de solicitud. Sin ejemplos de la tarea, no hay modelo.</li>
+        <li><strong>Los datos son el techo.</strong> Un modelo no es mejor que la calidad y la representatividad de lo que aprendió.</li>
+        <li><strong>Las redes son grandes ecuaciones.</strong> Millones de parámetros ajustados; los LLM predicen el siguiente token.</li>
+        <li><strong>Fluidez no es verdad.</strong> El modelo prefiere lo plausible; por eso inventa con seguridad y repite sesgos.</li>
+        <li><strong>La confianza se diseña fuera.</strong> Fuentes, permisos, validación, abstención y una persona que aprueba.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:4mm">
+        <h3>La ecuación mental</h3>
+        <p style="font-family:Georgia,serif;font-size:12pt;color:#16352b;line-height:1.5;margin-bottom:1mm">Datos + probabilidad + verificación = sistema útil</p>
+        <p class="small" style="margin-bottom:0">Quita cualquiera de los tres y queda una demo. La demo impresiona; el sistema aguanta un cliente.</p>
+      </div>
+      <div class="callout warn" style="margin-top:0">
+        <span class="label">El error más caro</span>
+        <p>Creer que el modelo «sabe» porque habla bien. La seguridad del tono es una propiedad del lenguaje, no una prueba de que el dato sea cierto.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3>Mito y realidad</h3>
+  <table class="compact">
+    <thead><tr><th style="width:44%">Lo que se dice</th><th>Lo que pasa de verdad</th></tr></thead>
+    <tbody>
+      <tr><td>«La IA piensa como una persona.»</td><td>Encuentra patrones estadísticos. No tiene conciencia, intenciones ni experiencia.</td></tr>
+      <tr><td>«Con más datos siempre mejora.»</td><td>Mejora si los datos son buenos y representativos. Más basura es más basura.</td></tr>
+      <tr><td>«La IA general ya llegó.»</td><td>Lo comercial es IA estrecha. La general sigue siendo un objetivo de investigación.</td></tr>
+      <tr><td>«Si le pido que no alucine, no alucina.»</td><td>La abstención ayuda, pero la garantía está en fuentes, validación y supervisión.</td></tr>
+      <tr><td>«La ventana de contexto es memoria.»</td><td>Es espacio de trabajo temporal. Lo que no cabe o no se recupera, se pierde.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout key">
+    <span class="label">La frase para llevar</span>
+    <p><strong>La IA es una máquina de plausibilidad, no de verdad.</strong> Úsala para producir borradores y encontrar patrones; reserva la verdad para las fuentes y las personas.</p>
+  </div>
+
+  <div class="page-foot"><span>Libro guía · Fundamentos de IA · v1</span><span class="pn"></span></div>
+</section>
+<section class="page opener">
+  <div class="page-head"><span>Capítulo 1</span><span>Qué es la IA y qué no es</span></div>
+  <div class="big-number">01</div>
+  <div class="chapter-label">Tema 1 de 7</div>
+  <h1>¿Qué es la IA<br>y qué no es?</h1>
+  <div class="quote">«La IA no es una mente en una caja. Es una máquina que infiere.»</div>
+
+  <div class="preview">
+    <h3>En este capítulo</h3>
+    <ol>
+      <li>Una definición de IA que cabe en una frase y que usan la OCDE, la Unión Europea y la ISO.</li>
+      <li>Las cinco cosas que la IA <em>no</em> es, para no pedirle lo que no puede dar.</li>
+      <li>La diferencia entre <strong>modelo</strong> y <strong>sistema</strong>, que es donde se pierden la mayoría de los proyectos.</li>
+      <li>Un ejercicio para mirar con otros ojos las herramientas que ya usas.</li>
+    </ol>
+  </div>
+
+  <div class="tracker">
+    <span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="callout key" style="margin-top:8mm;max-width:160mm">
+    <span class="label">La idea que te llevas</span>
+    <p>La IA no obedece un manual de reglas: <strong>deduce</strong> una salida probable a partir de datos. Esa diferencia lo cambia todo.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 1 · Tema 1</span><span>Una definición que se entiende</span></div>
+
+  <div class="eyebrow">La definición</div>
+  <h1>IA es un sistema que infiere.</h1>
+  <p class="lead">Son las 7:30 de la mañana. Tu banco bloquea una compra rara, el mapa te desvía por un accidente y WhatsApp te sugiere responder «hola». Ninguna de esas máquinas te conoce. Todas están infiriendo.</p>
+
+  <div class="callout key">
+    <span class="label">Definición de trabajo</span>
+    <p>Un sistema de IA es un sistema que, a partir de las entradas que recibe, <strong>infiere</strong> cómo generar salidas —predicciones, contenidos, recomendaciones o decisiones— para objetivos explícitos o implícitos.</p>
+  </div>
+
+  <p class="small">Es una adaptación de la definición de la OCDE (2023), del Reglamento Europeo de IA (Reglamento UE 2024/1689, artículo 3.1) y de la norma ISO/IEC 22989:2022, según la investigación del 2026-12-03. Las tres coinciden en la palabra clave: <strong>inferir</strong>.</p>
+
+  <div class="split" style="margin-top:4mm">
+    <div>
+      <h3>Qué significa «inferir»</h3>
+      <p>Inferir es deducir algo que no está escrito, usando pistas y probabilidades. No es calcular con certeza: es apostar por la salida más plausible con la información disponible.</p>
+      <p>Cuando ves nubes negras, infieres que puede llover. No lo sabes con certeza; estimas. La IA hace algo parecido, pero con millones de ejemplos y números.</p>
+      <p><strong>Entrada</strong> es lo que recibe (un correo, una foto, una pregunta). <strong>Salida</strong> es lo que produce (una etiqueta, un texto, una recomendación).</p>
+    </div>
+    <div class="card">
+      <h3>El filtro de spam</h3>
+      <p><strong>Entrada:</strong> un correo.</p>
+      <p><strong>Salida:</strong> spam / no spam.</p>
+      <p>Nadie escribió la regla «si dice premio, bloquéalo»: hay correos legítimos que dicen premio. El sistema aprendió patrones de miles de correos etiquetados.</p>
+      <p class="small" style="margin-bottom:0">Y se equivoca. Por eso existe la carpeta de spam: es una zona de revisión humana.</p>
+    </div>
+  </div>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 190" role="img" aria-label="Comparación entre software tradicional y aprendizaje automático">
+      <rect x="0" y="0" width="600" height="190" fill="#fbf8f1"></rect>
+
+      <!-- panel izquierdo -->
+      <rect x="8" y="10" width="282" height="168" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="24" y="32" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">Software tradicional</text>
+      <text x="24" y="47" font-family="Segoe UI" font-size="8.2" fill="#7d8b82">Una persona escribe las reglas</text>
+      <rect x="24" y="62" width="62" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="55" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Entrada</text>
+      <line x1="86" y1="77" x2="108" y2="77" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+      <rect x="110" y="58" width="72" height="38" rx="3" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+      <text x="146" y="74" text-anchor="middle" font-family="Segoe UI" font-size="8.2" font-weight="600" fill="#16352b">Reglas</text>
+      <text x="146" y="86" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#44534c">si / entonces</text>
+      <line x1="182" y1="77" x2="204" y2="77" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+      <rect x="206" y="62" width="68" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="240" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Salida</text>
+      <text x="24" y="118" font-family="Segoe UI" font-size="8.2" fill="#44534c">La regla es explícita y auditable.</text>
+      <text x="24" y="132" font-family="Segoe UI" font-size="8.2" fill="#44534c">Si el caso no estaba previsto, falla.</text>
+      <text x="24" y="152" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Ejemplo: una calculadora, una factura.</text>
+
+      <!-- panel derecho -->
+      <rect x="310" y="10" width="282" height="168" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="326" y="32" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">Aprendizaje automático</text>
+      <text x="326" y="47" font-family="Segoe UI" font-size="8.2" fill="#7d8b82">La máquina encuentra el patrón</text>
+      <rect x="326" y="62" width="56" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="354" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Ejemplos</text>
+      <line x1="382" y1="77" x2="402" y2="77" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+      <rect x="404" y="58" width="72" height="38" rx="3" fill="#f4ecdc" stroke="#d9a45a"></rect>
+      <text x="440" y="74" text-anchor="middle" font-family="Segoe UI" font-size="8.2" font-weight="600" fill="#16352b">Modelo</text>
+      <text x="440" y="86" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#44534c">parámetros</text>
+      <line x1="476" y1="77" x2="496" y2="77" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+      <rect x="498" y="62" width="78" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="537" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Predicción</text>
+      <text x="326" y="118" font-family="Segoe UI" font-size="8.2" fill="#44534c">La regla no está escrita: está aprendida.</text>
+      <text x="326" y="132" font-family="Segoe UI" font-size="8.2" fill="#44534c">Funciona con casos nuevos, con error.</text>
+      <text x="326" y="152" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Ejemplo: spam, voz a texto, recomendaciones.</text>
+    </svg>
+    <div class="caption">Figura 1.1 · La diferencia central: en el software tradicional las reglas se escriben; en la IA se aprenden de ejemplos.</div>
+  </div>
+
+  <div class="callout">
+    <span class="label">Por qué importa</span>
+    <p>Si la IA infiere, entonces <strong>puede fallar en casos que nunca vio</strong>. No es un defecto que se arregla con una actualización: es parte de cómo funciona. Diseñar para el error es parte del trabajo.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+<section class="page dense">
+  <div class="page-head"><span>Capítulo 1 · Tema 1</span><span>Lo que la IA no es</span></div>
+
+  <div class="eyebrow">Cinco mitos que cuestan dinero</div>
+  <h1>Lo que la IA no es.</h1>
+  <p class="lead">La palabra «inteligencia» hace un trabajo peligroso: nos hace imaginar una mente. La palabra «artificial» debería recordarnos que es una construcción humana, con límites humanos y errores humanos.</p>
+
+  <div class="cols2">
+    <div class="card">
+      <div class="num-big">01</div>
+      <h2>No es consciente</h2>
+      <p>No tiene intenciones, deseos ni experiencia. Cuando decimos «la IA quiere…», cometemos un <strong>sesgo teleológico</strong>: le atribuimos una voluntad que no tiene.</p>
+      <p class="small" style="margin-bottom:0">Decir «el modelo tiende a…» es más preciso que «el modelo quiere…».</p>
+    </div>
+    <div class="card">
+      <div class="num-big">02</div>
+      <h2>No es un cerebro</h2>
+      <p>Las «neuronas artificiales» tomaron el nombre, no la biología. Una red neuronal es una gran ecuación con millones de números ajustables.</p>
+      <p class="small" style="margin-bottom:0">La inspiración original es el cerebro; el funcionamiento no.</p>
+    </div>
+    <div class="card">
+      <div class="num-big">03</div>
+      <h2>No es una base de datos</h2>
+      <p>No guarda los hechos como un archivador. Los comprime en patrones y los reconstruye. Si necesita un dato exacto, hay que buscarlo y dárselo (eso es RAG).</p>
+      <p class="small" style="margin-bottom:0">Por eso puede inventar el precio de tu producto.</p>
+    </div>
+    <div class="card">
+      <div class="num-big">04</div>
+      <h2>No es infalible</h2>
+      <p>Trabaja con probabilidades. Acierta mucho y falla con seguridad. La fluidez del texto no es una garantía: es una propiedad del lenguaje.</p>
+      <p class="small" style="margin-bottom:0">Un error seguro suena igual que un acierto seguro.</p>
+    </div>
+    <div class="card">
+      <div class="num-big">05</div>
+      <h2>No es una sola cosa</h2>
+      <p>«IA» agrupa aprendizaje automático, visión por computador, procesamiento de lenguaje, robótica, sistemas de recomendación y agentes. Cada uno tiene límites distintos.</p>
+      <p class="small" style="margin-bottom:0">Preguntar «¿esto es IA?» es como preguntar «¿esto es medicina?».</p>
+    </div>
+    <div class="card" style="background:#eaf0ea;border-color:#c9d6cb">
+      <div class="num-big" style="color:#16352b">+</div>
+      <h2>Qué sí es</h2>
+      <p>Una herramienta para <strong>clasificar, predecir, generar, recomendar y optimizar</strong> a partir de datos. Muy buena en tareas acotadas; mala en promesas absolutas.</p>
+      <p class="small" style="margin-bottom:0">Útil si el problema está bien definido y alguien verifica.</p>
+    </div>
+  </div>
+
+  <div class="callout warn" style="margin-top:4mm">
+    <span class="label">El ejemplo de la ferretería</span>
+    <p>ChatGPT no «sabe» si hay cemento en tu bodega. Puede redactar la respuesta perfecta, pero el stock está en tu sistema, no en el modelo. Si no le das acceso al inventario, va a improvisar. Y lo hará con una seguridad impecable.</p>
+  </div>
+
+  <table class="compact" style="margin-top:3mm">
+    <thead><tr><th style="width:38%">Cuando alguien dice…</th><th>Pregunta esto</th></tr></thead>
+    <tbody>
+      <tr><td>«La IA decide por sí sola.»</td><td>¿Qué reglas, datos y permisos la rodean? Alguien diseñó esa autonomía.</td></tr>
+      <tr><td>«La IA entiende el negocio.»</td><td>¿Con qué datos del negocio fue entrenada o conectada?</td></tr>
+      <tr><td>«La IA ya es general.»</td><td>¿General en qué tarea, con qué evaluación y comparada con qué?</td></tr>
+    </tbody>
+  </table>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 1 · Tema 1</span><span>Modelo y sistema</span></div>
+
+  <div class="eyebrow">La distinción que salva proyectos</div>
+  <h1>El modelo es el motor.<br>El sistema es el carro.</h1>
+  <p class="lead">Cuando un asistente de IA falla, casi nadie pregunta «¿qué capa falló?». Se culpa al modelo. Pero la mayoría de los fracasos están en los datos, las instrucciones, los permisos o la interfaz.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 300" role="img" aria-label="Capas de un sistema de IA: modelo, sistema y entorno">
+      <rect x="0" y="0" width="600" height="300" fill="#fbf8f1"></rect>
+
+      <rect x="18" y="14" width="390" height="270" rx="7" fill="#eef3ee" stroke="#c9d6cb"></rect>
+      <text x="34" y="36" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b" letter-spacing="1">ENTORNO</text>
+      <text x="34" y="51" font-family="Segoe UI" font-size="8" fill="#5f6d65">Empresa, clientes, leyes, cultura, proveedores.</text>
+
+      <rect x="42" y="68" width="342" height="196" rx="6" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="58" y="90" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b" letter-spacing="1">SISTEMA DE IA</text>
+      <text x="58" y="105" font-family="Segoe UI" font-size="8" fill="#5f6d65">Datos · instrucciones · herramientas · permisos · interfaz · registros.</text>
+
+      <rect x="70" y="124" width="286" height="116" rx="6" fill="#f4ecdc" stroke="#d9a45a"></rect>
+      <text x="86" y="146" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b" letter-spacing="1">MODELO</text>
+      <text x="86" y="161" font-family="Segoe UI" font-size="8" fill="#5f6d65">Parámetros entrenados. No conoce tu empresa.</text>
+
+      <g font-family="Segoe UI" font-size="8" fill="#44534c">
+        <rect x="86" y="178" width="76" height="22" rx="3" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="124" y="192" text-anchor="middle">pesos</text>
+        <rect x="172" y="178" width="76" height="22" rx="3" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="210" y="192" text-anchor="middle">sesgos</text>
+        <rect x="258" y="178" width="76" height="22" rx="3" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="296" y="192" text-anchor="middle">arquitectura</text>
+      </g>
+      <text x="86" y="222" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Entrenado con datos generales; no ve tu inventario ni tus precios.</text>
+
+      <!-- etiquetas derecha -->
+      <g font-family="Segoe UI" font-size="8.4" fill="#44534c">
+        <line x1="408" y1="182" x2="438" y2="182" stroke="#b06f1f" stroke-width="1"></line>
+        <text x="444" y="179" font-weight="700" fill="#16352b">Modelo</text>
+        <text x="444" y="193">La capacidad de calcular.</text>
+
+        <line x1="408" y1="132" x2="438" y2="132" stroke="#b06f1f" stroke-width="1"></line>
+        <text x="444" y="129" font-weight="700" fill="#16352b">Sistema</text>
+        <text x="444" y="143">Lo que la hace útil y segura.</text>
+
+        <line x1="408" y1="52" x2="438" y2="52" stroke="#b06f1f" stroke-width="1"></line>
+        <text x="444" y="49" font-weight="700" fill="#16352b">Entorno</text>
+        <text x="444" y="63">Donde el sistema vive y falla.</text>
+      </g>
+    </svg>
+    <div class="caption">Figura 1.2 · Un modelo no es un producto. El producto es el sistema completo, dentro de un entorno real.</div>
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>Qué es cada capa</h3>
+      <p><strong>Modelo:</strong> el artefacto matemático entrenado. Sabe calcular; no sabe de tu empresa.</p>
+      <p><strong>Sistema:</strong> el modelo más los datos, las instrucciones, las herramientas, los permisos, la interfaz, los registros y las personas que lo operan.</p>
+      <p><strong>Entorno:</strong> la empresa, los clientes, las normas y la cultura donde se usa. Un sistema puede ser técnicamente correcto y comercialmente inútil.</p>
+    </div>
+    <div class="card">
+      <h3>Diagnóstico en cuatro preguntas</h3>
+      <p><strong>1.</strong> ¿El dato estaba actualizado?</p>
+      <p><strong>2.</strong> ¿La instrucción decía qué hacer con ese dato?</p>
+      <p><strong>3.</strong> ¿La herramienta tenía permiso para consultarlo?</p>
+      <p><strong>4.</strong> ¿Alguien revisó la salida antes de enviarla?</p>
+      <p class="small" style="margin-bottom:0">Si falla una, cambiar el modelo no arregla nada.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <span class="label">El caso de la ferretería</span>
+    <p><strong>Modelo:</strong> un LLM. <strong>Sistema:</strong> el LLM + el catálogo + la API de stock + la instrucción «no inventes precios» + el permiso para consultar + el botón «pasar a humano» + el registro de cada respuesta. <strong>Entorno:</strong> WhatsApp, la Ley 1581 y el horario del negocio.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 1 · Taller</span><span>El detective de la IA</span></div>
+
+  <div class="eyebrow">Ejercicio · 20 minutos</div>
+  <h1>Mira tres herramientas<br>con otros ojos.</h1>
+  <p class="lead">No necesitas instalar nada. Vas a tomar tres herramientas que ya usas y separar lo que hace el modelo de lo que hace el sistema.</p>
+
+  <div class="split">
+    <div>
+      <h3>Pasos</h3>
+      <ol>
+        <li>Elige tres herramientas: mapas, banco, Netflix, WhatsApp, el corrector del celular o una tienda en línea.</li>
+        <li>Para cada una, escribe <strong>qué entra</strong> y <strong>qué sale</strong>.</li>
+        <li>Escribe <strong>qué tarea</strong> resuelve: clasificar, predecir, recomendar, generar u optimizar.</li>
+        <li>Pregunta: <strong>¿qué pasaría si el dato de entrada estuviera mal?</strong></li>
+        <li>Marca si el error lo detecta la máquina, una persona o nadie.</li>
+      </ol>
+      <div class="callout key">
+        <span class="label">Objetivo</span>
+        <p>Que dejes de ver «IA» como una caja única y empieces a ver capas: dato, modelo, sistema, persona.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Ejemplo lleno</h3>
+      <p><strong>Herramienta:</strong> mapa con tráfico.</p>
+      <p><strong>Entrada:</strong> origen, destino, ubicación y velocidad de otros celulares.</p>
+      <p><strong>Salida:</strong> ruta y tiempo estimado.</p>
+      <p><strong>Tarea:</strong> predecir y optimizar.</p>
+      <p><strong>Si el dato falla:</strong> un celular en un bus genera un atasco falso; la ruta se vuelve peor.</p>
+      <p><strong>Quién detecta:</strong> el conductor, al ver la calle vacía.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3>Comprueba que lo entendiste</h3>
+  <div class="cols3">
+    <div class="card">
+      <p><strong>1.</strong> ¿Qué significa que la IA «infiera» y no «obedezca reglas»?</p>
+    </div>
+    <div class="card">
+      <p><strong>2.</strong> Da un ejemplo de modelo y un ejemplo de sistema en un asistente de WhatsApp.</p>
+    </div>
+    <div class="card">
+      <p><strong>3.</strong> ¿Por qué decir «la IA quiere» es un error de precisión?</p>
+    </div>
+  </div>
+  <p class="tiny" style="margin-top:2mm">Si no puedes responderlas, repasa este capítulo antes de seguir. No hay prisa.</p>
+
+  <div class="callout" style="margin-top:4mm">
+    <span class="label">Si solo recuerdas una cosa</span>
+    <p><strong>La IA infiere; no sabe.</strong> Por eso necesita datos, contexto y verificación. El modelo es una pieza; el sistema es lo que se usa.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · Taller</span><span class="pn"></span></div>
+</section>
+<section class="page opener">
+  <div class="page-head"><span>Capítulo 2</span><span>IA estrecha, general y superinteligencia</span></div>
+  <div class="big-number">02</div>
+  <div class="chapter-label">Tema 2 de 7</div>
+  <h1>IA estrecha,<br>general y<br>superinteligencia</h1>
+  <div class="quote">«Hoy la IA hace una tarea muy bien. No hace “todo”.»</div>
+
+  <div class="preview">
+    <h3>En este capítulo</h3>
+    <ol>
+      <li>Las tres categorías que se confunden en todas las conversaciones: ANI, AGI y ASI.</li>
+      <li>Por qué los LLM son amplios en lenguaje pero siguen siendo estrechos en autonomía.</li>
+      <li>Qué dicen las encuestas sobre la IA general y por qué no son una fecha.</li>
+      <li>Cómo distinguir un producto útil de una promesa de «IA que hace todo».</li>
+    </ol>
+  </div>
+
+  <div class="tracker">
+    <span class="done"></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="callout key" style="margin-top:8mm;max-width:160mm">
+    <span class="label">La idea que te llevas</span>
+    <p>No compres «inteligencia general». Compra <strong>una tarea resuelta</strong> con una métrica y un responsable.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 2 · IA estrecha, general y superinteligencia</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 2 · Tema 2</span><span>Tres categorías</span></div>
+
+  <div class="eyebrow">El vocabulario mínimo</div>
+  <h1>Tres nombres, tres realidades.</h1>
+  <p class="lead">En las noticias se mezclan «IA», «IA general» y «superinteligencia» como si fueran lo mismo. No lo son: una existe, otra es un objetivo de investigación y la tercera es especulación.</p>
+
+  <div class="cols3">
+    <div class="card" style="border-top:3px solid #16352b">
+      <div class="tag">Existe y se vende</div>
+      <h2 style="margin-top:2mm">ANI</h2>
+      <p class="small" style="margin-bottom:1mm"><strong>IA estrecha</strong> (<em>Artificial Narrow Intelligence</em>).</p>
+      <p>Hace una tarea concreta, a menudo mejor que una persona: filtrar spam, reconocer voz, traducir, recomendar películas, detectar fraude o inspeccionar una pieza.</p>
+      <p class="small" style="margin-bottom:0">Es toda la IA comercial que existe hoy, incluidos los asistentes de lenguaje.</p>
+    </div>
+    <div class="card" style="border-top:3px solid #b06f1f">
+      <div class="tag">No existe todavía</div>
+      <h2 style="margin-top:2mm">AGI</h2>
+      <p class="small" style="margin-bottom:1mm"><strong>IA general</strong> (<em>Artificial General Intelligence</em>).</p>
+      <p>Haría cualquier tarea cognitiva humana, o más, en entornos nuevos y sin entrenamiento específico. No hay una definición ni una métrica aceptada.</p>
+      <p class="small" style="margin-bottom:0">Es un objetivo de investigación, no un producto que puedas comprar.</p>
+    </div>
+    <div class="card" style="border-top:3px solid #9b3d2e">
+      <div class="tag">Hipotética</div>
+      <h2 style="margin-top:2mm">ASI</h2>
+      <p class="small" style="margin-bottom:1mm"><strong>Superinteligencia</strong> (<em>Artificial Superintelligence</em>).</p>
+      <p>Superaría a los humanos en todas las áreas. Es un concepto especulativo: no hay evidencia, ni prototipo, ni método conocido para llegar.</p>
+      <p class="small" style="margin-bottom:0">Útil para la filosofía; peligroso para un plan de negocio.</p>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top:4mm">
+    <span class="label">El matiz que hay que entender</span>
+    <p>Un LLM es <strong>amplio en lenguaje</strong>: habla de medicina, derecho, cocina y programación. Pero es <strong>estrecho en autonomía</strong>: no tiene metas propias, no aprende solo de cada conversación y no actúa en el mundo sin herramientas y permisos. «Más general» no significa «general».</p>
+  </div>
+
+  <h3 style="margin-top:4mm">¿Cuándo llegará la IA general? Opiniones, no consenso</h3>
+  <div class="figure">
+    <svg viewBox="0 0 600 105" role="img" aria-label="Rango de opiniones sobre la llegada de la IA general">
+      <rect x="0" y="0" width="600" height="105" fill="#fbf8f1"></rect>
+      <line x1="40" y1="58" x2="570" y2="58" stroke="#d8d0bf" stroke-width="1.2"></line>
+      <g font-family="Segoe UI" font-size="7.4" fill="#7d8b82">
+        <text x="40" y="78">2025</text>
+        <text x="150" y="78">2035</text>
+        <text x="260" y="78">2045</text>
+        <text x="370" y="78">2055</text>
+        <text x="480" y="78">2065</text>
+        <text x="560" y="78">+</text>
+      </g>
+      <g>
+        <circle cx="82" cy="58" r="5" fill="#b06f1f"></circle>
+        <text x="82" y="42" text-anchor="middle" font-family="Segoe UI" font-size="7.8" fill="#16352b">Metaculus</text>
+        <text x="82" y="33" text-anchor="middle" font-family="Segoe UI" font-size="7" fill="#7d8b82">≈2030</text>
+      </g>
+      <g>
+        <circle cx="238" cy="58" r="5" fill="#b06f1f"></circle>
+        <text x="238" y="42" text-anchor="middle" font-family="Segoe UI" font-size="7.8" fill="#16352b">AI Impacts 2024</text>
+        <text x="238" y="33" text-anchor="middle" font-family="Segoe UI" font-size="7" fill="#7d8b82">mediana 2042</text>
+      </g>
+      <g>
+        <circle cx="310" cy="58" r="5" fill="#b06f1f"></circle>
+        <text x="310" y="92" text-anchor="middle" font-family="Segoe UI" font-size="7.8" fill="#16352b">AI Impacts 2023</text>
+        <text x="310" y="101" text-anchor="middle" font-family="Segoe UI" font-size="7" fill="#7d8b82">mediana 2047</text>
+      </g>
+      <g>
+        <circle cx="430" cy="58" r="5" fill="#7d8b82"></circle>
+        <text x="430" y="42" text-anchor="middle" font-family="Segoe UI" font-size="7.8" fill="#16352b">Andrew Ng</text>
+        <text x="430" y="33" text-anchor="middle" font-family="Segoe UI" font-size="7" fill="#7d8b82">décadas o más</text>
+      </g>
+      <text x="40" y="18" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Cada punto es una estimación; la dispersión es enorme.</text>
+    </svg>
+    <div class="caption">Figura 2.1 · Los pronósticos sobre la AGI no son una fecha. Son opiniones con metodologías distintas; úsalas como contexto, nunca como plan.</div>
+  </div>
+
+  <p class="tiny">Datos de las encuestas de AI Impacts (2023: 2.778 investigadores; 2024: 1.580), Metaculus y declaraciones de Andrew Ng, recogidos en la investigación del 2026-12-03. Son estimaciones, no consenso.</p>
+
+  <div class="page-foot"><span>Capítulo 2 · IA estrecha, general y superinteligencia</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 2 · Tema 2</span><span>Generalidad y desempeño</span></div>
+
+  <div class="eyebrow">Dos ejes, no uno</div>
+  <h1>Generalidad no es<br>lo mismo que talento.</h1>
+  <p class="lead">Un sistema puede ser extraordinario en una tarea y torpe en cuanto cambia el contexto. La IA actual vive en la esquina de «muy buen desempeño, poca generalidad».</p>
+
+  <div class="split">
+    <div class="figure" style="margin-top:0">
+      <svg viewBox="0 0 360 300" role="img" aria-label="Matriz de generalidad frente a desempeño">
+        <rect x="0" y="0" width="360" height="300" fill="#fbf8f1"></rect>
+        <!-- ejes -->
+        <line x1="55" y1="255" x2="335" y2="255" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+        <line x1="55" y1="255" x2="55" y2="25" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+        <text x="195" y="280" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#44534c">Generalidad →</text>
+        <text x="30" y="140" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#44534c" transform="rotate(-90 30 140)">Desempeño →</text>
+        <!-- cuadrantes -->
+        <rect x="55" y="25" width="140" height="115" fill="#fffdf8" stroke="#e3dccd"></rect>
+        <rect x="195" y="25" width="140" height="115" fill="#f4ecdc" stroke="#e3dccd"></rect>
+        <rect x="55" y="140" width="140" height="115" fill="#f7f2e7" stroke="#e3dccd"></rect>
+        <rect x="195" y="140" width="140" height="115" fill="#eaf0ea" stroke="#e3dccd"></rect>
+        <!-- etiquetas -->
+        <text x="125" y="72" text-anchor="middle" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b">Experto estrecho</text>
+        <text x="125" y="87" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">Spam, voz, fraude,</text>
+        <text x="125" y="99" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">defectos, traducción.</text>
+        <text x="265" y="72" text-anchor="middle" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b">AGI</text>
+        <text x="265" y="87" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">Objetivo: competente</text>
+        <text x="265" y="99" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">en todo. No existe.</text>
+        <text x="125" y="188" text-anchor="middle" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b">Juguete</text>
+        <text x="125" y="203" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">Divertido, poco fiable,</text>
+        <text x="125" y="215" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">sin uso comercial.</text>
+        <text x="265" y="188" text-anchor="middle" font-family="Segoe UI" font-size="8.6" font-weight="700" fill="#16352b">LLM + arnés</text>
+        <text x="265" y="203" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">Amplio en lenguaje,</text>
+        <text x="265" y="215" text-anchor="middle" font-family="Segoe UI" font-size="7.6" fill="#5f6d65">con herramientas.</text>
+        <!-- punto actual -->
+        <circle cx="245" cy="150" r="5" fill="#b06f1f"></circle>
+        <text x="245" y="138" text-anchor="middle" font-family="Segoe UI" font-size="7.4" font-weight="700" fill="#b06f1f">hoy</text>
+      </svg>
+      <div class="caption">Figura 2.2 · La IA actual es experta en lo estrecho y empieza a moverse hacia la generalidad con ayuda externa.</div>
+    </div>
+
+    <div>
+      <h3>El marco de niveles</h3>
+      <p>Google DeepMind propuso en 2023 una escala graduada de AGI: <em>emergente, competente, experto, virtuoso, superhumano</em>. No es una carrera que se gane con una demo; es una forma de describir cuánto le falta a un sistema para ser general.</p>
+      <p>Los modelos de frontera se sitúan en la parte baja de «AGI emergente»: pueden conversar de casi todo, pero fallan en entornos nuevos sin instrucciones.</p>
+      <h3 style="margin-top:4mm">ARC-AGI: el examen de lo nuevo</h3>
+      <p>ARC-AGI-2 y ARC-AGI-3 son pruebas diseñadas para medir adaptación a problemas que el modelo no vio. El perfil público es irregular: muy bien en patrones estáticos, muy mal en entornos nuevos sin pistas.</p>
+      <p class="small">No uses un resultado de benchmark como prueba de inteligencia general. Mide lo que mide, en las condiciones en que lo mide.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:3mm">
+    <h3>El arnés: lo que rodea al modelo</h3>
+    <p>Un <strong>arnés</strong> (<em>harness</em>) es el andamiaje que convierte un modelo en un sistema que resuelve tareas: herramientas, memoria, bucles de reintento, verificación, instrucciones y permisos. Puede multiplicar el resultado de un modelo en una prueba.</p>
+    <p class="small" style="margin-bottom:0">Cuando veas «el modelo X sacó 90 %», pregunta: ¿fue el modelo solo o el modelo con un arnés hecho a medida para esa prueba? Gran parte del salto es andamiaje externo, no capacidad del modelo.</p>
+  </div>
+
+  <div class="callout warn">
+    <span class="label">La trampa comercial</span>
+    <p>Una demo impresionante suele ser un modelo + un arnés + un caso preparado. Tu negocio es otro caso, con otros datos y otras excepciones. <strong>Evalúa el sistema completo en tu tarea.</strong></p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 2 · IA estrecha, general y superinteligencia</span><span class="pn"></span></div>
+</section>
+<section class="page dense">
+  <div class="page-head"><span>Capítulo 2 · Aplicación y taller</span><span>Qué comprar</span></div>
+
+  <div class="eyebrow">De la categoría al negocio</div>
+  <h1>Compra la tarea,<br>no la promesa.</h1>
+  <p class="lead">A una pyme no le sirve «una IA que hace todo». Le sirve un sistema que resuelve una tarea repetitiva, con un resultado medible y alguien que responde cuando falla.</p>
+
+  <div class="split">
+    <div>
+      <h3>Las cuatro preguntas antes de comprar</h3>
+      <ol>
+        <li><strong>¿Qué tarea?</strong> Una frase con verbo y resultado: «clasificar mensajes de clientes en tres tipos».</li>
+        <li><strong>¿Qué entra y qué sale?</strong> Si no puedes describir A y B, no hay proyecto.</li>
+        <li><strong>¿Con qué datos?</strong> ¿Existen, están etiquetados, se pueden usar legalmente?</li>
+        <li><strong>¿Quién verifica?</strong> Qué revisa una persona, con qué evidencia y en cuánto tiempo.</li>
+      </ol>
+      <div class="callout key">
+        <span class="label">Regla de compra</span>
+        <p>Si el vendedor no puede describir la tarea, la métrica y el plan cuando falla, no está vendiendo un sistema: está vendiendo una expectativa.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>El caso de la ferretería</h3>
+      <p><strong>Promesa hueca:</strong> «IA que gerencia la ferretería».</p>
+      <p><strong>Tarea estrecha:</strong> «responder por WhatsApp preguntas de horario, stock y precio, y pasar a un humano cuando la pregunta sea de crédito o reclamo».</p>
+      <p><strong>Métrica:</strong> % de respuestas correctas, tiempo de respuesta y % de traspasos bien hechos.</p>
+      <p class="small" style="margin-bottom:0">Eso se puede probar en dos semanas. Lo otro, no.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:4mm">Taller · Detecta la promesa</h3>
+  <p class="small">Clasifica cada frase como <strong>tarea estrecha</strong> o <strong>promesa general</strong>. Después escribe la tarea concreta que se esconde detrás.</p>
+  <table class="compact">
+    <thead><tr><th style="width:52%">Frase de venta</th><th>¿Estrecha o general?</th><th>La tarea real</th></tr></thead>
+    <tbody>
+      <tr><td>«La IA que atiende a todos tus clientes.»</td><td>General</td><td>Responder FAQs y pasar a humano.</td></tr>
+      <tr><td>«Detecta defectos en la línea de producción.»</td><td>Estrecha</td><td>Clasificar fotos: defecto / no defecto.</td></tr>
+      <tr><td>«Reemplaza a tu equipo contable.»</td><td>General</td><td>Extraer datos de facturas y proponer asientos.</td></tr>
+      <tr><td>«Predice qué clientes se van a ir.»</td><td>Estrecha</td><td>Probabilidad de abandono por cliente.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cols3">
+    <div class="card"><p><strong>1.</strong> ¿Por qué un LLM es «amplio» y a la vez «estrecho»?</p></div>
+    <div class="card"><p><strong>2.</strong> ¿Qué es un arnés y por qué puede inflar una demo?</p></div>
+    <div class="card"><p><strong>3.</strong> ¿Cuál es la diferencia entre ANI, AGI y ASI?</p></div>
+  </div>
+
+  <div class="callout" style="margin-top:3mm">
+    <span class="label">Si solo recuerdas una cosa</span>
+    <p><strong>La IA que existe es estrecha.</strong> La general es un objetivo; la superinteligencia, especulación. Compra tareas resueltas, no categorías.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 2 · Aplicación y taller</span><span class="pn"></span></div>
+</section>
+<section class="page opener">
+  <div class="page-head"><span>Capítulo 3</span><span>Aprendizaje automático</span></div>
+  <div class="big-number">03</div>
+  <div class="chapter-label">Tema 3 de 7</div>
+  <h1>Aprendizaje<br>automático:<br>de A a B</h1>
+  <div class="quote">«Nadie programó la regla. La máquina la encontró en los datos.»</div>
+
+  <div class="preview">
+    <h3>En este capítulo</h3>
+    <ol>
+      <li>Qué es aprender de ejemplos A→B y por qué es la forma más usada en los negocios.</li>
+      <li>Los cuatro paradigmas: supervisado, no supervisado, autosupervisado y refuerzo.</li>
+      <li>Cómo se entrena y se evalúa un modelo sin engañarse con el examen.</li>
+      <li>Las dos preguntas que deciden si un proyecto es viable antes de gastar un peso.</li>
+    </ol>
+  </div>
+
+  <div class="tracker">
+    <span class="done"></span><span class="done"></span><span class="on"></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="callout key" style="margin-top:8mm;max-width:160mm">
+    <span class="label">La idea que te llevas</span>
+    <p>Si no puedes definir <strong>A</strong> y <strong>B</strong> con una frase, todavía no tienes un proyecto de IA: tienes una intuición.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 3 · Aprendizaje automático</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 3 · Tema 3</span><span>La forma A → B</span></div>
+
+  <div class="eyebrow">El corazón del aprendizaje supervisado</div>
+  <h1>Una entrada, una salida,<br>muchos ejemplos.</h1>
+  <p class="lead">La mayor parte de la IA que usan las empresas funciona así: le das un ejemplo de entrada <strong>A</strong>, el sistema produce una salida <strong>B</strong>, y tú le muestras miles de pares correctos para que aprenda la relación.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 220" role="img" aria-label="Esquema de aprendizaje supervisado A a B">
+      <rect x="0" y="0" width="600" height="220" fill="#fbf8f1"></rect>
+      <text x="20" y="20" font-family="Segoe UI" font-size="8.4" font-weight="700" fill="#16352b" letter-spacing="0.8">ENTRENAMIENTO · MUCHOS PARES CORRECTOS</text>
+
+      <g font-family="Segoe UI" font-size="8" fill="#44534c">
+        <rect x="20" y="32" width="100" height="24" rx="3" fill="#efe6d4"></rect>
+        <text x="70" y="48" text-anchor="middle">correo</text>
+        <rect x="150" y="32" width="100" height="24" rx="3" fill="#eaf0ea"></rect>
+        <text x="200" y="48" text-anchor="middle">spam</text>
+
+        <rect x="20" y="64" width="100" height="24" rx="3" fill="#efe6d4"></rect>
+        <text x="70" y="80" text-anchor="middle">audio</text>
+        <rect x="150" y="64" width="100" height="24" rx="3" fill="#eaf0ea"></rect>
+        <text x="200" y="80" text-anchor="middle">texto</text>
+
+        <rect x="20" y="96" width="100" height="24" rx="3" fill="#efe6d4"></rect>
+        <text x="70" y="112" text-anchor="middle">foto de pieza</text>
+        <rect x="150" y="96" width="100" height="24" rx="3" fill="#eaf0ea"></rect>
+        <text x="200" y="112" text-anchor="middle">defecto / no</text>
+      </g>
+      <text x="85" y="140" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#7d8b82">A · entrada</text>
+      <text x="200" y="140" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#7d8b82">B · etiqueta</text>
+
+      <line x1="265" y1="82" x2="315" y2="82" stroke="#b06f1f" stroke-width="1.6" marker-end="url(#arrowAmber)"></line>
+      <text x="290" y="72" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#b06f1f">aprende</text>
+
+      <rect x="322" y="54" width="92" height="56" rx="5" fill="#f4ecdc" stroke="#d9a45a"></rect>
+      <text x="368" y="76" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#16352b">MODELO</text>
+      <text x="368" y="91" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#5f6d65">ajusta parámetros</text>
+
+      <line x1="414" y1="82" x2="464" y2="82" stroke="#b06f1f" stroke-width="1.6" marker-end="url(#arrowAmber)"></line>
+      <text x="439" y="72" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#b06f1f">predice</text>
+
+      <rect x="472" y="54" width="108" height="56" rx="5" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+      <text x="526" y="76" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#16352b">NUEVA B</text>
+      <text x="526" y="91" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#5f6d65">para una A nueva</text>
+
+      <rect x="20" y="160" width="560" height="44" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="36" y="178" font-family="Segoe UI" font-size="8" font-weight="700" fill="#16352b">La etiqueta es la respuesta correcta que le enseñas.</text>
+      <text x="36" y="193" font-family="Segoe UI" font-size="7.8" fill="#44534c">Sin etiquetas de calidad no hay aprendizaje supervisado. Etiquetar es un trabajo, no un trámite.</text>
+    </svg>
+    <div class="caption">Figura 3.1 · Aprendizaje supervisado: el modelo ve muchos pares A–B y aprende a predecir B cuando llega una A nueva.</div>
+  </div>
+
+  <h3>Ocho pares que ya existen en un negocio</h3>
+  <table class="compact">
+    <thead><tr><th style="width:34%">Entrada A</th><th style="width:32%">Salida B</th><th>Dónde se usa</th></tr></thead>
+    <tbody>
+      <tr><td>Correo electrónico</td><td>Spam / no spam</td><td>Correo, seguridad</td></tr>
+      <tr><td>Audio de una llamada</td><td>Transcripción</td><td>Atención, actas</td></tr>
+      <tr><td>Texto en español</td><td>Texto en inglés</td><td>Comercio exterior</td></tr>
+      <tr><td>Anuncio + perfil de usuario</td><td>Clic / no clic</td><td>Publicidad</td></tr>
+      <tr><td>Foto de una pieza</td><td>Defecto / no defecto</td><td>Manufactura</td></tr>
+      <tr><td>Mensaje de un cliente</td><td>Tipo de solicitud</td><td>WhatsApp, PQR</td></tr>
+      <tr><td>Historial de compras</td><td>Probabilidad de compra</td><td>Ventas, CRM</td></tr>
+      <tr><td>Factura en PDF</td><td>Datos contables</td><td>Administración</td></tr>
+    </tbody>
+  </table>
+
+  <div class="split">
+    <div class="callout" style="margin-top:0">
+      <span class="label">La decisión es del negocio</span>
+      <p>El proyecto decide qué es A y qué es B. «Mensaje → tipo de solicitud» es una decisión comercial: define qué categorías le sirven a la ferretería y qué hace con cada una. La tecnología viene después.</p>
+    </div>
+    <div class="callout warn" style="margin-top:0">
+      <span class="label">Si no puedes definirlo</span>
+      <p>«Que la IA mejore la atención» no es un proyecto. «Que clasifique 500 mensajes al mes en reclamo, envío o cotización, con 90 % de acierto y revisión humana de los dudosos» sí lo es.</p>
+    </div>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 3 · Aprendizaje automático</span><span class="pn"></span></div>
+</section>
+<section class="page dense">
+  <div class="page-head"><span>Capítulo 3 · Tema 3</span><span>Cuatro formas de aprender</span></div>
+
+  <div class="eyebrow">No todo se aprende igual</div>
+  <h1>Cuatro paradigmas,<br>cuatro usos.</h1>
+  <p class="lead">«Aprendizaje automático» no es una sola técnica. La diferencia está en qué datos hay y qué señal le dice al modelo si lo está haciendo bien.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 112" role="img" aria-label="Cuatro paradigmas de aprendizaje automático">
+      <rect x="0" y="0" width="600" height="112" fill="#fbf8f1"></rect>
+      <g font-family="Segoe UI">
+        <rect x="6" y="10" width="140" height="90" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="76" y="32" text-anchor="middle" font-size="9.2" font-weight="700" fill="#16352b">Supervisado</text>
+        <text x="76" y="48" text-anchor="middle" font-size="7.8" fill="#44534c">Pares A → B</text>
+        <text x="76" y="62" text-anchor="middle" font-size="7.8" fill="#44534c">con etiqueta</text>
+        <text x="76" y="84" text-anchor="middle" font-size="7.2" fill="#7d8b82">spam, fraude, defectos</text>
+
+        <rect x="154" y="10" width="140" height="90" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="224" y="32" text-anchor="middle" font-size="9.2" font-weight="700" fill="#16352b">No supervisado</text>
+        <text x="224" y="48" text-anchor="middle" font-size="7.8" fill="#44534c">Datos sin etiqueta</text>
+        <text x="224" y="62" text-anchor="middle" font-size="7.8" fill="#44534c">busca grupos</text>
+        <text x="224" y="84" text-anchor="middle" font-size="7.2" fill="#7d8b82">segmentos, anomalías</text>
+
+        <rect x="302" y="10" width="140" height="90" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="372" y="32" text-anchor="middle" font-size="9.2" font-weight="700" fill="#16352b">Autosupervisado</text>
+        <text x="372" y="48" text-anchor="middle" font-size="7.8" fill="#44534c">El texto se etiqueta</text>
+        <text x="372" y="62" text-anchor="middle" font-size="7.8" fill="#44534c">a sí mismo</text>
+        <text x="372" y="84" text-anchor="middle" font-size="7.2" fill="#7d8b82">motor de los LLM</text>
+
+        <rect x="450" y="10" width="144" height="90" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="522" y="32" text-anchor="middle" font-size="9.2" font-weight="700" fill="#16352b">Refuerzo</text>
+        <text x="522" y="48" text-anchor="middle" font-size="7.8" fill="#44534c">Premios y castigos</text>
+        <text x="522" y="62" text-anchor="middle" font-size="7.8" fill="#44534c">por sus acciones</text>
+        <text x="522" y="84" text-anchor="middle" font-size="7.2" fill="#7d8b82">RLHF, juegos, robots</text>
+      </g>
+    </svg>
+    <div class="caption">Figura 3.2 · Los cuatro paradigmas. Un mismo producto puede combinar varios: un LLM usa autosupervisado para aprender lenguaje y refuerzo para alinearse.</div>
+  </div>
+
+  <table>
+    <thead><tr><th style="width:19%">Paradigma</th><th style="width:25%">Qué necesita</th><th>Qué aprende</th><th style="width:25%">Ejemplo de negocio</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Supervisado</strong></td><td>Miles de pares A–B etiquetados a mano o por observación.</td><td>Una función que va de A a B.</td><td>Clasificar PQR; aprobar crédito; detectar defectos.</td></tr>
+      <tr><td><strong>No supervisado</strong></td><td>Datos sin etiqueta.</td><td>Grupos, patrones raros o estructura oculta.</td><td>Segmentar clientes; detectar transacciones atípicas.</td></tr>
+      <tr><td><strong>Autosupervisado</strong></td><td>Mucho texto o datos sin etiqueta; la propia secuencia da la respuesta.</td><td>Predecir lo que falta o lo que sigue.</td><td>Entrenar un LLM con corpus de texto.</td></tr>
+      <tr><td><strong>Refuerzo</strong></td><td>Un entorno, acciones y una recompensa.</td><td>Una política que maximiza la recompensa.</td><td>RLHF: aprender qué respuestas prefieren los humanos.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="split">
+    <div class="card">
+      <h3>RLHF en simple</h3>
+      <p>Se le muestran al modelo dos respuestas y una persona elige la mejor. Con miles de comparaciones, el modelo aprende a producir respuestas que los evaluadores prefieren.</p>
+      <p class="small" style="margin-bottom:0">Es poderoso y peligroso: si los evaluadores premian respuestas largas o complacientes, el modelo aprende a ser largo y complaciente. Eso se llama <strong>adulación</strong>.</p>
+    </div>
+    <div class="card">
+      <h3>La etiqueta es el cuello de botella</h3>
+      <p>En supervisado, el costo real no es el modelo: es conseguir ejemplos correctos. Etiquetar 10.000 correos exige criterio, guía y control de calidad.</p>
+      <p class="small" style="margin-bottom:0">Diez ejemplos buenos valen más que mil etiquetas apuradas. Y mil etiquetas malas enseñan mil errores.</p>
+    </div>
+  </div>
+
+  <div class="callout key">
+    <span class="label">Para una pyme</span>
+    <p>Empieza por <strong>supervisado</strong> si puedes definir A y B. Usa <strong>no supervisado</strong> para explorar datos. No intentes entrenar un LLM desde cero: usa uno existente y rodéalo de datos y verificación.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 3 · Aprendizaje automático</span><span class="pn"></span></div>
+</section>
+<section class="page">
+  <div class="page-head"><span>Capítulo 3 · Tema 3</span><span>Entrenar, validar, probar</span></div>
+
+  <div class="eyebrow">El examen no se estudia</div>
+  <h1>Cómo saber si el modelo<br>de verdad aprendió.</h1>
+  <p class="lead">Un modelo puede memorizar los ejemplos y parecer brillante. El único modo de saber si funciona con casos nuevos es guardar una parte de los datos y no dejársela ver nunca.</p>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 190" role="img" aria-label="División de datos en entrenamiento, validación y prueba">
+      <rect x="0" y="0" width="600" height="190" fill="#fbf8f1"></rect>
+      <text x="20" y="20" font-family="Segoe UI" font-size="8.4" font-weight="700" fill="#16352b" letter-spacing="0.8">1.000 CORREOS ETIQUETADOS</text>
+
+      <rect x="20" y="34" width="392" height="52" rx="4" fill="#f4ecdc" stroke="#d9a45a"></rect>
+      <text x="36" y="55" font-family="Segoe UI" font-size="9" font-weight="700" fill="#16352b">Entrenamiento · 700</text>
+      <text x="36" y="70" font-family="Segoe UI" font-size="7.8" fill="#5f6d65">El modelo estudia aquí. Puede memorizar.</text>
+      <text x="400" y="64" text-anchor="end" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">70 %</text>
+
+      <rect x="20" y="94" width="168" height="52" rx="4" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+      <text x="36" y="115" font-family="Segoe UI" font-size="9" font-weight="700" fill="#16352b">Validación · 150</text>
+      <text x="36" y="130" font-family="Segoe UI" font-size="7.8" fill="#5f6d65">Para ajustar decisiones.</text>
+      <text x="176" y="124" text-anchor="end" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">15 %</text>
+
+      <rect x="244" y="94" width="168" height="52" rx="4" fill="#f7e7e1" stroke="#e0b8aa"></rect>
+      <text x="260" y="115" font-family="Segoe UI" font-size="9" font-weight="700" fill="#16352b">Prueba · 150</text>
+      <text x="260" y="130" font-family="Segoe UI" font-size="7.8" fill="#5f6d65">El examen final. No se toca.</text>
+      <text x="400" y="124" text-anchor="end" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">15 %</text>
+
+      <line x1="430" y1="90" x2="430" y2="150" stroke="#d8d0bf" stroke-width="1"></line>
+      <text x="448" y="106" font-family="Segoe UI" font-size="7.6" fill="#9b3d2e" font-weight="700">Regla de oro</text>
+      <text x="448" y="120" font-family="Segoe UI" font-size="7.4" fill="#5f6d65">Si usas la prueba para</text>
+      <text x="448" y="132" font-family="Segoe UI" font-size="7.4" fill="#5f6d65">ajustar, deja de ser</text>
+      <text x="448" y="144" font-family="Segoe UI" font-size="7.4" fill="#5f6d65">una prueba.</text>
+    </svg>
+    <div class="caption">Figura 3.3 · La división clásica. En proyectos pequeños se usa validación cruzada; la idea es la misma: evaluar con datos que el modelo no vio.</div>
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>Memorizar no es aprender</h3>
+      <p><strong>Sobreajuste (<em>overfitting</em>):</strong> el modelo memoriza el entrenamiento y falla con casos nuevos. Es el estudiante que se aprende las respuestas del examen anterior y no entiende el tema.</p>
+      <p><strong>Subajuste (<em>underfitting</em>):</strong> el modelo es demasiado simple o entrenó poco; falla incluso en lo que vio.</p>
+      <p><strong>Fuga de datos (<em>leakage</em>):</strong> una pista del examen se coló en el entrenamiento. El resultado se ve increíble y es falso.</p>
+    </div>
+    <div class="card">
+      <h3>La precisión puede mentir</h3>
+      <p>Si el 99 % de los correos son legítimos, un modelo que diga «todo es legítimo» acierta el 99 % y no detecta ni un spam.</p>
+      <p><strong>Precisión:</strong> de los que marcó como spam, ¿cuántos lo eran?</p>
+      <p><strong>Exhaustividad (<em>recall</em>):</strong> de todos los spam, ¿cuántos encontró?</p>
+      <p class="small" style="margin-bottom:0">Elige la métrica según el costo del error: no es lo mismo perder un correo del cliente que colar un virus.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <span class="label">Qué preguntar a un proveedor</span>
+    <p>«¿Con qué datos se evaluó? ¿La prueba estaba separada del entrenamiento? ¿Cuál es la precisión y la exhaustividad en mi caso, no en el promedio? ¿Qué pasa con los casos dudosos?»</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 3 · Aprendizaje automático</span><span class="pn"></span></div>
+</section>
+<section class="page dense">
+  <div class="page-head"><span>Capítulo 3 · Aplicación y taller</span><span>¿Vale la pena?</span></div>
+
+  <div class="eyebrow">Antes de gastar</div>
+  <h1>Dos reglas y cinco pasos.</h1>
+  <p class="lead">No todo problema necesita IA ni todo problema puede resolverse con IA. Estas dos reglas separan un piloto viable de un pozo sin fondo.</p>
+
+  <div class="cols2">
+    <div class="card" style="border-top:3px solid #b06f1f">
+      <div class="num-big">01</div>
+      <h2>Concepto simple</h2>
+      <p>Si una persona resuelve la tarea en aproximadamente un segundo, es más probable que se pueda automatizar. Clasificar un correo, detectar un defecto o etiquetar una intención son tareas acotadas.</p>
+      <p class="small" style="margin-bottom:0">«Decidir la estrategia de la empresa» no es una tarea de un segundo.</p>
+    </div>
+    <div class="card" style="border-top:3px solid #b06f1f">
+      <div class="num-big">02</div>
+      <h2>Muchos ejemplos de A y B</h2>
+      <p>Necesitas ejemplos de la entrada y de la salida correcta. Miles de correos etiquetados hacen viable un clasificador; diez ejemplos no.</p>
+      <p class="small" style="margin-bottom:0">Y necesitas que los ejemplos se parezcan al mundo real, no a una demo.</p>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top:3mm">
+    <span class="label">El caso que cambió con los LLM</span>
+    <p>En 2019, clasificar un correo en reembolso, envío u otra solicitud era viable; redactar una respuesta empática de dos o tres párrafos con 1.000 ejemplos, no. En 2026 un LLM sí puede redactarla, pero hay que verificar lo que dice. <strong>El criterio de viabilidad cambió; la necesidad de verificar, no.</strong></p>
+  </div>
+
+  <h3 style="margin-top:4mm">El ciclo de un proyecto</h3>
+  <div class="figure">
+    <svg viewBox="0 0 600 100" role="img" aria-label="Cinco pasos de un proyecto de IA">
+      <rect x="0" y="0" width="600" height="100" fill="#fbf8f1"></rect>
+      <g font-family="Segoe UI">
+        <rect x="4" y="18" width="106" height="54" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="57" y="40" text-anchor="middle" font-size="8.6" font-weight="700" fill="#16352b">1. Definir</text>
+        <text x="57" y="56" text-anchor="middle" font-size="7.2" fill="#5f6d65">tarea y métrica</text>
+
+        <rect x="122" y="18" width="106" height="54" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="175" y="40" text-anchor="middle" font-size="8.6" font-weight="700" fill="#16352b">2. Datos</text>
+        <text x="175" y="56" text-anchor="middle" font-size="7.2" fill="#5f6d65">conseguir y limpiar</text>
+
+        <rect x="240" y="18" width="106" height="54" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="293" y="40" text-anchor="middle" font-size="8.6" font-weight="700" fill="#16352b">3. Modelo</text>
+        <text x="293" y="56" text-anchor="middle" font-size="7.2" fill="#5f6d65">entrenar o comprar</text>
+
+        <rect x="358" y="18" width="106" height="54" rx="4" fill="#fffdf8" stroke="#ddd5c4"></rect>
+        <text x="411" y="40" text-anchor="middle" font-size="8.6" font-weight="700" fill="#16352b">4. Evaluar</text>
+        <text x="411" y="56" text-anchor="middle" font-size="7.2" fill="#5f6d65">con datos nuevos</text>
+
+        <rect x="476" y="18" width="118" height="54" rx="4" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+        <text x="535" y="40" text-anchor="middle" font-size="8.6" font-weight="700" fill="#16352b">5. Desplegar</text>
+        <text x="535" y="56" text-anchor="middle" font-size="7.2" fill="#5f6d65">medir y monitorear</text>
+
+        <line x1="110" y1="45" x2="120" y2="45" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+        <line x1="228" y1="45" x2="238" y2="45" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+        <line x1="346" y1="45" x2="356" y2="45" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+        <line x1="464" y1="45" x2="474" y2="45" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+      </g>
+      <path d="M 535 72 L 535 86 L 57 86 L 57 74" fill="none" stroke="#7d8b82" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#arrowMuted)"></path>
+      <text x="296" y="98" text-anchor="middle" font-family="Segoe UI" font-size="7" fill="#7d8b82">el ciclo vuelve a empezar con datos nuevos</text>
+    </svg>
+    <div class="caption">Figura 3.4 · Un proyecto de IA es un ciclo, no una entrega. Lo que se despliega se mide y se corrige.</div>
+  </div>
+
+  <h3 style="margin-top:3mm">Taller · Diseña tu A→B</h3>
+  <p class="small">Piensa en la ferretería ficticia. Elige una tarea y completa la tabla. Si no puedes llenar una columna, esa es la conversación que falta.</p>
+  <table class="compact">
+    <thead><tr><th style="width:22%">Pregunta</th><th>Tu respuesta</th></tr></thead>
+    <tbody>
+      <tr><td>Tarea</td><td>______________________________________________</td></tr>
+      <tr><td>Entrada A</td><td>______________________________________________</td></tr>
+      <tr><td>Salida B</td><td>______________________________________________</td></tr>
+      <tr><td>Datos y etiquetas</td><td>______________________________________________</td></tr>
+      <tr><td>Métrica de éxito</td><td>______________________________________________</td></tr>
+      <tr><td>Quién verifica</td><td>______________________________________________</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cols3">
+    <div class="card"><p><strong>1.</strong> ¿Qué dos reglas definen la viabilidad?</p></div>
+    <div class="card"><p><strong>2.</strong> ¿Por qué la precisión sola puede engañar?</p></div>
+    <div class="card"><p><strong>3.</strong> ¿Qué cambió en 2026 y qué no cambió?</p></div>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 3 · Aplicación y taller</span><span class="pn"></span></div>
+</section>
+</body>
+</html>

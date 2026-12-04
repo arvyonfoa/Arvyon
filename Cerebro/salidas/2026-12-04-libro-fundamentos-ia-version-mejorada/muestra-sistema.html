@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Muestra del sistema visual · Fundamentos de IA</title>
+<link rel="stylesheet" href="estilo.css">
+<style>:root { --total: "04"; }</style>
+</head>
+<body>
+<!-- Muestra de validación: portada, página de apertura y dos páginas reales.
+     No es un capítulo: sirve para comprobar el CSS antes de convertir el libro. -->
+<!-- Marcadores de flecha para todos los diagramas -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16352b"></path>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b06f1f"></path>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7d8b82"></path>
+    </marker>
+  </defs>
+</svg>
+<section class="page cover">
+  <div class="brand">ARVYON · SEGUNDO CEREBRO</div>
+  <div class="stamp">Documento vivo · v1</div>
+  <div class="eyebrow">Asignatura 1 · Curso de fundamentos</div>
+  <h1>Libro guía<br>Fundamentos<br>de IA</h1>
+  <div class="rule"></div>
+  <div class="sub">De cero a entender qué hace la inteligencia artificial, por qué se equivoca y cómo usarla sin peligro.</div>
+  <div class="meta">7 temas · ejemplos · mapas · ejercicios<br>Versión 1.0 · 2026-12-03</div>
+
+  <svg class="cover-art" viewBox="0 0 400 400" aria-hidden="true">
+    <g stroke="#d9a45a" stroke-width="0.7" opacity=".28">
+      <line x1="40" y1="90" x2="150" y2="150"></line>
+      <line x1="150" y1="150" x2="90" y2="270"></line>
+      <line x1="150" y1="150" x2="285" y2="105"></line>
+      <line x1="285" y1="105" x2="350" y2="215"></line>
+      <line x1="90" y1="270" x2="215" y2="315"></line>
+      <line x1="215" y1="315" x2="350" y2="215"></line>
+      <line x1="285" y1="105" x2="215" y2="315"></line>
+      <line x1="60" y1="350" x2="90" y2="270"></line>
+      <line x1="60" y1="350" x2="215" y2="315"></line>
+      <line x1="350" y1="215" x2="370" y2="340"></line>
+      <line x1="370" y1="340" x2="215" y2="315"></line>
+    </g>
+    <g fill="#d9a45a" opacity=".55">
+      <circle cx="40" cy="90" r="3"></circle>
+      <circle cx="150" cy="150" r="5"></circle>
+      <circle cx="90" cy="270" r="3.4"></circle>
+      <circle cx="285" cy="105" r="4"></circle>
+      <circle cx="350" cy="215" r="3"></circle>
+      <circle cx="215" cy="315" r="5"></circle>
+      <circle cx="60" cy="350" r="2.6"></circle>
+      <circle cx="370" cy="340" r="2.6"></circle>
+    </g>
+    <g fill="none" stroke="#d9a45a" stroke-width="1" opacity=".35">
+      <circle cx="150" cy="150" r="48"></circle>
+      <circle cx="215" cy="315" r="58"></circle>
+    </g>
+  </svg>
+
+  <div class="foot">
+    <span>Arvyon · Fase 1 · Aprender</span>
+    <span class="pn"></span>
+  </div>
+</section>
+
+<section class="page">
+  <div class="page-head"><span>Antes de empezar</span><span>Cómo leer este libro</span></div>
+
+  <div class="eyebrow">Una guía, no un examen</div>
+  <h1>No necesitas saber nada de IA. Solo curiosidad.</h1>
+  <p class="lead">Este libro explica la asignatura 1 del plan de Arvyon paso a paso. No hay matemáticas difíciles ni que programar. Cada idea viene con un ejemplo, un dibujo y una pregunta para comprobar que la entendiste.</p>
+
+  <div class="cols2">
+    <div class="card">
+      <div class="num-big">01</div>
+      <h2>Para quién es</h2>
+      <p>Para una persona que nunca ha estudiado inteligencia artificial, que usa ChatGPT o WhatsApp sin saber qué hay debajo y que quiere entenderlo sin humo.</p>
+      <div class="tag">Cero requisitos</div>
+    </div>
+    <div class="card">
+      <div class="num-big">02</div>
+      <h2>Qué vas a lograr</h2>
+      <p>Al final podrás dar una explicación de 5 minutos, sin tecnicismos, de qué es la IA, qué hace bien, en qué falla y qué datos no se le deben entregar.</p>
+      <div class="tag">Entregable de la asignatura</div>
+    </div>
+    <div class="card">
+      <div class="num-big">03</div>
+      <h2>Cómo está armado</h2>
+      <p>Siete capítulos, uno por tema. Cada capítulo abre con una idea, la desarrolla con ejemplos y cierra con un taller: un ejercicio y tres preguntas.</p>
+      <div class="tag">7 temas · 7 talleres</div>
+    </div>
+    <div class="card">
+      <div class="num-big">04</div>
+      <h2>Cómo se actualiza</h2>
+      <p>Es la versión 1.0 de un documento vivo. Cuando cambie un dato, una herramienta o una fuente, sube la versión y se anota en la última página. La fecha manda.</p>
+      <div class="tag">Versión 1.0 · 2026-12-03</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="split">
+    <div>
+      <h3>Las cuatro marcas del libro</h3>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Idea clave</span> lo que hay que recordar si solo lees una línea.</p>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Ejemplo</span> una situación concreta, casi siempre de una pyme.</p>
+      <p class="small" style="margin-bottom:2mm"><span class="pill">Cuidado</span> un error frecuente o un dato que suena mejor de lo que es.</p>
+      <p class="small" style="margin-bottom:0"><span class="pill">Por verificar</span> una cifra que la fuente no permite confirmar.</p>
+    </div>
+    <div>
+      <h3>Una advertencia honesta</h3>
+      <p class="small">La IA cambia rápido. Las ideas de fondo —inferencia, datos, probabilidad, verificación— envejecen despacio; los nombres de modelos, los precios y las cifras de 2026 envejecen rápido. Cuando el libro cita una cifra dudosa, lo dice. No conviertas una diapositiva en una verdad.</p>
+    </div>
+  </div>
+
+  <div class="callout key">
+    <span class="label">La promesa</span>
+    <p>No vas a salir sabiendo construir un modelo. Vas a salir sabiendo <strong>qué pedirle, qué creerle y qué comprobarle</strong> a la IA. Eso es lo que separa a un usuario de un consultor.</p>
+  </div>
+
+  <div class="page-foot"><span>Libro guía · Fundamentos de IA · v1</span><span class="pn"></span></div>
+</section>
+
+<section class="page opener">
+  <div class="page-head"><span>Capítulo 1</span><span>Qué es la IA y qué no es</span></div>
+  <div class="big-number">01</div>
+  <div class="chapter-label">Tema 1 de 7</div>
+  <h1>¿Qué es la IA<br>y qué no es?</h1>
+  <div class="quote">«La IA no es una mente en una caja. Es una máquina que infiere.»</div>
+
+  <div class="preview">
+    <h3>En este capítulo</h3>
+    <ol>
+      <li>Una definición de IA que cabe en una frase y que usan la OCDE, la Unión Europea y la ISO.</li>
+      <li>Las cinco cosas que la IA <em>no</em> es, para no pedirle lo que no puede dar.</li>
+      <li>La diferencia entre <strong>modelo</strong> y <strong>sistema</strong>, que es donde se pierden la mayoría de los proyectos.</li>
+      <li>Un ejercicio para mirar con otros ojos las herramientas que ya usas.</li>
+    </ol>
+  </div>
+
+  <div class="tracker">
+    <span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="callout key" style="margin-top:8mm;max-width:160mm">
+    <span class="label">La idea que te llevas</span>
+    <p>La IA no obedece un manual de reglas: <strong>deduce</strong> una salida probable a partir de datos. Esa diferencia lo cambia todo.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+
+<section class="page">
+  <div class="page-head"><span>Capítulo 1 · Tema 1</span><span>Una definición que se entiende</span></div>
+
+  <div class="eyebrow">La definición</div>
+  <h1>IA es un sistema que infiere.</h1>
+  <p class="lead">Son las 7:30 de la mañana. Tu banco bloquea una compra rara, el mapa te desvía por un accidente y WhatsApp te sugiere responder «hola». Ninguna de esas máquinas te conoce. Todas están infiriendo.</p>
+
+  <div class="callout key">
+    <span class="label">Definición de trabajo</span>
+    <p>Un sistema de IA es un sistema que, a partir de las entradas que recibe, <strong>infiere</strong> cómo generar salidas —predicciones, contenidos, recomendaciones o decisiones— para objetivos explícitos o implícitos.</p>
+  </div>
+
+  <p class="small">Es una adaptación de la definición de la OCDE (2023), del Reglamento Europeo de IA (Reglamento UE 2024/1689, artículo 3.1) y de la norma ISO/IEC 22989:2022, según la investigación del 2026-12-03. Las tres coinciden en la palabra clave: <strong>inferir</strong>.</p>
+
+  <div class="split" style="margin-top:4mm">
+    <div>
+      <h3>Qué significa «inferir»</h3>
+      <p>Inferir es deducir algo que no está escrito, usando pistas y probabilidades. No es calcular con certeza: es apostar por la salida más plausible con la información disponible.</p>
+      <p>Cuando ves nubes negras, infieres que puede llover. No lo sabes con certeza; estimas. La IA hace algo parecido, pero con millones de ejemplos y números.</p>
+      <p><strong>Entrada</strong> es lo que recibe (un correo, una foto, una pregunta). <strong>Salida</strong> es lo que produce (una etiqueta, un texto, una recomendación).</p>
+    </div>
+    <div class="card">
+      <h3>El filtro de spam</h3>
+      <p><strong>Entrada:</strong> un correo.</p>
+      <p><strong>Salida:</strong> spam / no spam.</p>
+      <p>Nadie escribió la regla «si dice premio, bloquéalo»: hay correos legítimos que dicen premio. El sistema aprendió patrones de miles de correos etiquetados.</p>
+      <p class="small" style="margin-bottom:0">Y se equivoca. Por eso existe la carpeta de spam: es una zona de revisión humana.</p>
+    </div>
+  </div>
+
+  <div class="figure">
+    <svg viewBox="0 0 600 190" role="img" aria-label="Comparación entre software tradicional y aprendizaje automático">
+      <rect x="0" y="0" width="600" height="190" fill="#fbf8f1"></rect>
+
+      <!-- panel izquierdo -->
+      <rect x="8" y="10" width="282" height="168" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="24" y="32" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">Software tradicional</text>
+      <text x="24" y="47" font-family="Segoe UI" font-size="8.2" fill="#7d8b82">Una persona escribe las reglas</text>
+      <rect x="24" y="62" width="62" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="55" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Entrada</text>
+      <line x1="86" y1="77" x2="108" y2="77" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+      <rect x="110" y="58" width="72" height="38" rx="3" fill="#eaf0ea" stroke="#c9d6cb"></rect>
+      <text x="146" y="74" text-anchor="middle" font-family="Segoe UI" font-size="8.2" font-weight="600" fill="#16352b">Reglas</text>
+      <text x="146" y="86" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#44534c">si / entonces</text>
+      <line x1="182" y1="77" x2="204" y2="77" stroke="#16352b" stroke-width="1.2" marker-end="url(#arrow)"></line>
+      <rect x="206" y="62" width="68" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="240" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Salida</text>
+      <text x="24" y="118" font-family="Segoe UI" font-size="8.2" fill="#44534c">La regla es explícita y auditable.</text>
+      <text x="24" y="132" font-family="Segoe UI" font-size="8.2" fill="#44534c">Si el caso no estaba previsto, falla.</text>
+      <text x="24" y="152" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Ejemplo: una calculadora, una factura.</text>
+
+      <!-- panel derecho -->
+      <rect x="310" y="10" width="282" height="168" rx="5" fill="#fffdf8" stroke="#ddd5c4"></rect>
+      <text x="326" y="32" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#16352b">Aprendizaje automático</text>
+      <text x="326" y="47" font-family="Segoe UI" font-size="8.2" fill="#7d8b82">La máquina encuentra el patrón</text>
+      <rect x="326" y="62" width="56" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="354" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Ejemplos</text>
+      <line x1="382" y1="77" x2="402" y2="77" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+      <rect x="404" y="58" width="72" height="38" rx="3" fill="#f4ecdc" stroke="#d9a45a"></rect>
+      <text x="440" y="74" text-anchor="middle" font-family="Segoe UI" font-size="8.2" font-weight="600" fill="#16352b">Modelo</text>
+      <text x="440" y="86" text-anchor="middle" font-family="Segoe UI" font-size="7.4" fill="#44534c">parámetros</text>
+      <line x1="476" y1="77" x2="496" y2="77" stroke="#b06f1f" stroke-width="1.2" marker-end="url(#arrowAmber)"></line>
+      <rect x="498" y="62" width="78" height="30" rx="3" fill="#efe6d4"></rect>
+      <text x="537" y="81" text-anchor="middle" font-family="Segoe UI" font-size="8.4" fill="#16352b">Predicción</text>
+      <text x="326" y="118" font-family="Segoe UI" font-size="8.2" fill="#44534c">La regla no está escrita: está aprendida.</text>
+      <text x="326" y="132" font-family="Segoe UI" font-size="8.2" fill="#44534c">Funciona con casos nuevos, con error.</text>
+      <text x="326" y="152" font-family="Segoe UI" font-size="7.6" fill="#7d8b82">Ejemplo: spam, voz a texto, recomendaciones.</text>
+    </svg>
+    <div class="caption">Figura 1.1 · La diferencia central: en el software tradicional las reglas se escriben; en la IA se aprenden de ejemplos.</div>
+  </div>
+
+  <div class="callout">
+    <span class="label">Por qué importa</span>
+    <p>Si la IA infiere, entonces <strong>puede fallar en casos que nunca vio</strong>. No es un defecto que se arregla con una actualización: es parte de cómo funciona. Diseñar para el error es parte del trabajo.</p>
+  </div>
+
+  <div class="page-foot"><span>Capítulo 1 · ¿Qué es la IA y qué no es?</span><span class="pn"></span></div>
+</section>
+</body>
+</html>

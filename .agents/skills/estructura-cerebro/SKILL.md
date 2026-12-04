@@ -33,8 +33,10 @@ El script imprime el árbol real con el número de archivos de cada carpeta y av
 | `opencode.jsonc` | Permisos de OpenCode: pregunta antes de `git push` y deniega subir a `main`, el *force push* y unir *pull requests* |
 | `.agents/skills/estructura-cerebro/` | Esta skill: `SKILL.md` y `mapa.py` |
 | `.agents/skills/pdf-moderno/` | Skill para generar PDF: `SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py` |
+| `.agents/skills/guia-infografia/` | Skill para guías visuales HTML: `SKILL.md` y `plantilla.html` |
 | `.claude/skills/estructura-cerebro/` | Puntero a esta skill, para Claude Code. Sin contenido propio |
 | `.claude/skills/pdf-moderno/` | Puntero a la skill de PDF, para Claude Code. Sin contenido propio |
+| `.claude/skills/guia-infografia/` | Puntero a la skill de guías visuales, para Claude Code. Sin contenido propio |
 | `Cerebro/` | El segundo cerebro. **Todo el trabajo ocurre aquí** |
 
 ### `Cerebro/` (también es la bóveda de Obsidian)

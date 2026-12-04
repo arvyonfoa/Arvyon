@@ -165,6 +165,7 @@ Cerebro/
 - otro `AGENTS.md` corto (con su `CLAUDE.md`) que remite a `Cerebro/AGENTS.md`, para que el agente encuentre las reglas aunque se abra en la raíz;
 - la skill **`estructura-cerebro`**, en `.agents/skills/estructura-cerebro/` (`SKILL.md` y `mapa.py`), con un puntero en `.claude/skills/estructura-cerebro/` para Claude Code;
 - la skill **`pdf-moderno`**, en `.agents/skills/pdf-moderno/` (`SKILL.md`, `plantilla.html`, `crear_pdf.ps1` y `revisar_pdf.py`), con un puntero en `.claude/skills/pdf-moderno/`, para generar los PDF de `salidas/`;
+- la skill **`guia-infografia`**, en `.agents/skills/guia-infografia/` (`SKILL.md` y `plantilla.html`), con un puntero en `.claude/skills/guia-infografia/`, para crear guías visuales HTML en `salidas/`;
 - `opencode.jsonc`, con los permisos de OpenCode para este repositorio.
 
 **La skill es el mapa; este prompt y `AGENTS.md` son las reglas.** La skill dice qué es cada carpeta y cada archivo, dónde se guarda cada cosa y qué archivos se actualizan juntos. Su script `mapa.py` imprime la estructura real y avisa si no coincide con el mapa. Cárgala al empezar la sesión y antes de crear, mover o renombrar un archivo; si tu herramienta no carga skills, lee el archivo directamente. Si cambias la estructura, actualiza en el mismo commit esta sección y la skill.

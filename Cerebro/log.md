@@ -272,4 +272,18 @@
 - Verificación: `revisar_pdf.py` confirma 50 páginas y ninguna vacía; revisión visual página por página, con corrección de una referencia interna y un desborde en la p. 29. `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
 - El contador de temas sigue en **0/73**: el libro es material de estudio, no la evidencia de cierre. La asignatura 1 se cierra cuando el fundador grabe la explicación de 5 minutos, la transcriba en `raw/cursos/` y responda las 3 preguntas del plan.
 
+## [2026-12-04] schema | Guía visual y skill de infografía
+- Páginas tocadas: — (entregables y herramienta)
+- Entregables: `Cerebro/salidas/2026-12-03-guia-visual-fundamentos-ia.html` (guía visual de referencia en un solo HTML) y `.agents/skills/guia-infografia/` (skill con tokens, componentes y patrones de infografía), con puntero en `.claude/skills/guia-infografia/`.
+- La skill documenta la paleta azul/cian/naranja, las tipografías, la portada, las tarjetas, los diagramas y el flujo HTML→PDF; se apoya en `pdf-moderno`.
+- Verificación: `mapa.py` reconoce la nueva skill y no reporta problemas; `revisar_wiki.py`: 117 páginas, 0 errores, 0 avisos.
+
+## [2026-12-04] study | Versión mejorada del libro: temas 1–3
+- Páginas tocadas: — (entregable en `salidas/`; se apoya en [[fundamentos-llm]], [[curriculo]] y [[guia-etapa-1|Guía del nivel principiante]])
+- Entregable: `Cerebro/salidas/2026-12-04-libro-fundamentos-ia-version-mejorada/temas-1-3.pdf` (19 páginas, A4) y su `.html`; incluye portada, índice, antes de empezar y los temas 1–3. Se añaden `estilo.css`, las fuentes locales y `muestra-sistema.pdf` (4 páginas) como sistema visual reutilizable.
+- El texto se conserva palabra por palabra: 0 diferencias de texto y 0 de etiquetas SVG entre las páginas 1–19 y el original. La portada y el índice se rediseñaron; el índice mantiene la paginación del libro de 50 páginas.
+- Diseño: A4, paleta azul/cian/naranja, Inter + JetBrains Mono locales, tarjetas, cajas, tablas, diagramas SVG recoloreados y modo `.dense` en las páginas 5, 8, 14, 17 y 19.
+- Verificación: `revisar_pdf.py` confirma 19 páginas A4 sin páginas vacías; revisión visual de las 19 páginas; sin desbordes de SVG ni de página.
+- Pendiente: convertir los temas 4–7 y unir el libro completo con portada e índice paginados; el PDF final se llamará `Fundamentos de IA – Versión mejorada.pdf`.
+
 
