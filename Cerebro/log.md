@@ -286,4 +286,12 @@
 - Verificación: `revisar_pdf.py` confirma 19 páginas A4 sin páginas vacías; revisión visual de las 19 páginas; sin desbordes de SVG ni de página.
 - Pendiente: convertir los temas 4–7 y unir el libro completo con portada e índice paginados; el PDF final se llamará `Fundamentos de IA – Versión mejorada.pdf`.
 
+## [2026-12-04] study | Libro completo «Fundamentos de IA – Versión mejorada»
+- Páginas tocadas: — (entregable en `salidas/`; se apoya en [[fundamentos-llm]], [[curriculo]] y [[guia-etapa-1|Guía del nivel principiante]])
+- Entregable final: `Cerebro/salidas/2026-12-04-libro-fundamentos-ia-version-mejorada/Fundamentos de IA – Versión mejorada.pdf` (50 páginas, A4, 6,3 MB) y su `.html` fuente. Une portada, antes de empezar, índice, los 7 temas y el cierre de la asignatura.
+- Texto intacto: 0 diferencias de texto y 0 de etiquetas SVG entre las 50 páginas y el original. La contraportada verde se pasa al sistema azul (solo color y tipografía); no se toca ninguna palabra.
+- Diseño: sistema visual completo (A4, paleta azul/cian/naranja, Inter + JetBrains Mono locales, tarjetas, callouts, tablas y SVG recoloreados). Modo `.dense` en las páginas 5, 8, 14, 17, 19, 24, 29, 45 y 48; corregidos los textos SVG que se salían del lienzo en las páginas 3, 13, 29 y 44.
+- Verificación: 50 páginas A4 (594,96 × 841,92 pt), sin páginas vacías ni desbordes; revisión visual de las 50 páginas. `revisar_wiki.py` y `mapa.py` sin errores.
+- El contador de temas sigue en **0/73**: el libro es material de estudio; la asignatura 1 se cierra con la explicación de 5 minutos y las 3 preguntas.
+
 
