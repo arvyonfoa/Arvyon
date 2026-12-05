@@ -24,8 +24,10 @@ RAIZ = {
     "opencode.jsonc": "permisos de OpenCode",
     ".agents/skills/estructura-cerebro/SKILL.md": "esta skill",
     ".agents/skills/pdf-moderno/SKILL.md": "skill para generar PDF",
+    ".agents/skills/guia-infografia/SKILL.md": "skill para guías visuales HTML",
     ".claude/skills/estructura-cerebro/SKILL.md": "puntero a la skill, para Claude Code",
     ".claude/skills/pdf-moderno/SKILL.md": "puntero a la skill de PDF, para Claude Code",
+    ".claude/skills/guia-infografia/SKILL.md": "puntero a la skill de guías visuales, para Claude Code",
     "Cerebro": "el segundo cerebro",
 }
 EN_CEREBRO = {

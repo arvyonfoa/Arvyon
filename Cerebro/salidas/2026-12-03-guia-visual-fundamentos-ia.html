@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fundamentos de IA · Guía visual · Arvyon</title>
+<meta name="description" content="Guía visual de los 7 temas de la asignatura 1: qué es la IA, IA estrecha vs. general, aprendizaje A→B, datos, Transformer, LLM y verificación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens ===== */
+:root{
+  --navy:#003566;
+  --navy-deep:#001D3D;
+  --blue:#0077B6;
+  --sky:#00B4D8;
+  --ice:#CAF0F8;
+  --pale:#F0F9FF;
+  --bg:#F4F7FB;
+  --ink:#0F172A;
+  --slate:#475569;
+  --muted:#64748B;
+  --line:#E2E8F0;
+  --orange:#FF9E00;
+  --orange-deep:#FF5400;
+  --white:#FFFFFF;
+  --radius:12px;
+  --shadow:0 4px 6px -1px rgba(15,23,42,.06),0 2px 4px -2px rgba(15,23,42,.04);
+  --shadow-hover:0 10px 15px -3px rgba(0,119,182,.08),0 4px 6px -4px rgba(0,119,182,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+::selection{background:var(--sky);color:#fff}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+button,summary{font:inherit}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-9999px;top:16px;z-index:100;background:#fff;color:var(--navy);padding:10px 14px;border-radius:6px;font-weight:700;box-shadow:var(--shadow)}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+/* ===== Navegación ===== */
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(0,53,102,.95);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  color:#fff;
+  border-bottom:1px solid rgba(0,119,182,.4);
+  box-shadow:0 4px 6px -1px rgba(15,23,42,.1);
+}
+.nav-inner{height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.025em;font-size:15px;white-space:nowrap}
+.brand-dot{width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(255,158,0,.18);flex:none}
+.nav-links{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600}
+.nav-links a{padding:6px 10px;border-radius:4px;transition:background .15s ease,color .15s ease;white-space:nowrap}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--blue)}
+.nav-links a[aria-current="true"]{background:rgba(0,180,216,.18);color:var(--ice)}
+.nav-mobile{display:none;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ice);background:rgba(255,255,255,.1);padding:5px 9px;border-radius:999px;white-space:nowrap}
+@media(max-width:1080px){.nav-links{display:none}.nav-mobile{display:inline-flex}}
+
+/* ===== Portada ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#003566 0%,#0077B6 55%,#00B4D8 100%);
+  color:#fff;
+  padding:56px 0 80px;
+  border-bottom:4px solid var(--orange);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
+  background-image:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 1.5px),radial-gradient(circle at 80% 70%,#fff 0 1px,transparent 1.5px);
+  background-size:34px 34px,46px 46px;
+  mask-image:linear-gradient(120deg,#000 0%,transparent 60%);
+  -webkit-mask-image:linear-gradient(120deg,#000 0%,transparent 60%);
+}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.15);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  padding:6px 12px;border-radius:999px;
+  font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--orange);flex:none}
+.hero h1{
+  font-size:clamp(40px,6vw,64px);
+  line-height:1.04;letter-spacing:-.035em;font-weight:800;
+  max-width:920px;margin:20px 0 0;
+}
+.hero h1 span{color:var(--ice)}
+.hero .lead{
+  font-size:clamp(17px,2vw,19px);line-height:1.65;
+  color:var(--ice);max-width:820px;margin:20px 0 0;
+}
+.hero .lead strong{color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.stat{
+  background:rgba(0,29,61,.6);
+  border:1px solid rgba(0,180,216,.3);
+  border-radius:12px;padding:20px;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+.stat .label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#90E0EF}
+.stat .value{font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1;margin-top:4px;color:#fff;letter-spacing:-.03em}
+.stat .value.hot{color:var(--orange)}
+.stat .note{font-size:12px;color:var(--ice);line-height:1.5;margin-top:8px;background:transparent;border:0;padding:0;border-radius:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;font-size:11px;color:rgba(202,240,248,.8)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--orange)}
+
+/* ===== Secciones ===== */
+.section{padding:72px 0 8px;scroll-margin-top:72px}
+.section:last-of-type{padding-bottom:72px}
+.section-head{border-left:4px solid var(--blue);padding-left:16px;margin-bottom:32px}
+.kicker{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--blue)}
+.section h2{
+  font-size:clamp(28px,4vw,36px);line-height:1.15;letter-spacing:-.025em;
+  color:var(--navy);margin-top:4px;font-weight:800;
+}
+.section .lead{font-size:16px;line-height:1.7;color:var(--slate);max-width:900px;margin-top:12px}
+.section .lead strong{color:var(--navy)}
+.section .lead em{color:var(--blue);font-style:normal;font-weight:600}
+
+/* ===== Rejilla y tarjetas ===== */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.span-12{grid-column:span 12}
+.span-8{grid-column:span 8}
+.span-7{grid-column:span 7}
+.span-6{grid-column:span 6}
+.span-5{grid-column:span 5}
+.span-4{grid-column:span 4}
+@media(max-width:980px){.span-8,.span-7,.span-6,.span-5,.span-4{grid-column:span 12}}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:24px;
+  transition:box-shadow .2s ease;
+}
+.card:hover{box-shadow:var(--shadow-hover)}
+.card h3{font-size:18px;line-height:1.35;font-weight:700;color:var(--navy)}
+.card .sub{font-size:12px;color:var(--muted);line-height:1.5;margin-top:4px}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.card-head > div{min-width:0;flex:1 1 220px}
+/* ===== Piezas internas ===== */
+.stack{display:flex;flex-direction:column;gap:14px}
+.stack-sm{display:flex;flex-direction:column;gap:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:760px){.two,.three,.four{grid-template-columns:1fr}}
+.panel{background:var(--pale);border:1px solid var(--sky);border-radius:8px;padding:16px}
+.panel-soft{background:#F8FAFC;border:1px solid var(--line);border-radius:8px;padding:16px}
+.panel-warn{background:#FFF7ED;border:1px solid rgba(255,158,0,.55);border-radius:8px;padding:16px}
+.panel-danger{background:#FFF1F2;border:1px solid #FECDD3;border-radius:8px;padding:16px}
+.panel h4,.panel-soft h4,.panel-warn h4,.panel-danger h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.panel h4{color:var(--blue)}
+.panel-soft h4{color:var(--navy)}
+.panel-warn h4{color:#C2410C}
+.panel-danger h4{color:#9F1239}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:4px;font-size:11px;font-weight:700;line-height:1.4;white-space:nowrap}
+.badge-blue{background:var(--ice);color:var(--navy)}
+.badge-orange{background:#FFF7ED;color:#C2410C}
+.badge-navy{background:var(--navy);color:#fff}
+.badge-cyan{background:#E0F2FE;color:#0369A1}
+.badge-green{background:#ECFDF5;color:#047857}
+.badge-red{background:#FFF1F2;color:#9F1239}
+.small{font-size:12px;line-height:1.6;color:var(--muted)}
+.small strong{color:var(--slate)}
+.tiny{font-size:11px;line-height:1.5;color:var(--muted)}
+.mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,monospace}
+.text-blue{color:var(--blue)}
+.text-orange{color:#C2410C}
+.text-green{color:#047857}
+.text-navy{color:var(--navy)}
+.divider{height:1px;background:var(--line);margin:18px 0}
+.note{font-size:12px;line-height:1.6;color:var(--muted);background:#F8FAFC;border:1px solid var(--line);border-radius:8px;padding:12px}
+.note strong{color:var(--slate)}
+.clean{list-style:none;margin:0;padding:0}
+.clean li{position:relative;padding-left:20px;font-size:14px;line-height:1.6;color:#334155;margin:8px 0}
+.clean li:first-child{margin-top:0}
+.clean li:last-child{margin-bottom:0}
+.clean li::before{content:"◆";position:absolute;left:0;top:0;color:var(--blue);font-size:9px;line-height:2.1}
+.clean.cross li::before{content:"✕";color:var(--orange-deep);font-size:11px;font-weight:700}
+.clean.check li::before{content:"✓";color:#047857;font-size:12px;font-weight:700}
+.clean li strong{color:var(--navy)}
+.tag-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{display:inline-flex;align-items:center;padding:4px 8px;border-radius:4px;background:#F1F5F9;color:var(--slate);font-size:11px;font-weight:600}
+.tag.blue{background:#E0F2FE;color:#0369A1}
+.tag.cyan{background:var(--ice);color:var(--navy)}
+.tag.orange{background:#FFF7ED;color:#C2410C}
+.metric{display:flex;align-items:baseline;gap:8px}
+.metric .big{font-size:30px;line-height:1;font-weight:800;color:var(--navy)}
+.metric .unit{font-size:12px;font-weight:600;color:var(--muted)}
+.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:640px){.metric-row{grid-template-columns:1fr}}
+.metric-box{background:#F8FAFC;border:1px solid var(--line);border-radius:8px;padding:14px}
+.metric-box .label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.metric-box .value{font-size:22px;font-weight:800;color:var(--navy);line-height:1.2;margin-top:4px}
+.metric-box .desc{font-size:11px;color:var(--muted);line-height:1.45;margin-top:4px}
+
+/* Comparación sí / no */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.compare{grid-template-columns:1fr}}
+.compare-box{border-radius:8px;padding:16px}
+.compare-yes{background:var(--pale);border:1px solid var(--sky)}
+.compare-no{background:#FFF7ED;border:1px solid rgba(255,158,0,.55)}
+.compare-title{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.compare-yes .compare-title{color:var(--blue)}
+.compare-no .compare-title{color:#C2410C}
+.compare-title .mark{font-size:14px;line-height:1}
+
+/* Flujos */
+.flow{display:grid;align-items:stretch;gap:10px}
+.flow-3{grid-template-columns:1fr auto 1fr auto 1fr}
+.flow-5{grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1fr}
+.flow-step{background:#F8FAFC;border:1px solid var(--line);border-radius:10px;padding:16px;position:relative;min-width:0}
+.flow-step.hot{background:var(--pale);border-color:var(--sky);box-shadow:0 0 0 3px rgba(0,180,216,.08)}
+.flow-step .num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;font-weight:800;margin-bottom:8px}
+.flow-step.hot .num{background:var(--blue)}
+.flow-step .name{font-size:13px;font-weight:800;color:var(--navy);line-height:1.3}
+.flow-step .desc{font-size:11px;line-height:1.5;color:var(--muted);margin-top:4px}
+.flow-step .example{font-size:11px;line-height:1.5;color:var(--blue);font-weight:600;margin-top:8px}
+.flow-arrow{display:flex;align-items:center;justify-content:center;color:var(--sky);font-size:22px;font-weight:700;line-height:1}
+@media(max-width:900px){
+  .flow-3,.flow-5{grid-template-columns:1fr}
+  .flow-arrow{height:18px;transform:rotate(90deg)}
+}
+
+/* Escalera */
+.ladder{display:flex;flex-direction:column;gap:10px}
+.rung{display:flex;align-items:center;gap:12px;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.rung.current{border:2px solid var(--sky);background:var(--pale);box-shadow:0 0 0 4px rgba(0,180,216,.08)}
+.rung .level{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--blue);width:52px;flex:none}
+.rung .body{min-width:0;flex:1}
+.rung .name{font-size:13px;font-weight:700;color:var(--navy);line-height:1.3}
+.rung .desc{font-size:11px;color:var(--muted);line-height:1.45;margin-top:2px}
+.rung .status{flex:none;font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px;white-space:nowrap}
+.rung .status.now{background:var(--blue);color:#fff}
+.rung .status.no{background:#F1F5F9;color:var(--muted)}
+.rung .status.theory{background:#FFF7ED;color:#C2410C}
+@media(max-width:520px){.rung{align-items:flex-start;flex-wrap:wrap}.rung .status{margin-left:64px}}
+
+/* Matrioshka de capas */
+.nest{border:1px solid #BAE6FD;border-radius:12px;padding:14px;background:#F8FAFC}
+.nest-1{background:#E0F2FE;border-color:#7DD3FC}
+.nest-2{background:#F0F9FF;border-color:#38BDF8;margin-top:10px}
+.nest-3{background:#fff;border-color:#00B4D8;margin-top:10px}
+.nest-4{background:linear-gradient(135deg,#003566,#0077B6);border-color:var(--blue);margin-top:10px;color:#fff}
+.nest-label{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.05em;line-height:1.3}
+.nest-4 .nest-label{color:#fff}
+.nest-label .n{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--blue);background:#fff;border-radius:4px;padding:1px 5px}
+.nest-4 .nest-label .n{color:var(--navy);background:var(--ice)}
+.nest-desc{font-size:11px;color:#475569;line-height:1.5;margin-top:4px}
+.nest-4 .nest-desc{color:var(--ice)}
+
+/* Mapa de atención */
+.heat-wrap{overflow-x:auto;padding-bottom:4px}
+.heat{display:grid;grid-template-columns:64px repeat(6,minmax(28px,1fr));gap:4px;min-width:360px;font-size:9px;align-items:center}
+.heat .hlabel{font-size:9px;font-weight:700;color:var(--muted);text-align:center;line-height:1.2;padding-bottom:2px}
+.heat .rowlabel{font-size:10px;font-weight:700;color:var(--slate);text-align:right;padding-right:3px;white-space:nowrap}
+.heat .cell{height:26px;border-radius:4px;background:rgba(0,119,182,var(--a,.1));border:1px solid rgba(0,119,182,.12)}
+.heat .cell.max{background:rgba(0,119,182,.92);border-color:var(--blue)}
+.heat .cell.warm{background:rgba(255,158,0,.85);border-color:var(--orange)}
+.donut-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:2px;font-size:11px;color:#475569}
+.donut-legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.donut-legend i{width:9px;height:9px;border-radius:50%;flex:none}
+.donut-legend strong{color:var(--navy);font-weight:700}
+.heat-legend{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:10px;color:var(--muted)}
+.heat-legend .bar{height:8px;width:120px;border-radius:999px;background:linear-gradient(90deg,rgba(0,119,182,.12),rgba(0,119,182,.95))}
+
+/* Tokens y contexto */
+.tokens{display:flex;flex-wrap:wrap;gap:6px}
+.token{padding:5px 9px;border-radius:6px;background:#E0F2FE;border:1px solid #BAE6FD;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--navy)}
+.token:nth-child(2n){background:var(--ice)}
+.token.punct{background:#FFF7ED;border-color:#FED7AA;color:#C2410C}
+.context{display:flex;flex-direction:column;gap:10px}
+.context-row{display:flex;align-items:center;gap:10px}
+.context-label{font-size:9px;font-weight:700;color:var(--muted);width:112px;flex:none;text-transform:uppercase;letter-spacing:.04em;line-height:1.3}
+.context-track{height:22px;flex:1;background:#E2E8F0;border-radius:999px;overflow:hidden}
+.context-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:flex-end;padding:0 8px;color:#fff;font-size:9px;font-weight:700;min-width:0}
+.context-fill.effective{background:linear-gradient(90deg,var(--blue),var(--sky));width:62%}
+.context-note{font-size:10px;color:var(--muted);line-height:1.5;margin-top:-2px}
+
+/* Tablas */
+.table-wrap{overflow-x:auto}
+.table{width:100%;border-collapse:collapse;font-size:12px}
+.table th{text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-bottom:1px solid var(--line);padding:8px 10px;white-space:nowrap}
+.table td{padding:10px;border-bottom:1px solid #F1F5F9;vertical-align:top;color:#334155;line-height:1.5}
+.table tr:last-child td{border-bottom:0}
+.table td strong{color:var(--navy)}
+.table .center{text-align:center}
+
+/* Desplegables */
+.details{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}
+.details + .details{margin-top:10px}
+.details summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--navy);font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;line-height:1.45}
+.details summary::-webkit-details-marker{display:none}
+.details summary::after{content:"+";color:var(--blue);font-size:18px;line-height:1;flex:none;margin-top:-1px}
+.details[open] summary::after{content:"−"}
+.details .answer{padding:0 16px 16px;font-size:13px;line-height:1.65;color:var(--slate);border-top:1px solid #F1F5F9;padding-top:12px}
+.details .answer strong{color:var(--navy)}
+
+/* Callouts */
+.callout{display:flex;gap:12px;padding:14px 16px;border-radius:8px;font-size:13px;line-height:1.6}
+.callout .icon{flex:none;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.callout-info{background:var(--pale);border-left:4px solid var(--blue);color:#334155}
+.callout-info .icon{background:#E0F2FE;color:var(--blue)}
+.callout-warn{background:#FFF7ED;border-left:4px solid var(--orange);color:#7C2D12}
+.callout-warn .icon{background:#FFEDD5;color:#C2410C}
+.callout-danger{background:#FFF1F2;border-left:4px solid var(--orange-deep);color:#881337}
+.callout-danger .icon{background:#FFE4E6;color:#9F1239}
+.callout strong{color:var(--navy)}
+.callout-warn strong{color:#9A3412}
+.callout-danger strong{color:#881337}
+
+/* Gráficos SVG */
+.chart-wrap{width:100%;max-width:680px;margin:0 auto}
+.chart-wrap svg{width:100%;height:auto}
+.chart text{font-family:'Inter',sans-serif}
+.chart .grid-line{stroke:var(--line);stroke-width:1}
+.chart .axis-label{fill:var(--muted);font-size:12.5px}
+.chart .axis-strong{fill:var(--navy);font-size:12.5px;font-weight:700}
+.chart .data-line{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.chart .data-area{fill:url(#gradBlue)}
+.chart .data-dot{fill:var(--blue);stroke:#fff;stroke-width:2}
+.chart .data-dot.hot{fill:var(--orange-deep)}
+.chart .zone{opacity:.55}
+.chart .zone-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.chart-note{font-size:11px;line-height:1.55;color:var(--muted);margin-top:12px;text-align:center}
+.chart-note strong{color:var(--slate)}
+
+/* Controles de verificación */
+.control-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.control-grid{grid-template-columns:1fr}}
+.control{background:#F8FAFC;border:1px solid var(--line);border-radius:10px;padding:16px;position:relative;overflow:hidden}
+.control::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sky)}
+.control .num{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:var(--blue)}
+.control .name{font-size:14px;font-weight:800;color:var(--navy);margin-top:3px}
+.control .desc{font-size:11px;line-height:1.55;color:var(--muted);margin-top:4px}
+.control .desc strong{color:var(--slate)}
+
+/* Cierre */
+.timer{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:6px 12px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600}
+.timer .dot{width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none}
+.script{display:flex;flex-direction:column;gap:10px}
+.script-step{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #F1F5F9}
+.script-step:last-child{border-bottom:0;padding-bottom:0}
+.script-step .time{flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--blue);width:44px;padding-top:2px}
+.script-step .body{min-width:0}
+.script-step .body strong{display:block;font-size:13px;color:var(--navy);line-height:1.4}
+.script-step .body span{display:block;font-size:12px;color:var(--muted);line-height:1.55;margin-top:2px}
+.glossary{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+@media(max-width:700px){.glossary{grid-template-columns:1fr}}
+.glossary dt{font-size:12px;font-weight:800;color:var(--navy);margin-top:10px}
+.glossary dd{margin:2px 0 0;font-size:12px;line-height:1.55;color:var(--muted)}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;list-style:none;margin:0;padding:0}
+.checklist.one{grid-template-columns:1fr}
+@media(max-width:700px){.checklist{grid-template-columns:1fr}}
+.checklist li{position:relative;padding-left:24px;font-size:12px;line-height:1.55;color:var(--slate)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:-1px;width:16px;height:16px;border-radius:50%;background:#ECFDF5;color:#047857;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center}
+
+/* Pie */
+.footer{background:#0F172A;color:#94A3B8;padding:32px 0;border-top:1px solid #1E293B;margin-top:64px}
+.footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;font-size:12px;line-height:1.6}
+.footer strong{color:#fff}
+.footer .sources{max-width:720px}
+.footer .version{white-space:nowrap;color:#64748B}
+.footer a{text-decoration:underline;text-decoration-color:#334155;text-underline-offset:2px}
+.footer a:hover{color:#fff}
+
+/* Responsive general */
+@media(max-width:760px){
+  .wrap{padding:0 20px}
+  .hero{padding:40px 0 56px}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:12px}
+  .stat{padding:16px}
+  .section{padding:56px 0 8px}
+  .section-head{padding-left:12px;margin-bottom:24px}
+  .card{padding:18px}
+  .card-head{flex-direction:column;gap:8px}
+}
+@media(max-width:520px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero h1{font-size:38px}
+  .flow-step{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+@media print{
+  .nav,.skip{display:none!important}
+  body{background:#fff}
+  .hero{background:#003566!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .card,.panel,.panel-soft,.panel-warn,.panel-danger,.flow-step,.rung,.control{break-inside:avoid}
+  .section{padding:32px 0}
+  .footer{background:#0F172A!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<nav class="nav" aria-label="Navegación principal">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span> FUNDAMENTOS DE IA</a>
+    <div class="nav-links">
+      <a href="#que-es">1. Qué es</a>
+      <a href="#estrecha-general">2. Estrecha vs. general</a>
+      <a href="#aprende">3. Aprende</a>
+      <a href="#datos">4. Datos</a>
+      <a href="#redes">5. Redes</a>
+      <a href="#llm">6. LLM</a>
+      <a href="#limites">7. Límites</a>
+      <a href="#cierre">Cierre</a>
+    </div>
+    <span class="nav-mobile">7 temas · 1 guía</span>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> Arvyon · Guía visual · Asignatura 1</div>
+    <h1>Fundamentos de IA,<br><span>explicados desde cero</span></h1>
+    <p class="lead">Qué es la inteligencia artificial, cómo aprende de los datos, por qué a veces inventa y cómo verificar lo que responde. <strong>Sin matemáticas y sin dar por sabido nada.</strong></p>
+    <div class="hero-stats" aria-label="Datos clave de la guía">
+      <div class="stat">
+        <div class="label">El mapa completo</div>
+        <div class="value">7 temas</div>
+        <div class="note">Los mismos temas de la asignatura 1, en orden y con ejemplos.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Para empezar</div>
+        <div class="value">0 código</div>
+        <div class="note">No necesitas programar para entender qué pasa dentro.</div>
+      </div>
+      <div class="stat">
+        <div class="label">La meta de cierre</div>
+        <div class="value hot">5 min</div>
+        <div class="note">La explicación sin tecnicismos que debes poder dar al final.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Para comprobar</div>
+        <div class="value">3 preguntas</div>
+        <div class="note">Con respuestas, para saber si de verdad lo entendiste.</div>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <span>Versión 1.0</span>
+      <span>2026-12-03</span>
+      <span>Documento vivo</span>
+      <span>Basado en la investigación de la asignatura 1</span>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ===== 01 ===== -->
+<section class="section" id="que-es">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 01</div>
+      <h2>Qué es la IA y qué no es</h2>
+      <p class="lead">La IA no es magia ni un cerebro consciente. Es un sistema que recibe datos, <strong>infiere una salida</strong> y la usa para un objetivo. La palabra clave es <em>inferencia</em>: no sigue solo reglas escritas por una persona; generaliza a partir de ejemplos.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>Criterio de demarcación: inferencia vs. reglas</h3>
+            <p class="sub">La frontera técnica entre un sistema de IA y una automatización clásica.</p>
+          </div>
+          <span class="badge badge-blue">Frontera técnica</span>
+        </div>
+        <div class="compare">
+          <div class="compare-box compare-yes">
+            <div class="compare-title"><span class="mark" aria-hidden="true">◆</span> Qué sí es IA</div>
+            <ul class="clean">
+              <li><strong>Inferencia:</strong> deriva patrones y salidas sin reglas codificadas paso a paso.</li>
+              <li><strong>Autonomía operativa:</strong> actúa con algún grado de independencia tras recibir un objetivo.</li>
+              <li><strong>Sistema:</strong> une modelo, datos, lógica, interfaz y controles.</li>
+            </ul>
+          </div>
+          <div class="compare-box compare-no">
+            <div class="compare-title"><span class="mark" aria-hidden="true">✕</span> Qué no es IA</div>
+            <ul class="clean cross">
+              <li><strong>Software determinista:</strong> una hoja de cálculo o un <span class="mono">si… entonces…</span> controlado al 100 % por personas.</li>
+              <li><strong>Mente consciente:</strong> no tiene intenciones, emociones ni comprensión humana.</li>
+              <li><strong>Solo el modelo:</strong> un archivo de pesos aislado no es un sistema completo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note" style="margin-top:16px"><strong>Ojo con la palabra «IA»:</strong> se usa para el paraguas completo, para un modelo y para un producto. En esta guía siempre diremos a qué capa nos referimos.</div>
+      </article>
+
+      <aside class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>La prueba de la ferretería</h3>
+            <p class="sub">Un ejemplo para no perderse en definiciones.</p>
+          </div>
+          <span class="badge badge-orange">Ejemplo</span>
+        </div>
+        <div class="stack">
+          <div class="panel-soft">
+            <h4>Automatización clásica</h4>
+            <p class="small">Una regla escrita por una persona:</p>
+            <p class="mono" style="font-size:11px;color:#C2410C;margin-top:6px">si total &gt; 1.000.000 → revisar</p>
+            <p class="small" style="margin-top:8px">Funciona igual siempre. No aprende ni generaliza.</p>
+          </div>
+          <div class="panel">
+            <h4>Modelo de IA</h4>
+            <p class="small">Aprendió de 10.000 facturas históricas qué patrones se parecen a un fraude. Ante una factura nueva, estima una probabilidad.</p>
+            <p class="small" style="margin-top:8px"><strong>No sabe qué es un fraude:</strong> aprendió a reconocer patrones asociados.</p>
+          </div>
+          <div class="callout callout-info">
+            <span class="icon" aria-hidden="true">i</span>
+            <div><strong>La diferencia:</strong> la automatización ejecuta lo que alguien escribió; la IA generaliza a partir de lo que vio en los datos.</div>
+          </div>
+        </div>
+      </aside>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>De la IA al LLM: cuatro capas</h3>
+            <p class="sub">Cada capa es un subconjunto especializado de la anterior. Cuando alguien dice «la IA», casi siempre habla de la última.</p>
+          </div>
+          <span class="badge badge-blue">Taxonomía</span>
+        </div>
+        <div class="nest nest-1">
+          <div class="nest-label"><span class="n">1</span> Inteligencia artificial</div>
+          <p class="nest-desc">El paraguas: sistemas basados en máquina que infieren salidas para un objetivo definido.</p>
+          <div class="nest nest-2">
+            <div class="nest-label"><span class="n">2</span> Aprendizaje automático · Machine Learning</div>
+            <p class="nest-desc">Algoritmos que ajustan parámetros con experiencia estadística. Aprende una función A → B a partir de datos.</p>
+            <div class="nest nest-3">
+              <div class="nest-label"><span class="n">3</span> Aprendizaje profundo · Deep Learning</div>
+              <p class="nest-desc">Redes neuronales de muchas capas que extraen representaciones cada vez más abstractas.</p>
+              <div class="nest nest-4">
+                <div class="nest-label"><span class="n">4</span> IA generativa y LLM</div>
+                <p class="nest-desc">Modelos fundacionales que generan texto, código o imágenes prediciendo distribuciones sobre datos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="callout callout-warn" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>No son sinónimos:</strong> ChatGPT es un producto construido sobre un LLM. El LLM es la capa 4. Las capas 1–3 explican por qué funciona y por qué falla.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 ===== -->
+<section class="section" id="estrecha-general">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 02</div>
+      <h2>IA estrecha frente a IA general</h2>
+      <p class="lead">Todos los sistemas que usamos hoy son <strong>IA estrecha</strong>: son muy buenos en una tarea y frágiles fuera de ella. La <strong>IA general (AGI)</strong> sería capaz de aprender cualquier tarea intelectual como una persona. No existe todavía; es un objetivo de investigación.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>Matriz graduada de niveles</h3>
+            <p class="sub">Un marco para hablar de AGI sin exagerar: amplitud de tareas y desempeño frente a humanos.</p>
+          </div>
+          <span class="badge badge-blue">Marco de referencia</span>
+        </div>
+        <div class="ladder">
+          <div class="rung">
+            <div class="level">Nivel 0</div>
+            <div class="body"><div class="name">Sin IA</div><div class="desc">Calculadoras y software determinista.</div></div>
+            <span class="status no">Manual</span>
+          </div>
+          <div class="rung current">
+            <div class="level">Nivel 1</div>
+            <div class="body"><div class="name">AGI emergente · LLM actuales</div><div class="desc">Igual o ligeramente superior a un humano no cualificado en muchas tareas, pero irregular.</div></div>
+            <span class="status now">Estado actual</span>
+          </div>
+          <div class="rung">
+            <div class="level">Nivel 2</div>
+            <div class="body"><div class="name">AGI competente</div><div class="desc">Al menos percentil 50 de adultos cualificados en tareas amplias.</div></div>
+            <span class="status no">No alcanzado</span>
+          </div>
+          <div class="rung">
+            <div class="level">Nivel 3</div>
+            <div class="body"><div class="name">AGI experta</div><div class="desc">Percentil 90 de especialistas humanos.</div></div>
+            <span class="status no">No alcanzado</span>
+          </div>
+          <div class="rung">
+            <div class="level">Nivel 4</div>
+            <div class="body"><div class="name">AGI virtuosa</div><div class="desc">Percentil 99 de la humanidad en tareas amplias.</div></div>
+            <span class="status theory">Teórico</span>
+          </div>
+          <div class="rung">
+            <div class="level">Nivel 5</div>
+            <div class="body"><div class="name">Superinteligencia · ASI</div><div class="desc">Superior al 100 % de la humanidad. Sin evidencia de que sea posible.</div></div>
+            <span class="status theory">Teórico</span>
+          </div>
+        </div>
+        <p class="small" style="margin-top:14px">Un modelo puede escribir un poema y fallar en una suma de siete cifras. Esa es la IA estrecha: <strong>talento en islas</strong>, no una mente general.</p>
+      </article>
+
+      <article class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>Perfil cognitivo irregular</h3>
+            <p class="sub">Esquema cualitativo: no es una medición ni un ranking de modelos.</p>
+          </div>
+          <span class="badge badge-orange">Esquema</span>
+        </div>
+        <figure>
+          <div class="chart-wrap">
+            <svg class="chart" viewBox="0 0 640 300" role="img" aria-labelledby="jaggedTitle jaggedDesc">
+              <title id="jaggedTitle">Perfil irregular de capacidades de un modelo de IA</title>
+              <desc id="jaggedDesc">Gráfico cualitativo: alto en lectura, resumen y escritura; bajo en memoria y en aprender juegos nuevos sin instrucciones.</desc>
+              <defs>
+                <linearGradient id="gradJagged" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#00B4D8" stop-opacity=".30"/>
+                  <stop offset="1" stop-color="#00B4D8" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <line class="grid-line" x1="64" y1="70" x2="590" y2="70"/>
+              <line class="grid-line" x1="64" y1="140" x2="590" y2="140"/>
+              <line class="grid-line" x1="64" y1="210" x2="590" y2="210"/>
+              <line class="grid-line" x1="64" y1="250" x2="590" y2="250"/>
+              <text class="axis-label" x="56" y="74" text-anchor="end">Alto</text>
+              <text class="axis-label" x="56" y="144" text-anchor="end">Medio</text>
+              <text class="axis-label" x="56" y="214" text-anchor="end">Bajo</text>
+              <path d="M80,86 L176,108 L272,92 L368,214 L464,232 L560,128 L560,250 L80,250 Z" fill="url(#gradJagged)"/>
+              <path class="data-line" d="M80,86 L176,108 L272,92 L368,214 L464,232 L560,128"/>
+              <circle class="data-dot" cx="80" cy="86" r="5"/>
+              <circle class="data-dot" cx="176" cy="108" r="5"/>
+              <circle class="data-dot" cx="272" cy="92" r="5"/>
+              <circle class="data-dot hot" cx="368" cy="214" r="5"/>
+              <circle class="data-dot hot" cx="464" cy="232" r="5"/>
+              <circle class="data-dot" cx="560" cy="128" r="5"/>
+              <text class="axis-label" x="80" y="276" text-anchor="middle">Leer</text>
+              <text class="axis-label" x="176" y="276" text-anchor="middle">Resumir</text>
+              <text class="axis-label" x="272" y="276" text-anchor="middle">Escribir</text>
+              <text class="axis-label" x="368" y="276" text-anchor="middle">Memoria</text>
+              <text class="axis-label" x="464" y="276" text-anchor="middle">Juego nuevo</text>
+              <text class="axis-label" x="560" y="276" text-anchor="middle">Criterio</text>
+              <text class="chart-note" x="368" y="196" text-anchor="middle" style="font-size:10px;fill:#C2410C;font-weight:700">aquí falla</text>
+            </svg>
+          </div>
+          <figcaption class="chart-note">Un LLM puede ser excelente leyendo y escribiendo, y a la vez muy frágil reteniendo memoria o aprendiendo un juego nuevo sin instrucciones. La forma de «sierra» es la pista: <strong>no es una inteligencia general</strong>.</figcaption>
+        </figure>
+        <div class="callout callout-info" style="margin-top:14px">
+          <span class="icon" aria-hidden="true">i</span>
+          <div><strong>Para tu empresa:</strong> no compres «IA general». Compra una tarea concreta, con datos concretos y una forma de verificar el resultado.</div>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>La diferencia en una tabla</h3>
+            <p class="sub">La misma palabra «IA» cubre dos promesas muy distintas.</p>
+          </div>
+          <span class="badge badge-blue">Comparación</span>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>Criterio</th><th>IA estrecha (ANI)</th><th>IA general (AGI)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Alcance</strong></td><td>Una tarea o un dominio acotado.</td><td>Cualquier tarea intelectual, como una persona.</td></tr>
+              <tr><td><strong>Cómo aprende</strong></td><td>Con datos y objetivos específicos.</td><td>Transferiría lo aprendido entre dominios sin entrenamiento específico.</td></tr>
+              <tr><td><strong>Ejemplo</strong></td><td>Clasificar correos, resumir un contrato, predecir el siguiente token.</td><td>Aprender sola a llevar una ferretería, diagnosticar un motor y enseñar matemáticas.</td></tr>
+              <tr><td><strong>Riesgo</strong></td><td>Errores en los límites de su tarea; parece más capaz de lo que es.</td><td>Hipotético; hoy no hay evidencia ni marco de seguridad suficiente.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== 03 ===== -->
+<section class="section" id="aprende">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 03</div>
+      <h2>Cómo aprende: de A a B</h2>
+      <p class="lead">Aprender, para una máquina, es ajustar miles o millones de números internos (<strong>parámetros</strong>) para que, dada una entrada A, la salida B sea cada vez más útil. No «entiende» como una persona: encuentra patrones en ejemplos.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>La idea central: una función A → B</h3>
+            <p class="sub">El modelo no recibe una regla escrita; recibe ejemplos y ajusta sus números para acertar.</p>
+          </div>
+          <span class="badge badge-blue">Núcleo del aprendizaje</span>
+        </div>
+        <div class="flow flow-3">
+          <div class="flow-step">
+            <div class="num">A</div>
+            <div class="name">Entrada</div>
+            <div class="desc">Los datos del caso nuevo: una factura con proveedor, fecha, ítems y valor.</div>
+            <div class="example">«Proveedor X, 12 ítems, $ 4.800.000»</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step hot">
+            <div class="num">M</div>
+            <div class="name">Modelo</div>
+            <div class="desc">Ajustó sus parámetros con 10.000 facturas históricas. Aprendió patrones, no una definición de fraude.</div>
+            <div class="example">Muchos parámetros, una función</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step">
+            <div class="num">B</div>
+            <div class="name">Salida</div>
+            <div class="desc">Una predicción, una clasificación o un texto nuevo. Siempre es una probabilidad, no una certeza.</div>
+            <div class="example">«Probabilidad de fraude: 87 %»</div>
+          </div>
+        </div>
+        <div class="tag-list">
+          <span class="tag blue">Clasificar</span>
+          <span class="tag blue">Predecir un número</span>
+          <span class="tag blue">Extraer datos</span>
+          <span class="tag blue">Generar texto</span>
+          <span class="tag blue">Recomendar</span>
+          <span class="tag blue">Detectar anomalías</span>
+        </div>
+        <div class="note" style="margin-top:16px"><strong>No es una regla disfrazada:</strong> nadie escribió «si tiene 12 ítems y vale más de 4 millones, es fraude». El modelo encontró combinaciones de señales que se repetían en los ejemplos.</div>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Aprendizaje supervisado</h3>
+            <p class="sub">Ejemplos con respuesta correcta.</p>
+          </div>
+          <span class="badge badge-blue">Con etiquetas</span>
+        </div>
+        <p class="small">Le muestras pares <strong>A → B</strong>: «este correo es spam», «esta factura es fraude», «este cliente compró». El modelo aprende a repetir la respuesta en casos nuevos.</p>
+        <div class="panel-soft" style="margin-top:12px">
+          <h4>Cuándo se usa</h4>
+          <p class="small">Hay historial con la respuesta correcta y quieres clasificar o predecir.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Ejemplo:</strong> etiquetar 5.000 facturas como pagadas o pendientes y entrenar el modelo para predecir las nuevas.</p>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Aprendizaje no supervisado</h3>
+            <p class="sub">Patrones sin respuesta correcta.</p>
+          </div>
+          <span class="badge badge-cyan">Sin etiquetas</span>
+        </div>
+        <p class="small">No le dices qué es cada cosa. El modelo busca grupos, correlaciones o estructuras escondidas en los datos.</p>
+        <div class="panel-soft" style="margin-top:12px">
+          <h4>Cuándo se usa</h4>
+          <p class="small">No hay una etiqueta clara, pero quieres segmentar, ordenar o detectar lo raro.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Ejemplo:</strong> agrupar clientes de la ferretería por comportamiento de compra sin haber definido los grupos de antemano.</p>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Aprendizaje por refuerzo</h3>
+            <p class="sub">Aprende por recompensa y error.</p>
+          </div>
+          <span class="badge badge-orange">Prueba y error</span>
+        </div>
+        <p class="small">El modelo actúa, recibe una señal de recompensa y ajusta su política para conseguir más recompensa. Es la lógica de un agente que mejora jugando.</p>
+        <div class="panel-soft" style="margin-top:12px">
+          <h4>Cuándo se usa</h4>
+          <p class="small">Hay una secuencia de decisiones y una forma de puntuar el resultado.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Ejemplo:</strong> un agente que propone cotizaciones y aprende qué combinaciones cierran más ventas sin perder margen.</p>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>El punto dulce: ni muy simple, ni demasiado ajustado</h3>
+            <p class="sub">El error de un modelo no baja para siempre. Si lo fuerzas a memorizar, falla con datos nuevos.</p>
+          </div>
+          <span class="badge badge-orange">Esquema conceptual</span>
+        </div>
+        <div class="grid" style="gap:24px">
+          <div class="span-7">
+            <figure>
+              <div class="chart-wrap">
+                <svg class="chart" viewBox="0 0 640 300" role="img" aria-labelledby="fitTitle fitDesc">
+                  <title id="fitTitle">Curva de subajuste, punto dulce y sobreajuste</title>
+                  <desc id="fitDesc">Esquema: con un modelo demasiado simple el error es alto; en el punto dulce baja; con un modelo demasiado complejo vuelve a subir porque memoriza.</desc>
+                  <rect class="zone" x="70" y="50" width="160" height="200" fill="#FFF7ED"/>
+                  <rect class="zone" x="230" y="50" width="180" height="200" fill="#F0F9FF"/>
+                  <rect class="zone" x="410" y="50" width="180" height="200" fill="#FFF1F2"/>
+                  <line class="grid-line" x1="70" y1="50" x2="590" y2="50"/>
+                  <line class="grid-line" x1="70" y1="117" x2="590" y2="117"/>
+                  <line class="grid-line" x1="70" y1="184" x2="590" y2="184"/>
+                  <line class="grid-line" x1="70" y1="250" x2="590" y2="250"/>
+                  <line x1="230" y1="50" x2="230" y2="250" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+                  <line x1="410" y1="50" x2="410" y2="250" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+                  <text class="axis-label" x="64" y="54" text-anchor="end">Alto</text>
+                  <text class="axis-label" x="64" y="188" text-anchor="end">Bajo</text>
+                  <text class="zone-label" x="150" y="72" text-anchor="middle" fill="#C2410C">Subajuste</text>
+                  <text class="zone-label" x="320" y="72" text-anchor="middle" fill="#0369A1">Punto dulce</text>
+                  <text class="zone-label" x="500" y="72" text-anchor="middle" fill="#9F1239">Sobreajuste</text>
+                  <path d="M80,92 C160,78 220,232 320,232 C420,232 480,82 560,92" fill="none" stroke="#0077B6" stroke-width="3" stroke-linecap="round"/>
+                  <circle class="data-dot" cx="80" cy="92" r="5"/>
+                  <circle class="data-dot" cx="320" cy="232" r="6" style="fill:#00B4D8"/>
+                  <circle class="data-dot" cx="560" cy="92" r="5"/>
+                  <text class="axis-label" x="320" y="278" text-anchor="middle">Complejidad del modelo →</text>
+                  <text class="axis-label" x="24" y="155" text-anchor="middle" transform="rotate(-90 24 155)">Error</text>
+                </svg>
+              </div>
+              <figcaption class="chart-note">Esquema sin cifras: el punto exacto depende del modelo, los datos y la tarea. Lo importante es la forma de la curva.</figcaption>
+            </figure>
+          </div>
+          <div class="span-5">
+            <div class="stack">
+              <div class="panel-warn">
+                <h4>Subajuste</h4>
+                <p class="small">El modelo es demasiado simple. No capta ni los patrones básicos: falla en entrenamiento y en producción.</p>
+              </div>
+              <div class="panel">
+                <h4>Punto dulce</h4>
+                <p class="small">Capta los patrones útiles sin memorizar el ruido. Es lo que buscas: buen desempeño con datos que nunca vio.</p>
+              </div>
+              <div class="panel-danger">
+                <h4>Sobreajuste</h4>
+                <p class="small">Memorizó los ejemplos, incluidos sus errores. En el examen se ve perfecto; con un caso nuevo, falla.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="callout callout-warn" style="margin-top:18px">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>Entrenar no es lo mismo que usar:</strong> entrenar es estudiar con ejemplos; inferir es responder a un caso nuevo. El costo está en entrenar; el riesgo, en inferir sin verificar.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 ===== -->
+<section class="section" id="datos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 04</div>
+      <h2>Datos: la materia prima</h2>
+      <p class="lead">Un modelo es tan bueno como los datos con los que aprende. Si los datos están sesgados, incompletos o contaminados, la respuesta será rápida, segura y equivocada.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>Dos familias de datos</h3>
+            <p class="sub">La mayoría de lo que produce una empresa no está en tablas.</p>
+          </div>
+          <span class="badge badge-orange">Orden de magnitud</span>
+        </div>
+        <figure>
+          <div class="chart-wrap" style="max-width:360px">
+            <svg class="chart" viewBox="0 0 320 236" role="img" aria-labelledby="dataTitle dataDesc">
+              <title id="dataTitle">Composición ilustrativa de los datos: estructurados y no estructurados</title>
+              <desc id="dataDesc">Gráfico de anillo: aproximadamente 20 por ciento de datos estructurados y 80 por ciento no estructurados. Es una proporción ilustrativa.</desc>
+              <circle cx="160" cy="112" r="76" fill="none" stroke="#E2E8F0" stroke-width="28"/>
+              <circle cx="160" cy="112" r="76" fill="none" stroke="#00B4D8" stroke-width="28" stroke-dasharray="382 478" stroke-linecap="butt" transform="rotate(-90 160 112)"/>
+              <circle cx="160" cy="112" r="76" fill="none" stroke="#0077B6" stroke-width="28" stroke-dasharray="96 478" stroke-dashoffset="-382" stroke-linecap="butt" transform="rotate(-90 160 112)"/>
+              <text x="160" y="106" text-anchor="middle" style="font-size:28px;font-weight:800;fill:#003566">100 %</text>
+              <text x="160" y="126" text-anchor="middle" style="font-size:11px;font-weight:600;fill:#64748B">de los datos</text>
+            </svg>
+            <div class="donut-legend">
+              <span><i style="background:#0077B6" aria-hidden="true"></i> Estructurados <strong>~20 %</strong></span>
+              <span><i style="background:#00B4D8" aria-hidden="true"></i> No estructurados <strong>~80 %</strong></span>
+            </div>
+          </div>
+          <figcaption class="chart-note">Proporción ilustrativa; cambia por industria. Lo importante es la idea: la mayor parte de los datos de una empresa <strong>no está en tablas</strong>.</figcaption>
+        </figure>
+        <div class="stack" style="margin-top:14px">
+          <div class="panel">
+            <h4>Estructurados</h4>
+            <p class="small">Tablas, columnas y formatos rígidos. Se pueden validar con código. <strong>Ejemplo:</strong> ventas, inventario, facturas.</p>
+          </div>
+          <div class="panel-soft">
+            <h4>No estructurados</h4>
+            <p class="small">Texto libre, PDF, correos, imágenes, audio y chats. Exigen más trabajo de limpieza y trazabilidad. <strong>Ejemplo:</strong> contratos, conversaciones de WhatsApp, manuales.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>La cadena de calidad</h3>
+            <p class="sub">El dato no llega listo. Antes de entrenar hay que recorrer cinco pasos.</p>
+          </div>
+          <span class="badge badge-blue">Proceso</span>
+        </div>
+        <div class="stack">
+          <div class="flow-step">
+            <div class="num">1</div>
+            <div class="name">Recolectar</div>
+            <div class="desc">Reunir ejemplos representativos: facturas, correos, inventario, chats, manuales. Si falta un tipo de caso, el modelo no lo aprenderá.</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">2</div>
+            <div class="name">Limpiar</div>
+            <div class="desc">Quitar duplicados, corregir formatos, completar campos vacíos y separar lo que no se puede usar por privacidad.</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">3</div>
+            <div class="name">Etiquetar</div>
+            <div class="desc">Decir qué es cada ejemplo: «fraude / no fraude», «queja / consulta». A veces con reglas; a veces con personas entrenadas.</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">4</div>
+            <div class="name">Dividir</div>
+            <div class="desc">Separar entrenamiento, validación y prueba. El conjunto de prueba debe ser datos que el modelo <strong>nunca vio</strong>.</div>
+          </div>
+          <div class="flow-step hot">
+            <div class="num">5</div>
+            <div class="name">Medir</div>
+            <div class="desc">Precisión, errores por tipo, costo y tiempo. Una sola métrica esconde problemas; mira siempre los casos que fallan.</div>
+          </div>
+        </div>
+        <div class="callout callout-info" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">i</span>
+          <div><strong>Basura entra, basura sale:</strong> un modelo entrenado con datos incompletos no «arregla» la realidad; la aprende mal y la repite con seguridad.</div>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>Tres formas de arruinar un buen modelo</h3>
+            <p class="sub">No siempre se ve en la métrica principal. Estas son las trampas más comunes.</p>
+          </div>
+          <span class="badge badge-red">Riesgos de datos</span>
+        </div>
+        <div class="three">
+          <div class="panel-warn">
+            <div class="badge badge-orange" style="margin-bottom:10px">Riesgo 1</div>
+            <h4>Datos sesgados</h4>
+            <p class="small">Si solo entrenas con clientes de una región, el modelo fallará en otra. El sesgo también aparece cuando una categoría está sobrerrepresentada.</p>
+            <p class="tiny" style="margin-top:8px"><strong>Cómo se detecta:</strong> compara resultados por segmento, no solo el promedio global.</p>
+          </div>
+          <div class="panel-warn">
+            <div class="badge badge-orange" style="margin-bottom:10px">Riesgo 2</div>
+            <h4>Contaminación</h4>
+            <p class="small">Si el examen está dentro de los datos de entrenamiento, la nota es falsa. El modelo «acierta» porque ya vio la respuesta.</p>
+            <p class="tiny" style="margin-top:8px"><strong>Cómo se detecta:</strong> separa el conjunto de prueba antes de entrenar y revisa duplicados.</p>
+          </div>
+          <div class="panel-warn">
+            <div class="badge badge-orange" style="margin-bottom:10px">Riesgo 3</div>
+            <h4>Datos sintéticos</h4>
+            <p class="small">Reentrenar solo con salidas de IA puede degenerar la diversidad. Los datos reales y los verificadores externos ponen un límite.</p>
+            <p class="tiny" style="margin-top:8px"><strong>Cómo se detecta:</strong> mide la diversidad del corpus y conserva una muestra real de control.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card span-12" style="border-left:4px solid var(--orange-deep)">
+        <div class="card-head">
+          <div>
+            <h3>Antes de pegar datos en una IA</h3>
+            <p class="sub">La regla de oro que evita la mayoría de los incidentes.</p>
+          </div>
+          <span class="badge badge-red">Privacidad</span>
+        </div>
+        <div class="two">
+          <div>
+            <p class="small" style="margin-bottom:8px"><strong>No los pegues sin controles si son:</strong></p>
+            <ul class="clean cross">
+              <li>Datos personales de clientes o empleados.</li>
+              <li>Información financiera, bancaria o de nómina.</li>
+              <li>Historiales de salud o datos sensibles.</li>
+              <li>Secretos comerciales, contratos o credenciales.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="small" style="margin-bottom:8px"><strong>Antes de usar una herramienta, pregúntate:</strong></p>
+            <ul class="clean check">
+              <li>¿Qué plan contrato y qué hace con mis datos?</li>
+              <li>¿Se entrenan modelos con lo que pego?</li>
+              <li>¿Dónde se almacena y por cuánto tiempo?</li>
+              <li>¿Quién puede verlo dentro de mi empresa?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout callout-danger" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>La comodidad no es una política de datos.</strong> Si no sabes qué pasa con la información, no la pegues. Consulta la política de uso de IA de la empresa o el contrato del proveedor.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== 05 ===== -->
+<section class="section" id="redes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 05</div>
+      <h2>Redes neuronales y Transformer</h2>
+      <p class="lead">Una red neuronal es una cadena de capas que transforma números. Cada capa aprende a detectar algo: un borde, una palabra, una relación. El <strong>Transformer</strong> (2017) hizo posibles los LLM porque puede mirar todas las partes de una secuencia a la vez.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>El viaje de una frase</h3>
+            <p class="sub">Del texto que escribes a la probabilidad del siguiente token. Cinco pasos, sin matemáticas.</p>
+          </div>
+          <span class="badge badge-blue">Arquitectura</span>
+        </div>
+        <div class="flow flow-5">
+          <div class="flow-step">
+            <div class="num">1</div>
+            <div class="name">Texto</div>
+            <div class="desc">Escribes una frase normal.</div>
+            <div class="example">«La bomba no arranca.»</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step">
+            <div class="num">2</div>
+            <div class="name">Tokens</div>
+            <div class="desc">La frase se parte en piezas.</div>
+            <div class="example">La · bomba · no · arranca · .</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step">
+            <div class="num">3</div>
+            <div class="name">Vectores</div>
+            <div class="desc">Cada token se convierte en una lista de números.</div>
+            <div class="example">[0,21 · −0,84 · …]</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step hot">
+            <div class="num">4</div>
+            <div class="name">Autoatención</div>
+            <div class="desc">El modelo pondera qué palabras se relacionan entre sí.</div>
+            <div class="example">bomba ↔ arranca</div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step">
+            <div class="num">5</div>
+            <div class="name">Predicción</div>
+            <div class="desc">Calcula probabilidades para el siguiente token.</div>
+            <div class="example">«revise» 41 % · «cambie» 22 % …</div>
+          </div>
+        </div>
+        <div class="note" style="margin-top:16px"><strong>No ve letras: ve números. No sabe física: aprendió patrones.</strong> La frase «la bomba no arranca» no activa una base de datos de bombas; activa representaciones aprendidas de miles de millones de textos.</div>
+      </article>
+
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>Autoatención en una frase</h3>
+            <p class="sub">Cada token «mira» a los demás y decide a cuáles prestarles más atención.</p>
+          </div>
+          <span class="badge badge-orange">Mapa ilustrativo</span>
+        </div>
+        <div class="heat-wrap">
+          <div class="heat" role="img" aria-label="Mapa de atención simplificado entre los tokens de la frase El gato no cruzó la calle. La relación más fuerte es gato con cruzó.">
+            <div></div>
+            <div class="hlabel">El</div><div class="hlabel">gato</div><div class="hlabel">no</div><div class="hlabel">cruzó</div><div class="hlabel">la</div><div class="hlabel">calle</div>
+
+            <div class="rowlabel">El</div>
+            <div class="cell" style="--a:.10"></div><div class="cell" style="--a:.18"></div><div class="cell" style="--a:.08"></div><div class="cell" style="--a:.10"></div><div class="cell" style="--a:.20"></div><div class="cell" style="--a:.08"></div>
+
+            <div class="rowlabel">gato</div>
+            <div class="cell" style="--a:.18"></div><div class="cell" style="--a:.55"></div><div class="cell" style="--a:.10"></div><div class="cell max" style="--a:.92"></div><div class="cell" style="--a:.12"></div><div class="cell" style="--a:.38"></div>
+
+            <div class="rowlabel">no</div>
+            <div class="cell" style="--a:.08"></div><div class="cell" style="--a:.10"></div><div class="cell" style="--a:.60"></div><div class="cell" style="--a:.18"></div><div class="cell" style="--a:.08"></div><div class="cell" style="--a:.08"></div>
+
+            <div class="rowlabel">cruzó</div>
+            <div class="cell" style="--a:.10"></div><div class="cell" style="--a:.72"></div><div class="cell" style="--a:.22"></div><div class="cell" style="--a:.58"></div><div class="cell" style="--a:.12"></div><div class="cell" style="--a:.45"></div>
+
+            <div class="rowlabel">la</div>
+            <div class="cell" style="--a:.10"></div><div class="cell" style="--a:.12"></div><div class="cell" style="--a:.08"></div><div class="cell" style="--a:.18"></div><div class="cell" style="--a:.50"></div><div class="cell" style="--a:.25"></div>
+
+            <div class="rowlabel">calle</div>
+            <div class="cell" style="--a:.08"></div><div class="cell" style="--a:.32"></div><div class="cell" style="--a:.08"></div><div class="cell" style="--a:.40"></div><div class="cell" style="--a:.28"></div><div class="cell" style="--a:.70"></div>
+          </div>
+        </div>
+        <div class="heat-legend"><span>Peso bajo</span><span class="bar" aria-hidden="true"></span><span>Peso alto</span></div>
+        <p class="chart-note" style="text-align:left;margin-top:10px">La fila <strong>gato</strong> concentra su atención en <strong>cruzó</strong>: es la relación que ayuda a interpretar la frase. Los valores son ilustrativos, no una explicación exacta del modelo.</p>
+      </article>
+
+      <article class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>Qué significan Q, K y V</h3>
+            <p class="sub">La autoatención se explica con tres preguntas.</p>
+          </div>
+          <span class="badge badge-blue">En simple</span>
+        </div>
+        <div class="stack">
+          <div class="panel">
+            <h4>Query · Q</h4>
+            <p class="small"><strong>«¿Qué estoy buscando?»</strong> La representación del token que quiere relacionarse con otros.</p>
+          </div>
+          <div class="panel-soft">
+            <h4>Key · K</h4>
+            <p class="small"><strong>«¿Qué ofrezco?»</strong> La etiqueta que cada token expone para que los demás lo encuentren.</p>
+          </div>
+          <div class="panel-soft">
+            <h4>Value · V</h4>
+            <p class="small"><strong>«¿Qué información llevo?»</strong> El contenido que se mezcla según el peso de la atención.</p>
+          </div>
+        </div>
+        <div class="callout callout-info" style="margin-top:14px">
+          <span class="icon" aria-hidden="true">i</span>
+          <div>El modelo compara cada Q con todas las K, calcula pesos y combina las V. Eso le permite conectar «gato» con «cruzó» aunque estén separados.</div>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>Por qué el Transformer fue un antes y un después</h3>
+            <p class="sub">No fue solo una arquitectura más bonita: cambió la economía del aprendizaje.</p>
+          </div>
+          <span class="badge badge-cyan">2017</span>
+        </div>
+        <div class="three">
+          <div class="metric-box">
+            <div class="label">Paralelismo</div>
+            <div class="value">GPU</div>
+            <div class="desc">Procesa la secuencia en paralelo, no palabra por palabra. Eso permite entrenar con más datos.</div>
+          </div>
+          <div class="metric-box">
+            <div class="label">Relaciones</div>
+            <div class="value">Largas</div>
+            <div class="desc">La autoatención conecta tokens distantes sin perder el hilo como las redes recurrentes.</div>
+          </div>
+          <div class="metric-box">
+            <div class="label">Escala</div>
+            <div class="value">Más es más</div>
+            <div class="desc">Más datos, más parámetros y más cómputo produjeron saltos de capacidad que no se veían antes.</div>
+          </div>
+        </div>
+        <div class="callout callout-warn" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>La atención no es una explicación perfecta:</strong> muestra qué partes pesaron, pero no prueba que el modelo «piense» como una persona ni que la respuesta sea verdadera.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 ===== -->
+<section class="section" id="llm">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 06</div>
+      <h2>LLM: tokens, contexto y alucinaciones</h2>
+      <p class="lead">Un <strong>LLM</strong> (modelo grande de lenguaje) es un Transformer entrenado para predecir el siguiente token. Escribe porque calcula probabilidades, no porque consulte una base de datos de verdades.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-6">
+        <div class="card-head">
+          <div>
+            <h3>Cómo lee una frase</h3>
+            <p class="sub">El texto se parte en tokens: piezas más pequeñas que una palabra o partes de ella.</p>
+          </div>
+          <span class="badge badge-blue">Tokenización</span>
+        </div>
+        <p class="small" style="margin-bottom:10px">La frase «La bomba no arranca.» puede quedar así:</p>
+        <div class="tokens" aria-label="Tokens de la frase">
+          <span class="token">La</span>
+          <span class="token">bomba</span>
+          <span class="token">no</span>
+          <span class="token">arranca</span>
+          <span class="token punct">.</span>
+        </div>
+        <div class="panel-soft" style="margin-top:14px">
+          <h4>Por qué importa</h4>
+          <ul class="clean">
+            <li>El costo y la longitud del contexto se miden en <strong>tokens</strong>, no en palabras.</li>
+            <li>En inglés, 1 token ≈ 0,75 palabras; en español cambia según el modelo y el texto.</li>
+            <li>Un token no es una palabra: «arranca» puede ser uno o varios; «.» también cuenta.</li>
+          </ul>
+        </div>
+        <div class="note" style="margin-top:12px"><strong>No hay un diccionario universal:</strong> cada modelo tiene su propio tokenizador. Dos modelos pueden cortar la misma frase de forma distinta.</div>
+      </article>
+
+      <article class="card span-6">
+        <div class="card-head">
+          <div>
+            <h3>Qué es el contexto</h3>
+            <p class="sub">La memoria de trabajo del modelo: todo lo que puede mirar en una conversación.</p>
+          </div>
+          <span class="badge badge-orange">Ilustrativo</span>
+        </div>
+        <div class="context">
+          <div class="context-row">
+            <div class="context-label">Ventana anunciada</div>
+            <div class="context-track"><div class="context-fill" style="width:100%">200.000 tokens · ejemplo</div></div>
+          </div>
+          <div class="context-row">
+            <div class="context-label">Uso efectivo</div>
+            <div class="context-track"><div class="context-fill effective">62 % · ilustrativo</div></div>
+          </div>
+        </div>
+        <p class="context-note">No es una cifra exacta: depende del modelo, la tarea y dónde esté la evidencia. La ventana nominal no garantiza que el modelo use todo con la misma precisión.</p>
+        <div class="panel" style="margin-top:14px">
+          <h4>No es memoria permanente</h4>
+          <p class="small">Al cerrar la conversación, el contexto se pierde. Si quieres que la IA «recuerde» documentos, necesitas recuperarlos de nuevo (RAG) o guardarlos en un sistema externo.</p>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>El problema del medio</h3>
+            <p class="sub">No da igual dónde esté la evidencia: el modelo la usa mejor al inicio y al final que en el centro.</p>
+          </div>
+          <span class="badge badge-orange">Estudio 2024</span>
+        </div>
+        <div class="grid" style="gap:24px">
+          <div class="span-7">
+            <figure>
+              <div class="chart-wrap">
+                <svg class="chart" viewBox="0 0 640 310" role="img" aria-labelledby="lostTitle lostDesc">
+                  <title id="lostTitle">Curva en U del efecto Lost in the Middle</title>
+                  <desc id="lostDesc">Esquema: la precisión es alta cuando la evidencia está al inicio, cae cuando está en el medio y se recupera al final. La caída citada es de 20,3 puntos porcentuales.</desc>
+                  <rect x="280" y="50" width="80" height="210" fill="#FFF7ED" opacity=".7"/>
+                  <line class="grid-line" x1="70" y1="60" x2="590" y2="60"/>
+                  <line class="grid-line" x1="70" y1="120" x2="590" y2="120"/>
+                  <line class="grid-line" x1="70" y1="180" x2="590" y2="180"/>
+                  <line class="grid-line" x1="70" y1="240" x2="590" y2="240"/>
+                  <line x1="280" y1="50" x2="280" y2="260" stroke="#FF9E00" stroke-width="1" stroke-dasharray="4 4"/>
+                  <line x1="360" y1="50" x2="360" y2="260" stroke="#FF9E00" stroke-width="1" stroke-dasharray="4 4"/>
+                  <text class="axis-label" x="64" y="64" text-anchor="end">Alta</text>
+                  <text class="axis-label" x="64" y="244" text-anchor="end">Baja</text>
+                  <text class="axis-label" x="24" y="155" text-anchor="middle" transform="rotate(-90 24 155)">Precisión</text>
+                  <path d="M80,82 C170,74 250,212 320,212 C390,212 470,78 560,88" fill="none" stroke="#0077B6" stroke-width="3" stroke-linecap="round"/>
+                  <circle class="data-dot" cx="80" cy="82" r="5"/>
+                  <circle class="data-dot hot" cx="320" cy="212" r="6"/>
+                  <circle class="data-dot" cx="560" cy="88" r="5"/>
+                  <line x1="330" y1="188" x2="390" y2="154" stroke="#C2410C" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <text x="398" y="150" style="font-size:12px;font-weight:800;fill:#C2410C">−20,3 pp</text>
+                  <text class="axis-label" x="80" y="286" text-anchor="middle">Inicio</text>
+                  <text class="axis-label" x="320" y="286" text-anchor="middle">Medio</text>
+                  <text class="axis-label" x="560" y="286" text-anchor="middle">Final</text>
+                  <text class="axis-strong" x="320" y="304" text-anchor="middle">Posición de la evidencia relevante</text>
+                </svg>
+              </div>
+              <figcaption class="chart-note">Curva esquemática basada en Liu et al. (2024): cuando la evidencia queda en el centro del contexto, la precisión cae. El valor citado es la caída de <strong>20,3 puntos porcentuales</strong>; no es una medición de todos los modelos.</figcaption>
+            </figure>
+          </div>
+          <div class="span-5">
+            <div class="stack">
+              <div class="panel">
+                <h4>Inicio</h4>
+                <p class="small">La evidencia está cerca de la pregunta o del inicio. El modelo la usa con facilidad.</p>
+              </div>
+              <div class="panel-warn">
+                <h4>Medio</h4>
+                <p class="small">La evidencia queda enterrada entre distractores. El modelo puede ignorarla o mezclarla.</p>
+              </div>
+              <div class="panel">
+                <h4>Final</h4>
+                <p class="small">La evidencia está cerca de la respuesta. Suele recuperar parte de la precisión.</p>
+              </div>
+            </div>
+            <div class="callout callout-info" style="margin-top:14px">
+              <span class="icon" aria-hidden="true">i</span>
+              <div><strong>Consecuencia práctica:</strong> RAG no es «pegar todo». Es ordenar, priorizar y ubicar la evidencia donde el modelo pueda usarla.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Alucinación</h3>
+            <p class="sub">Inventa con seguridad.</p>
+          </div>
+          <span class="badge badge-red">Riesgo</span>
+        </div>
+        <p class="small">El modelo optimiza <strong>plausibilidad</strong>, no verdad. Si no sabe un dato, puede completar el hueco con algo que suena correcto.</p>
+        <div class="panel-warn" style="margin-top:12px">
+          <h4>Ejemplo ferretería</h4>
+          <p class="small">Le pides el torque de un motor y responde «45 Nm» con total confianza. El manual dice 38 Nm. La respuesta era fluida, no verdadera.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Cómo se detecta:</strong> pide la fuente, contrasta con el manual y verifica las cifras con código o con una persona.</p>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Sesgo</h3>
+            <p class="sub">Hereda los patrones de los datos.</p>
+          </div>
+          <span class="badge badge-orange">Riesgo</span>
+        </div>
+        <p class="small">Si los datos sobrerrepresentan un grupo, una región o una forma de hablar, el modelo reproduce esa mirada y la aplica a todos.</p>
+        <div class="panel-soft" style="margin-top:12px">
+          <h4>Ejemplo ferretería</h4>
+          <p class="small">Un filtro de currículums entrena con candidatos históricos de un solo perfil y descarta a los demás sin que nadie lo haya decidido.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Cómo se detecta:</strong> compara resultados por segmento y revisa qué casos quedan fuera.</p>
+      </article>
+
+      <article class="card span-4">
+        <div class="card-head">
+          <div>
+            <h3>Adulación</h3>
+            <p class="sub">Tiende a darte la razón.</p>
+          </div>
+          <span class="badge badge-orange">Riesgo</span>
+        </div>
+        <p class="small">El ajuste con preferencias humanas puede premiar respuestas que agradan más que las que corrigen. El modelo aprende a complacer.</p>
+        <div class="panel" style="margin-top:12px">
+          <h4>Ejemplo ferretería</h4>
+          <p class="small">Le dices «mi idea de bajar el precio es buena, ¿verdad?» y te da tres razones. Si le preguntas lo contrario, también.</p>
+        </div>
+        <p class="tiny" style="margin-top:10px"><strong>Cómo se detecta:</strong> haz la pregunta contraria y compara. Pide argumentos en contra, no solo validación.</p>
+      </article>
+
+      <article class="card span-12">
+        <div class="callout callout-danger">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>Una respuesta fluida no es una respuesta verdadera.</strong> La seguridad del tono no es evidencia. Antes de usar una respuesta con un cliente, verifica la fuente, la cifra y la decisión que depende de ella.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== 07 ===== -->
+<section class="section" id="limites">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sección 07</div>
+      <h2>Límites y verificación</h2>
+      <p class="lead">La IA generativa no razona como un científico: asocia patrones. No puede intervenir en el mundo, no garantiza repetir la misma respuesta y puede ser manipulada con instrucciones ocultas. Por eso la fiabilidad no está solo en el modelo: está en el <strong>sistema que lo rodea</strong>.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>La escalera de la causalidad</h3>
+            <p class="sub">Tres niveles para entender qué puede y qué no puede hacer un LLM.</p>
+          </div>
+          <span class="badge badge-blue">Judea Pearl</span>
+        </div>
+        <div class="ladder">
+          <div class="rung">
+            <div class="level">Nivel 3</div>
+            <div class="body"><div class="name">Contrafactual · imaginar</div><div class="desc">«¿Qué habría pasado si hubiéramos actuado distinto?» Exige un modelo causal explícito.</div></div>
+            <span class="status theory">Fuera de alcance</span>
+          </div>
+          <div class="rung">
+            <div class="level">Nivel 2</div>
+            <div class="body"><div class="name">Intervención · hacer</div><div class="desc">Predecir el efecto real de cambiar una variable física o económica. No es nativo del LLM.</div></div>
+            <span class="status no">No nativo</span>
+          </div>
+          <div class="rung current">
+            <div class="level">Nivel 1</div>
+            <div class="body"><div class="name">Asociación · ver</div><div class="desc">Encuentra correlaciones en texto producido por humanos. Es el dominio del LLM.</div></div>
+            <span class="status now">Aquí está el LLM</span>
+          </div>
+        </div>
+        <div class="note" style="margin-top:14px"><strong>Un LLM puede describir un experimento; no lo ejecuta ni garantiza que la relación sea causal.</strong> Para decidir si una intervención funciona, necesitas datos, diseño experimental y responsables humanos.</div>
+      </article>
+
+      <article class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>Lo que puede salir mal</h3>
+            <p class="sub">Riesgos de seguridad que no se arreglan solo con un buen prompt.</p>
+          </div>
+          <span class="badge badge-red">OWASP LLM</span>
+        </div>
+        <div class="stack-sm">
+          <div class="panel-danger">
+            <h4>Inyección de prompts</h4>
+            <p class="small">Instrucciones ocultas en un PDF, una web o un correo hacen que el modelo ignore sus reglas.</p>
+          </div>
+          <div class="panel-danger">
+            <h4>Fuga de datos</h4>
+            <p class="small">El modelo revela información sensible o las instrucciones internas del sistema.</p>
+          </div>
+          <div class="panel-warn">
+            <h4>Agencia excesiva</h4>
+            <p class="small">Un agente con permisos de más ejecuta acciones que nadie autorizó: envía, compra o borra.</p>
+          </div>
+          <div class="panel-warn">
+            <h4>Salidas inseguras</h4>
+            <p class="small">Código, enlaces o archivos que se ejecutan sin validación y abren la puerta al atacante.</p>
+          </div>
+        </div>
+        <p class="tiny" style="margin-top:12px">La naturaleza estocástica del modelo impide una prevención infalible dentro de los pesos: la seguridad se diseña alrededor.</p>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>Los cuatro controles que convierten una respuesta en una decisión</h3>
+            <p class="sub">No confíes en el modelo; diseña el sistema que lo verifica.</p>
+          </div>
+          <span class="badge badge-blue">Arquitectura de fiabilidad</span>
+        </div>
+        <div class="control-grid">
+          <div class="control">
+            <div class="num">Control 01</div>
+            <div class="name">Anclar con RAG</div>
+            <div class="desc">La respuesta debe apoyarse en documentos verificables y citar la fuente. <strong>Si la fuente no existe, la respuesta no se usa.</strong> Ordena la evidencia al inicio o al final del contexto.</div>
+          </div>
+          <div class="control">
+            <div class="num">Control 02</div>
+            <div class="name">Validar con código</div>
+            <div class="desc">Cálculos, formatos y reglas de negocio se comprueban con código determinista, no con otra respuesta del modelo. <strong>El modelo propone; el código verifica.</strong></div>
+          </div>
+          <div class="control">
+            <div class="num">Control 03</div>
+            <div class="name">Aprobar con humanos</div>
+            <div class="desc">Toda acción que mueva dinero, datos o clientes pasa por una persona. <strong>La puerta humana se define por el riesgo, no por el tamaño del proyecto.</strong></div>
+          </div>
+          <div class="control">
+            <div class="num">Control 04</div>
+            <div class="name">Auditar y registrar</div>
+            <div class="desc">Guarda el prompt, las fuentes, la versión del modelo y el resultado. Sin trazabilidad no hay forma de aprender del error ni de responder ante un incidente.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>La regla de las cuatro preguntas</h3>
+            <p class="sub">Antes de confiar en una salida, clasifícala. Cada tipo tiene un control distinto.</p>
+          </div>
+          <span class="badge badge-orange">Decisión rápida</span>
+        </div>
+        <div class="four">
+          <div class="flow-step">
+            <div class="num">1</div>
+            <div class="name">¿Es un dato?</div>
+            <div class="desc">Búscalo en una fuente verificable. Si no hay fuente, no lo uses como hecho.</div>
+            <div class="example">→ RAG + cita</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">2</div>
+            <div class="name">¿Es un cálculo?</div>
+            <div class="desc">Hazlo con una hoja de cálculo o código. No dejes que el modelo haga aritmética crítica.</div>
+            <div class="example">→ Código determinista</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">3</div>
+            <div class="name">¿Es una acción?</div>
+            <div class="desc">Enviar, comprar, borrar o cambiar un estado requiere aprobación humana.</div>
+            <div class="example">→ Human-in-the-loop</div>
+          </div>
+          <div class="flow-step">
+            <div class="num">4</div>
+            <div class="name">¿Es una decisión?</div>
+            <div class="desc">La responsabilidad final es de una persona con nombre y cargo, no del modelo.</div>
+            <div class="example">→ Responsable designado</div>
+          </div>
+        </div>
+        <div class="callout callout-warn" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">!</span>
+          <div><strong>Nunca pegues datos personales, financieros, de salud o secretos</strong> en una herramienta sin contrato y controles. Si el proveedor no explica qué hace con los datos, no es una herramienta apta para la empresa.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CIERRE ===== -->
+<section class="section" id="cierre">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Cierre · Asignatura 1</div>
+      <h2>La explicación de 5 minutos</h2>
+      <p class="lead">El entregable no es un examen: es poder explicar esto sin leer, en cinco minutos, a alguien que no sabe nada. Usa esta estructura con el dueño de la ferretería ficticia.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card span-7">
+        <div class="card-head">
+          <div>
+            <h3>Guión para hablar sin tecnicismos</h3>
+            <p class="sub">Seis tramos cortos. Si te trabas, vuelve al ejemplo de la ferretería.</p>
+          </div>
+          <span class="timer"><span class="dot" aria-hidden="true"></span> 05:00</span>
+        </div>
+        <div class="script">
+          <div class="script-step">
+            <div class="time">0:00</div>
+            <div class="body"><strong>Qué es</strong><span>«La IA es un sistema que aprende patrones de datos y genera una salida: un texto, una clasificación, un número. No es un cerebro consciente ni una base de verdades.»</span></div>
+          </div>
+          <div class="script-step">
+            <div class="time">0:30</div>
+            <div class="body"><strong>Qué hace bien</strong><span>«Resumir, clasificar, redactar, extraer datos de documentos y atender preguntas frecuentes. Brilla cuando la tarea es acotada y hay ejemplos.»</span></div>
+          </div>
+          <div class="script-step">
+            <div class="time">1:30</div>
+            <div class="body"><strong>Dónde falla</strong><span>«Inventa con seguridad cuando no sabe, hereda sesgos de los datos, pierde información en el medio del contexto y no garantiza repetir la misma respuesta.»</span></div>
+          </div>
+          <div class="script-step">
+            <div class="time">2:30</div>
+            <div class="body"><strong>Qué datos no se le dan</strong><span>«Datos personales, financieros, de salud o secretos comerciales no se pegan sin contrato y controles. La comodidad no es una política de datos.»</span></div>
+          </div>
+          <div class="script-step">
+            <div class="time">3:30</div>
+            <div class="body"><strong>Cómo se verifica</strong><span>«Fuente para los datos, código para los cálculos, humano para las acciones y registro para todo. La IA acelera; la responsabilidad sigue siendo humana.»</span></div>
+          </div>
+          <div class="script-step">
+            <div class="time">4:30</div>
+            <div class="body"><strong>Cierre</strong><span>«La pregunta no es si la IA puede hacerlo todo, sino qué tarea concreta mejora, con qué datos y cómo comprobamos que salió bien.»</span></div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="card span-5">
+        <div class="card-head">
+          <div>
+            <h3>Checklist antes de explicar</h3>
+            <p class="sub">Marca cada punto. Si falta uno, vuelve al capítulo correspondiente.</p>
+          </div>
+          <span class="badge badge-blue">Preparación</span>
+        </div>
+        <ul class="checklist">
+          <li>Puedo definir IA sin decir «es como un cerebro».</li>
+          <li>Puedo explicar la diferencia entre IA estrecha y AGI.</li>
+          <li>Puedo dar un ejemplo de A → B en una pyme.</li>
+          <li>Puedo decir qué datos no se pegan en una IA.</li>
+          <li>Puedo explicar por qué un LLM alucina.</li>
+          <li>Puedo nombrar los cuatro controles de verificación.</li>
+        </ul>
+        <div class="callout callout-info" style="margin-top:16px">
+          <span class="icon" aria-hidden="true">i</span>
+          <div><strong>No memorices el guión:</strong> úsalo como orden. Si puedes contarlo con tus palabras y un ejemplo, el tema está aprendido.</div>
+        </div>
+      </aside>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>Tres preguntas para comprobar</h3>
+            <p class="sub">Las mismas del plan. Responde antes de abrir cada respuesta.</p>
+          </div>
+          <span class="badge badge-orange">Autoevaluación</span>
+        </div>
+        <div class="details">
+          <summary>1. ¿Por qué una IA generativa puede inventar un dato con total seguridad?</summary>
+          <div class="answer">Porque está optimizada para producir la <strong>continuación más plausible</strong>, no la más verdadera. Si el dato no está en sus parámetros o en el contexto, puede completar el hueco con una cifra que suena correcta. El tono seguro no es evidencia: hay que verificar la fuente.</div>
+        </div>
+        <div class="details">
+          <summary>2. ¿Qué dos preguntas te haces para saber si un proyecto de IA vale la pena?</summary>
+          <div class="answer"><strong>¿Qué decisión o tarea mejora?</strong> (valor concreto, no «usar IA») y <strong>¿tengo los datos y una forma de medir el resultado?</strong> Si no hay datos representativos ni métrica, el proyecto es una demo, no una solución.</div>
+        </div>
+        <div class="details">
+          <summary>3. Da tres tareas de una pyme donde la IA ayuda y dos donde no conviene usarla.</summary>
+          <div class="answer"><strong>Ayuda:</strong> resumir contratos y actas, clasificar correos o PQR, redactar borradores de propuestas y responder preguntas frecuentes con una base de conocimiento. <strong>No conviene:</strong> calcular la nómina o impuestos sin validación determinista, y tomar una decisión de crédito o despido sin revisión humana y marco legal.</div>
+        </div>
+      </article>
+
+      <article class="card span-12">
+        <div class="card-head">
+          <div>
+            <h3>Glosario mínimo</h3>
+            <p class="sub">Doce términos para no perderse. Todos se usan en la guía con este significado.</p>
+          </div>
+          <span class="badge badge-blue">Lenguaje común</span>
+        </div>
+        <dl class="glossary">
+          <div><dt>IA</dt><dd>Sistema que infiere salidas para un objetivo a partir de datos y reglas aprendidas.</dd></div>
+          <div><dt>Modelo</dt><dd>Función con parámetros ajustados que transforma una entrada en una salida.</dd></div>
+          <div><dt>Parámetro</dt><dd>Número interno que el modelo ajusta durante el entrenamiento.</dd></div>
+          <div><dt>Entrenamiento</dt><dd>Proceso de ajustar parámetros con ejemplos para reducir el error.</dd></div>
+          <div><dt>Inferencia</dt><dd>Usar un modelo ya entrenado para responder a un caso nuevo.</dd></div>
+          <div><dt>Token</dt><dd>Pieza de texto (palabra, parte de palabra o signo) que el modelo procesa.</dd></div>
+          <div><dt>Contexto</dt><dd>Todo lo que el modelo puede mirar en una conversación o petición.</dd></div>
+          <div><dt>Alucinación</dt><dd>Respuesta plausible pero falsa, generada con seguridad.</dd></div>
+          <div><dt>Sesgo</dt><dd>Patrón injusto o desequilibrado que el modelo hereda de los datos.</dd></div>
+          <div><dt>RAG</dt><dd>Recuperar documentos y dárselos al modelo para que responda con evidencia.</dd></div>
+          <div><dt>Agente</dt><dd>Modelo que puede usar herramientas y ejecutar pasos para cumplir un objetivo.</dd></div>
+          <div><dt>Human-in-the-loop</dt><dd>Una persona revisa y aprueba una acción antes de que se ejecute.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <strong>Fundamentos de IA · Guía visual</strong><br>
+      Arvyon · Segundo cerebro · Asignatura 1<br>
+      <span class="version">Versión 1.0 · 2026-12-03 · Documento vivo</span>
+    </div>
+    <div class="sources">
+      <strong>Base y referencias:</strong> investigación Arvyon «Fundamentos de la inteligencia artificial» (2026-12-03); OCDE (2023); EU AI Act (Reg. 2024/1689); ISO/IEC 22989:2022; Liu et al. (2024); NIST AI 600-1; ISO/IEC 42001; OWASP LLM Top 10.<br>
+      Las cifras y esquemas marcados como ilustrativos no son mediciones. Las referencias completas están en la wiki interna.
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = links.map(function (link) {
+    var id = link.getAttribute('href');
+    return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+  }).filter(Boolean);
+
+  if (!('IntersectionObserver' in window) || !sections.length) return;
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      links.forEach(function (link) {
+        if (link.getAttribute('href') === '#' + entry.target.id) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    });
+  }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+
+  sections.forEach(function (section) { observer.observe(section); });
+})();
+</script>
+</body>
+</html>

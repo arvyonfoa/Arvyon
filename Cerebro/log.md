@@ -272,4 +272,32 @@
 - Verificación: `revisar_pdf.py` confirma 50 páginas y ninguna vacía; revisión visual página por página, con corrección de una referencia interna y un desborde en la p. 29. `revisar_wiki.py`: 0 errores, 0 avisos. `mapa.py`: 0 problemas.
 - El contador de temas sigue en **0/73**: el libro es material de estudio, no la evidencia de cierre. La asignatura 1 se cierra cuando el fundador grabe la explicación de 5 minutos, la transcriba en `raw/cursos/` y responda las 3 preguntas del plan.
 
+## [2026-12-04] schema | Guía visual y skill de infografía
+- Páginas tocadas: — (entregables y herramienta)
+- Entregables: `Cerebro/salidas/2026-12-03-guia-visual-fundamentos-ia.html` (guía visual de referencia en un solo HTML) y `.agents/skills/guia-infografia/` (skill con tokens, componentes y patrones de infografía), con puntero en `.claude/skills/guia-infografia/`.
+- La skill documenta la paleta azul/cian/naranja, las tipografías, la portada, las tarjetas, los diagramas y el flujo HTML→PDF; se apoya en `pdf-moderno`.
+- Verificación: `mapa.py` reconoce la nueva skill y no reporta problemas; `revisar_wiki.py`: 117 páginas, 0 errores, 0 avisos.
+
+## [2026-12-04] study | Versión mejorada del libro: temas 1–3
+- Páginas tocadas: — (entregable en `salidas/`; se apoya en [[fundamentos-llm]], [[curriculo]] y [[guia-etapa-1|Guía del nivel principiante]])
+- Entregable: `Cerebro/salidas/2026-12-04-libro-fundamentos-ia-version-mejorada/temas-1-3.pdf` (19 páginas, A4) y su `.html`; incluye portada, índice, antes de empezar y los temas 1–3. Se añaden `estilo.css`, las fuentes locales y `muestra-sistema.pdf` (4 páginas) como sistema visual reutilizable.
+- El texto se conserva palabra por palabra: 0 diferencias de texto y 0 de etiquetas SVG entre las páginas 1–19 y el original. La portada y el índice se rediseñaron; el índice mantiene la paginación del libro de 50 páginas.
+- Diseño: A4, paleta azul/cian/naranja, Inter + JetBrains Mono locales, tarjetas, cajas, tablas, diagramas SVG recoloreados y modo `.dense` en las páginas 5, 8, 14, 17 y 19.
+- Verificación: `revisar_pdf.py` confirma 19 páginas A4 sin páginas vacías; revisión visual de las 19 páginas; sin desbordes de SVG ni de página.
+- Pendiente: convertir los temas 4–7 y unir el libro completo con portada e índice paginados; el PDF final se llamará `Fundamentos de IA – Versión mejorada.pdf`.
+
+## [2026-12-04] study | Libro completo «Fundamentos de IA – Versión mejorada»
+- Páginas tocadas: — (entregable en `salidas/`; se apoya en [[fundamentos-llm]], [[curriculo]] y [[guia-etapa-1|Guía del nivel principiante]])
+- Entregable final: `Cerebro/salidas/2026-12-04-libro-fundamentos-ia-version-mejorada/Fundamentos de IA – Versión mejorada.pdf` (50 páginas, A4, 6,3 MB) y su `.html` fuente. Une portada, antes de empezar, índice, los 7 temas y el cierre de la asignatura.
+- Texto intacto: 0 diferencias de texto y 0 de etiquetas SVG entre las 50 páginas y el original. La contraportada verde se pasa al sistema azul (solo color y tipografía); no se toca ninguna palabra.
+- Diseño: sistema visual completo (A4, paleta azul/cian/naranja, Inter + JetBrains Mono locales, tarjetas, callouts, tablas y SVG recoloreados). Modo `.dense` en las páginas 5, 8, 14, 17, 19, 24, 29, 45 y 48; corregidos los textos SVG que se salían del lienzo en las páginas 3, 13, 29 y 44.
+- Verificación: 50 páginas A4 (594,96 × 841,92 pt), sin páginas vacías ni desbordes; revisión visual de las 50 páginas. `revisar_wiki.py` y `mapa.py` sin errores.
+- El contador de temas sigue en **0/73**: el libro es material de estudio; la asignatura 1 se cierra con la explicación de 5 minutos y las 3 preguntas.
+
+## [2026-12-05] schema | El estilo de los PDF de Arvyon queda fijado
+- Páginas tocadas: — (herramienta y entregables)
+- Regla del fundador: **todo PDF que pida se hace con el sistema visual de Arvyon** del libro «Fundamentos de IA – Versión mejorada» (A4, azul/cian/naranja, Inter + JetBrains Mono, tarjetas blancas, diagramas SVG), salvo que pida explícitamente otro estilo.
+- La skill `pdf-moderno` incorpora `estilo-arvyon.css` y `fuentes/`; `plantilla.html` pasa a ser una base A4 de dos páginas con ese sistema. Se actualizan el flujo, las reglas de diseño, la tabla de archivos, la ubicación de entregables y el checklist.
+- Verificación: la plantilla renderiza 2 páginas A4 (594,96 × 841,92 pt) sin desbordes ni texto cortado; `revisar_wiki.py`: 117 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+
 
