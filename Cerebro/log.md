@@ -294,4 +294,10 @@
 - Verificación: 50 páginas A4 (594,96 × 841,92 pt), sin páginas vacías ni desbordes; revisión visual de las 50 páginas. `revisar_wiki.py` y `mapa.py` sin errores.
 - El contador de temas sigue en **0/73**: el libro es material de estudio; la asignatura 1 se cierra con la explicación de 5 minutos y las 3 preguntas.
 
+## [2026-12-05] schema | El estilo de los PDF de Arvyon queda fijado
+- Páginas tocadas: — (herramienta y entregables)
+- Regla del fundador: **todo PDF que pida se hace con el sistema visual de Arvyon** del libro «Fundamentos de IA – Versión mejorada» (A4, azul/cian/naranja, Inter + JetBrains Mono, tarjetas blancas, diagramas SVG), salvo que pida explícitamente otro estilo.
+- La skill `pdf-moderno` incorpora `estilo-arvyon.css` y `fuentes/`; `plantilla.html` pasa a ser una base A4 de dos páginas con ese sistema. Se actualizan el flujo, las reglas de diseño, la tabla de archivos, la ubicación de entregables y el checklist.
+- Verificación: la plantilla renderiza 2 páginas A4 (594,96 × 841,92 pt) sin desbordes ni texto cortado; `revisar_wiki.py`: 117 páginas, 0 errores, 0 avisos. `mapa.py`: 0 problemas.
+
 
